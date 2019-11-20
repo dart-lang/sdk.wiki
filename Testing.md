@@ -496,57 +496,7 @@ We also need to pin down the *static* behavior of Dart programs. The set of
 compile errors are specified by the language and tools are expected to report
 them correctly. Plain tests aren't enough for that because a test containing a
 static error can't be run at all. To handle that, the test runner has built-in
-support for three other kinds of tests. In chronological order, they are:
-
-### Negative tests
-
-There are less than a hundred test files whose name ends in
-`_negative_test.dart`. These are **negative tests**. After the test runner
-invokes the test and gathers its outcome, it flips the result. So a negative
-test whose outcome is "pass" (reported no compile errors and ran to completion)
-becomes a "fail". A negative test that reports a compile error or a runtime
-error is treated as a "pass".
-
-The idea is that you create a test that deliberately contains some error. Then,
-if the test does *not* silently run to completion then it presumably found the
-error, so the implementation is working as desired.
-
-Here's an example of a negative test we have right now:
-
-```dart
-// tests/language_2/interface_static_non_final_fields_negative_test.dart
-abstract class A {
-  static var a;
-}
-
-class InterfaceStaticNonConstFieldsNegativeTest {
-  static testMain() {}
-}
-
-main() {
-  InterfaceStaticNonFinalFieldsNegativeTest.testMain();
-}
-```
-
-Based on the name of the test, I *think* the intent is to validate that there's
-some kind of error if you have a non-final static field? Presumably that's what
-class A intends to show. The other class is a legacy holdover from the early
-days of Dart when everything had to be inside a class.
-
-You might be surprised to discover that this test passes on our implementations
-today. After all, non-final static fields are perfectly fine in Dart. There's
-nothing wrong with class A at all. The problem is a typo in `main()`. It's
-calling InterfaceStaticNonFinalFieldsNegativeTest but the class name is
-InterfaceStaticNon*Const*FieldsNegativeTest.
-
-I don't know what that's about, but this test isn't doing anything useful. And
-this is one problem with negative tests: they are way too coarse-grained. *Any*
-kind of failure&mdash;runtime or compile time&mdash;*anywhere* in the file is
-consider acceptable.
-
-We want to migrate all of these tests to not be negative tests and then remove
-support for negative tests completely. It's a bad mechanism. The way that was
-added to replace it is multitests...
+support for other kinds of tests. They are:
 
 ### Multitests
 
@@ -602,11 +552,10 @@ So, in this case, it expects `none.dart` to compile and run without error. It
 expects `00.dart` and `01.dart` to report some kind of compile-time error
 anywhere in the file.
 
-This is better than negative tests. A single file can contain multiple distinct
-sections which lets you test for multiple different errors in a single file. It
-can distinguish between reporting a compile-time error versus a runtime error.
-It's the best we had for a long time, and works pretty well, so there are many
-many multitests.
+A single file can contain multiple distinct sections which lets you test for
+multiple different errors in a single file. It can distinguish between reporting
+a compile-time error versus a runtime error. It's the best we had for a long
+time, and works pretty well, so there are many many multitests.
 
 But they aren't great. A single test file containing 20 multitest section gets
 split into 21 files, each of which has to pass through the entire compilation
