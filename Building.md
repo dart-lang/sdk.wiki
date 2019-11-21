@@ -63,7 +63,7 @@ export PATH="$PATH:$PWD/depot_tools"
 
 ## Windows
 
-Install Visual Studio (2017 or newer). Make sure to install "Desktop development with C++" component. 
+[Install Visual Studio](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#visual-studio) (2017 or newer). Make sure to install "Desktop development with C++" component. 
 
 You must have Windows 10 SDK installed. This can be installed separately or by checking the appropriate box in the Visual Studio Installer.
 
