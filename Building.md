@@ -15,7 +15,7 @@
 ## C++11
 
 Dart uses some new C++ features from C++11 (previously called C++0x).  Compilers that support these features
-are GCC version 4.8 (4.6 is known not to work) and Microsoft Visual Studio 2015 (available in a free community edition for many users).  The clang compiler for linux, included in the Dart distribution, and the compilers used by Xcode on macOS (previously called OS X) are also known to work.
+are GCC version 4.8 (4.6 is known not to work) and Microsoft Visual Studio 2017 or newer (available in a free community edition for many users).  The clang compiler for linux, included in the Dart distribution, and the compilers used by Xcode on macOS (previously called OS X) are also known to work.
 
 ## Python 2 
 
@@ -63,7 +63,11 @@ export PATH="$PATH:$PWD/depot_tools"
 
 ## Windows
 
-Install VisualStudio.
+Install Visual Studio (2017 or newer). Make sure to install "Desktop development with C++" component. 
+
+You must have Windows 10 SDK installed. This can be installed separately or by checking the appropriate box in the Visual Studio Installer.
+
+The SDK Debugging Tools must also be installed. If the Windows 10 SDK was installed via the Visual Studio installer, then they can be installed by going to: Control Panel → Programs → Programs and Features → Select the “Windows Software Development Kit” → Change → Change → Check “Debugging Tools For Windows” → Change. Or, you can download the standalone SDK installer and use it to install the Debugging Tools. 
 
 Install Chromium's depot tools following [this](http://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up) or [this](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#install) instructions.
 
