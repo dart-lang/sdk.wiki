@@ -38,7 +38,7 @@
 
 [SDK triage query]: https://goto.google.com/dart-triage
 [move]: https://github.com/apps/move
-[Dart SDK email tool]: https://dart-sdk-email.appspot.com/
+[Dart SDK email tool]: https://dart-github-label-notifier.web.app
 [p0-critical]: https://github.com/dart-lang/sdk/labels/p0-critical
 [p1-high]: https://github.com/dart-lang/sdk/labels/p1-high
 [p2-medium]: https://github.com/dart-lang/sdk/labels/p2-medium
