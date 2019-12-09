@@ -14,7 +14,7 @@ implementations. We have multiple compilers, runtimes, and static analyzers.
 Each supports several platforms and options. All told, we currently have 476
 supported, tested configurations.
 
-Since our testing needs are both complex and unique, we several custom test
+Since our testing needs are both complex and unique, we have several custom test
 formats and our own test runner for executing those tests. This doc explains how to work
 with tests and use the test runner.
 
