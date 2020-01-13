@@ -1,5 +1,3 @@
-**NOTE:** This document is a draft.
-
 # Versioning Packages
 
 ## Bumping versions
