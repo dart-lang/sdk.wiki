@@ -1,5 +1,3 @@
-# Dart GSoC 2020 Project Ideas
-
 A list of Google Summer of Code project ideas for Dart, students are obviously
 invited to invent additional proposals.
 
