@@ -41,6 +41,15 @@ published. If the change has no external impact (for instance a safe refactoring
 or lint cleanup) it is OK to leave the `CHANGELOG` section empty. If the change
 has external impact add an entry to the section for that version.
 
+## Making breaking version bumps
+
+In many packages a breaking version bump is rare. Whenever you have the occasion
+to make a breaking version change, check if there are other minor breaking
+changes that should come with it.
+
+-   Search the issue tracker for potential breaking changes. Hopefully these are
+    tagged with `next-breaking-release`.
+-   Search the code for `@deprecated` members and remove them.
 
 ## Publishing a package
 
