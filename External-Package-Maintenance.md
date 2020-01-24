@@ -68,3 +68,15 @@ code.
     name of the package. For example
     [`build_runner-v1.7.0`](https://github.com/dart-lang/build/tree/build_runner-v1.7.0).
     Be sure to `git push --tags` after adding a tag.
+
+# Handling pull requests
+
+-   Pull requests should usually have a 1:1 correspondence with final commits.
+    Use "Squash and merge" after a review.
+-   Once a pull request is sent for review, commits on that branch should be
+    considered shared history. Never force push to a branch with an open pull
+    request. It is OK to merge into that branch to resolve conflicts, prefer not
+    to rebase.
+-   Add comments from the "Files changed" view, even as the PR author, so that
+    they can sent in a batch rather than replying to each one by one on the
+    "Conversation" view.
