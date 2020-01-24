@@ -43,13 +43,46 @@ has external impact add an entry to the section for that version.
 
 ## Making breaking version bumps
 
-In many packages a breaking version bump is rare. Whenever you have the occasion
-to make a breaking version change, check if there are other minor breaking
-changes that should come with it.
+Whenever you have the occasion to make a breaking version change, check if there
+are other minor breaking changes that should come with it.
 
 -   Search the issue tracker for potential breaking changes. Hopefully these are
     tagged with `next-breaking-release`.
 -   Search the code for `@deprecated` members and remove them.
+
+In most packages a breaking version bump should be rare. Before making a breaking
+a breaking change you should weight many factors against the value provided by
+the change. Some of these factors include:
+
+### How many packages depend on this package?
+
+All of these packages will have to release a new version, and possibly make
+changes if they were actually broken by the changes. 
+
+### Will this change cause downstream breaking changes in other packages?
+
+Be very careful about changes like this - as they can have much larger cascading
+affects.
+
+**Example**: Changing a sync api to be async. This could cause other packages to
+change their apis to also be async, so they also have to do a breaking change.
+
+### Does this change break any internal projects?
+
+Anything which could break internal projects is potentially much more difficult
+to roll out. The entire internal codebase typically has to be migrated at once at
+the same time as the roll.
+
+This can cause cascading issues in rolling all the packages that depend on your
+package internally, so it is important to take this consideration seriously.
+
+For this reason it is recommended that any potentially breaking change be ran
+through an internal presubmit before publishing externally.
+
+This can also be mitigated by rolling out the breaking change in an incremental
+way, where both the new behavior can be opted into and the old is the default
+for some period of time. This allows internal code to be migrated one project
+at a time and then the old behavior can be removed once everything is migrated. 
 
 ## Publishing a package
 
