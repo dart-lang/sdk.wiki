@@ -110,6 +110,10 @@ code.
     considered shared history. Never force push to a branch with an open pull
     request. It is OK to merge into that branch to resolve conflicts, prefer not
     to rebase.
+    -   Comments are tied to commits, so force pushing also destroys comment
+        history in github prs.
+    -   Pushing a new commit with code review updates makes it easy to review
+        changes since your last review, by looking at the new commits only. 
 -   Add comments from the "Files changed" view, even as the PR author, so that
     they can sent in a batch rather than replying to each one by one on the
     "Conversation" view.
