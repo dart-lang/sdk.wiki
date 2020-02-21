@@ -106,18 +106,6 @@ an SPDX license expression on pub.dev.
 
 ----
 
-## **Idea:** Integrate WASM runtime into Dart VM
-
- - **Possible Mentor(s)**: ?
- - **Difficulty**: Advanced
- - **Skills**: Dart programming skills; C programming skills
-
-**Description**:
-Embed WASM runtime ([wasmer.io](https://wasmer.io/) for example) into the
-Dart VM to allow running of WASM-compiled module along side Dart code.
-
-----
-
 ## Template for additional ideas
 
 ```md
