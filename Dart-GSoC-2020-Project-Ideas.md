@@ -106,6 +106,21 @@ an SPDX license expression on pub.dev.
 
 ----
 
+## **Idea:** Flutter Background Execution - Media Player Example
+
+ - **Possible Mentor(s)**: `bkonyi@google.com`
+ - **Difficulty**: Medium
+ - **Skills**: Dart, Java / Kotlin, Objective-C / Swift, Flutter programming skills; Android / iOS native development experience
+
+**Description**:
+The Flutter repository is lacking any example applications which perform tasks that
+require background execution. There have been multiple requests for a [sample media player
+application](https://github.com/flutter/flutter/issues/23794), which would involve building
+an audio player plugin for both Android and iOS in addition to a UI in Flutter.
+
+----
+
+
 ## Template for additional ideas
 
 ```md
