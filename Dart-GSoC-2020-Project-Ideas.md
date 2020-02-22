@@ -32,7 +32,7 @@ Suggested ideas for code samples include:
 that you can code something relevant. Be aware that we have a limited number of
 mentors available, and will only be able to accept a few applicants.
 
-Applications can be submitted through the [summerofcode.withgoogle.com/](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are highly encouraged to share proposals with prospective mentors (please share with permissions to comment).
+Applications can be submitted through the [summerofcode.withgoogle.com/](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are encouraged to share proposals with prospective mentors (share in Google Docs with permissions to comment).
 See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
 
 ## **Idea:** FFI Bindings generation from header files
