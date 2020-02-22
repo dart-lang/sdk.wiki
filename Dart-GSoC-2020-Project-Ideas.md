@@ -1,6 +1,8 @@
 A list of Google Summer of Code project ideas for Dart, students are obviously
 invited to invent additional proposals.
 
+For GSoC related discussions please use the [dart-gsoc group](https://groups.google.com/forum/#!forum/dart-gsoc).
+
 **Potential mentors**
  * `alan.knight@gmail.com`
  * `bkonyi@google.com`
@@ -8,7 +10,30 @@ invited to invent additional proposals.
  * `jonasfj@google.com`
  * `redbrogdon@google.com`
 
-**Remark**, dedicated chat rooms and mailinglist will be created later.
+## Project Application Process
+All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
+
+Applicants are welcome to find and fix bugs in [Dart](https://github.com/dart-lang/sdk) or some of the [packages written by the Dart team](https://pub.dev/publishers/dart.dev/packages). However, getting reviews can take a long time as code owners may be busy working on new features. So instead of requiring applicants to fix a _good first bug_, we
+suggest that applicants write a working code sample relevant for the proposed project.
+
+The code sample can be attached to the application as a secret [gist](https://gist.github.com/).
+Suggested ideas for code samples include:
+ * A minimal Dart console program that uses `dart:ffi` to bind a simple C API.
+   (Perhaps compress a string with brotli, or make an HTTP request with libcurl)
+ * A small Flutter demo application..
+ * A minimal Dart library that can parse something simple.
+   (Perhaps a miniscule subset of YAML).
+ * A minimal Dart console program that can print the size and filename of the
+   first file in a USTAR tar archieve (ignoring other tar extensions).
+ * Check out the _getting started_ section for each idea, invent your own small demo,
+   or ask the potential mentor.
+
+**Do not spend too much energy on this piece of sample code**, we just want to see
+that you can code something relevant. Be aware that we have a limited number of
+mentors available, and will only be able to accept a few applicants.
+
+Applications can be submitted through the [summerofcode.withgoogle.com/](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are highly encouraged to share proposals with prospective mentors (please share with permissions to comment).
+See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
 
 ## **Idea:** FFI Bindings generation from header files
 
@@ -70,6 +95,18 @@ for implementing a `pub add <package>` command, which modifies the
 `pubspec.yaml` without throwing away comments.
 Stretch goal might be to preserve as much whitespace and YAML style as possible.
 
+**Getting Started**
+Try writing a small sample program that can parse a tiny subset of YAML, or
+maybe parse a formula like `a + b / (c - d)`, or find a fix a bug in [package:yaml](https://github.com/dart-lang/yaml).
+For the proposal, it would be valuable to include:
+ * What are the challenges with mutating YAML?
+ * What is the API for this going to look like? What kind of mutations will be
+   possible?
+ * How do we plan to test this? What test cases can we find? How can we become
+   reasonably confident the implementation handles all corner cases?
+ * How is the mutation logic made robust? Will we need fallback strategies? How
+   will that work?
+
 ----
 
 ## **Idea:** TAR-stream reader package
@@ -88,6 +125,19 @@ A stretch goal would be to replace the use of native `tar`
 in `pub` for reading and writing tar-files. This would naturally include being
 able to read all packages on [pub.dev](https://pub.dev).
 
+**Getting Started**
+Try writing a small sample program that can print the file name and size of the
+first file in a USTAR tar archieve. Link to the sample in a secret gist attached
+to the project proposal. For the proposal, it would be valuable to include:
+ * References to relevant documentation of the various TAR formats.
+ * An API outline for the streaming TAR reader package.
+   (Explain how an program using the package would read a tar file).
+ * List of TAR features you'd suggest supporting: what are the strech goals,
+   what features do we ignore, how do we expose these features.
+   (From the perspective of `pub` we mostly care about ordinary files and folders).
+ * How do we plan to test this? What test cases can we find? How can we become
+   reasonably confident the implementation handles all corner cases?
+
 ----
 
 ## **Idea:** SPDX license detection package
@@ -101,8 +151,22 @@ Write a Dart package for detecting SPDX license from a `LICENSE` file following
 the [SPDX License List Matching Guidelines](https://spdx.org/spdx-license-list/matching-guidelines).
 A goal would be properly represent the license of a package on pub.dev with an
 SPDX identifier.
-Stretch goal might be to handle LICENSE files with multiple licenses and display
-an SPDX license expression on pub.dev.
+Stretch goal might be to handle `LICENSE` files with multiple licenses and
+display an SPDX license expression on pub.dev.
+
+**Getting Started**
+Try writing a small sample program that can fetch one of the [SPDX master files](https://github.com/spdx/license-list-XML/tree/master/src) and print it to terminal as
+markdown. Don't make it too perfect, just figure out how to parse the XML.
+For the proposal, it would be valuable to include:
+ * References to relevant documentation.
+ * A discussion of strategies for handling complicated cases with multiple
+   licenses in the same file.
+ * An API outline for the package, what does the function signatures look like?
+ * List of features you would consider adding? what are the stretch goals? What
+   should be omitted to keep it simple/robust?
+ * How do we plan to test this? What test cases can we find? How can we become
+   reasonably confident the implementation handles all corner cases?
+
 
 ----
 
@@ -132,6 +196,9 @@ an audio player plugin for both Android and iOS in addition to a UI in Flutter.
 
 **Description**:
 {{description}}
+
+**Getting Started**
+{{how to get started; good first bugs; ideas for code samples; warm-up exercises}}
 
 ----
 ```
