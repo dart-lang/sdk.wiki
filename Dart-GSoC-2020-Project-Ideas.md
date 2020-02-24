@@ -32,7 +32,7 @@ Suggested ideas for code samples include:
 that you can code something relevant. Be aware that we have a limited number of
 mentors available, and will only be able to accept a few applicants.
 
-Applications can be submitted through the [summerofcode.withgoogle.com/](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are encouraged to share proposals with prospective mentors (share in Google Docs with permissions to comment).
+Applications can be submitted through the [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are encouraged to share proposals with prospective mentors (share in Google Docs with permissions to comment).
 See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
 
 ## **Idea:** FFI Bindings generation from header files
@@ -46,6 +46,9 @@ Write a (Dart) program that generates `dart:ffi` bindings from a .h-file.
 A possible approach could be to use the FFI to bind to clang.
 This would greatly reduce the amount of effort developers using `dart:ffi`
 would have to do. For more info [dart-lang/sdk#35843](https://github.com/dart-lang/sdk/issues/35843).
+
+**Getting Started**
+Write a Dart package that binds to a native library of your choosing to familiarize yourself with Dart and using `dart:ffi`. On top of that you could write a small Dart app to showcase using that library.
 
 ----
 
