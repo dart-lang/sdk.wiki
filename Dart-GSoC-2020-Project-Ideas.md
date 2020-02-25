@@ -1,5 +1,5 @@
-A list of Google Summer of Code project ideas for Dart, students are obviously
-invited to invent additional proposals.
+A list of Google Summer of Code project ideas for Dart. Students are welcome
+to invent additional proposals.
 
 For GSoC related discussions please use the [dart-gsoc group](https://groups.google.com/forum/#!forum/dart-gsoc).
 
