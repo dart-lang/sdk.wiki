@@ -68,6 +68,15 @@ architecture.
 This project would involve creating a simple sample application for the repo,
 and include unit, widget, and integration tests as the real prize. 
 
+**Getting Started** Try creating a small sample using [DartPad](https://dartpad.dev/), the online editor for Flutter and Dart:
+
+ * Think of something you found challenging when learning Dart or Flutter.
+ * Think of a small sample (the smaller the better!) that could have been useful to you when you were learning.
+   * Maybe a demo of Rows and Columns could have helped you learn how flex layouts work?
+   * Maybe a Dart sample showing a StreamController would have helped you learn how Streams work?
+ * Next, code your sample in DartPad and create a gist for it (see [this guide](https://github.com/dart-lang/dart-pad/wiki/Sharing-Guide)).
+ * Finally, submit your gist ID to [Awesome DartPad](https://github.com/divyanshub024/awesome-dart-pad) so the whole world can learn from it.
+
 ----
 
 ## **Idea:** Platform channel sample app
@@ -81,6 +90,15 @@ The [Flutter samples repo](https://github.com/flutter/samples) has a few apps
 that touch on platform channels, but nothing dedicated to the topic.
 A sample app that showed event channels, method channels, moving structured
 data, and other related topics would be a welcome addition to the codebase.
+
+**Getting Started** Try creating a small sample using [DartPad](https://dartpad.dev/), the online editor for Flutter and Dart:
+
+ * Think of something you found challenging when learning Dart or Flutter.
+ * Think of a small sample (the smaller the better!) that could have been useful to you when you were learning.
+   * Maybe a demo of Rows and Columns could have helped you learn how flex layouts work?
+   * Maybe a Dart sample showing a StreamController would have helped you learn how Streams work?
+ * Next, code your sample in DartPad and create a gist for it (see [this guide](https://github.com/dart-lang/dart-pad/wiki/Sharing-Guide)).
+ * Finally, submit your gist ID to [Awesome DartPad](https://github.com/divyanshub024/awesome-dart-pad) so the whole world can learn from it.
 
 ----
 
