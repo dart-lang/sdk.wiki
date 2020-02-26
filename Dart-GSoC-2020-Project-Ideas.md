@@ -100,7 +100,7 @@ Stretch goal might be to preserve as much whitespace and YAML style as possible.
 
 **Getting Started**
 Try writing a small sample program that can parse a tiny subset of YAML, or
-maybe parse a formula like `a + b / (c - d)`, or find a fix a bug in [package:yaml](https://github.com/dart-lang/yaml).
+maybe parse a formula like `a + b / (c - d)`, or find and fix a bug in [package:yaml](https://github.com/dart-lang/yaml) (maybe search internet for [YAML test vectors](https://github.com/yaml/yaml-test-suite), and use that to find bugs in `package:yaml`).
 For the proposal, it would be valuable to include:
  * What are the challenges with mutating YAML?
  * What is the API for this going to look like? What kind of mutations will be
