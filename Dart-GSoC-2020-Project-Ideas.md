@@ -9,6 +9,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * `dacoharkes@google.com`
  * `jonasfj@google.com`
  * `redbrogdon@google.com`
+ * `brettmorgan@google.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -54,7 +55,7 @@ Write a Dart package that binds to a native library of your choosing to familiar
 
 ## **Idea:** Flutter testing sample app
 
- - **Possible Mentor(s)**: `redbrogdon@google.com`
+ - **Possible Mentor(s)**: `redbrogdon@google.com`, `brettmorgan@google.com`
  - **Difficulty**: Medium
  - **Skills**: Dart, Flutter coding skills.
 
@@ -71,7 +72,7 @@ and include unit, widget, and integration tests as the real prize.
 
 ## **Idea:** Platform channel sample app
 
- - **Possible Mentor(s)**: `redbrogdon@google.com`
+ - **Possible Mentor(s)**: `redbrogdon@google.com`, `brettmorgan@google.com`
  - **Difficulty**: Advanced
  - **Skills**: Dart programming skills; C programming skills.
 
