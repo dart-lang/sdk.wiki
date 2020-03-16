@@ -33,9 +33,9 @@ Suggested ideas for code samples include:
 that you can code something relevant. Be aware that we have a limited number of
 mentors available, and will only be able to accept a few applicants.
 
-Applications can be submitted through the [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com/) website [when student application period](https://summerofcode.withgoogle.com/how-it-works/#timeline) begins. Students are encouraged to share proposals with prospective mentors (share in Google Docs with permissions to comment).
-See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
+Applications can be submitted through the [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com/) website. Students are encouraged to submit draft proposals, ideally linking to a Google Docs with permission for mentors to comment. See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
 
+**IMPORTANT**: Remember to submit _final proposals_ before [the March 31st deadline](https://summerofcode.withgoogle.com/how-it-works/#timeline).
 
 ## **Idea:** Additional File Formats for intl_translation
 
