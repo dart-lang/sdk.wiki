@@ -161,7 +161,7 @@ For the proposal, it would be valuable to include:
 **Description**:
 Write a Dart package for reading tar archives as a stream of objects, similar
 to the [golang API](https://golang.org/pkg/archive/tar/), and ideally being
-able to read the same test cases.
+able to read the same test cases. A critical aspect of a streaming tar-reader is the ability to read a tar-stream `Stream<List<int>>` as a stream of file-entries with sub-streams for reading the file contents, such that a reader can read each file as a stream (never loading an entire file into memory at once).
 This involves reading [man-files](https://www.freebsd.org/cgi/man.cgi?query=tar&apropos=0&sektion=5&manpath=FreeBSD+7.0-RELEASE&arch=default&format=html),
 and figuring out how to represent all objects (or throw them away).
 A stretch goal would be to replace the use of native `tar`
