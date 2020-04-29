@@ -8,13 +8,13 @@ In summary, we have in four main branches:
      Used for "everyday" development; land your CLs here. 
 
    * **[dev](https://github.com/dart-lang/sdk/blob/dev/tools/VERSION)**:
-     Populated from the master branch via full pushes, usually twice a week. Only in emergencies are [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-dev-channel) landed on the dev channel. Don't land CLs here. Released via [dev channel builds](https://dart.dev/tools/sdk/archive#dev-channel).
+     Populated from the master branch via full pushes, usually twice a week. Only in emergencies are [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-a-release-channel) landed on the dev channel. Don't land CLs here. Released via [dev channel builds](https://dart.dev/tools/sdk/archive#dev-channel).
 
    * **[beta](https://github.com/dart-lang/sdk/blob/beta/tools/VERSION)**:
-     Populated from the dev branch via full pushes, usually once a month, or via [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-beta-channel). Don't land CLs here. Released via [beta channel builds](https://dart.dev/tools/sdk/archive#beta-channel).
+     Populated from the dev branch via full pushes, usually once a month, or via [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-a-release-channel). Don't land CLs here. Released via [beta channel builds](https://dart.dev/tools/sdk/archive#beta-channel).
 
    * **[stable](https://github.com/dart-lang/sdk/blob/stable/tools/VERSION)**:
-     Our main release branch, populated from the beta branch via full pushes when a release is ready, or via [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-stable-channel). Don't land CLs here. Released via [stable channel builds](https://dart.dev/tools/sdk/archive#stable-channel).
+     Our main release branch, populated from the beta branch via full pushes when a release is ready, or via [cherry picks](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-a-release-channel). Don't land CLs here. Released via [stable channel builds](https://dart.dev/tools/sdk/archive#stable-channel).
 
 
 ## Release cycle
@@ -65,7 +65,7 @@ git push --tags
 
 ### Getting your changes to beta channel during cherry pick season
 
-See the [cherry pick to beta](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-beta-channel) page for all the details on how to get a change cherry picked.
+See the [cherry pick to beta](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-a-release-channel) page for all the details on how to get a change cherry picked.
 
 ### Pushing to beta
 Assume that the dev channel build we want to base this of is #DEV_HASH_TO_BASE_RELEASE_OFF
@@ -144,7 +144,7 @@ First of, before doing any patch releases on stable the commits should already h
 
 We normally simply cherry pick the changes from master, and there is no difference in how we do this compared to beta channel, except, we don't increase PRERELEASE_PATCH, we increment PATCH in the tools/VERSION file.
 
-Once you are ready, create a cherry pick issue, see [Cherry picks to stable](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-stable-channel).
+Once you are ready, create a cherry pick issue, see [Cherry picks to stable](https://github.com/dart-lang/sdk/wiki/Cherry-picks-to-a-release-channel).
 
 ### Doing a new full stable build
 Assume that the beta channel build we want to base this of is #BETA_HASH_TO_BASE_RELEASE_OFF
