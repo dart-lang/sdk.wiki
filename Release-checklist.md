@@ -13,8 +13,7 @@ For each full stable release, remember to:
 1. After the release, verify that https://api.dart.dev is serving the latest version
 
 ### Ecosystem
-1. Alert maintainers of Chocolately (Windows package) by emailing daftspaniel@gmail.com
-1. Validate that mac homebrew has been updated.
+1. Validate that homebrew (macOS) and chocolatey (Windows) have been updated.
 
 ### Announcing
 
