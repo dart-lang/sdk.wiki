@@ -88,7 +88,7 @@ Then, there are multiple ways to install the different channels from `apt-get`:
 $ apt-get -t unstable install dart # installs the latest dev dart
 $ apt-get -t testing install dart # installs the latest beta dart
 $ apt-get -t stable install dart # installs the latest stable dart
-$ api-get install dart # installs the latest version of dart
+$ apt-get install dart # installs the latest version of dart
 ```
 
 You can also install a specific version of Dart like this:
