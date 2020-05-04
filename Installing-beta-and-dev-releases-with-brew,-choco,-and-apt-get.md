@@ -70,10 +70,31 @@ To **upgrade** the Dart SDK, run this command
 C:\> choco upgrade dart-sdk
 ```
 
-# Installing and upgrading on Linux with apt-get
+# Installing and upgrading on Linux with `apt-get`
 
+To use `apt-get` to install Dart SDK packages, you first need to do this one time setup:
 
+```
+$ apt-get -q update && apt-get install --no-install-recommends -y -q gnupg2 curl git ca-certificates apt-transport-https openssh-client && \
+  curl https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add - && \
+  curl https://storage.googleapis.com/download.dartlang.org/linux/debian/dart_stable.list > /etc/apt/sources.list.d/dart_stable.list && \
+  curl https://storage.googleapis.com/download.dartlang.org/linux/debian/dart_testing.list > /etc/apt/sources.list.d/dart_testing.list && \
+  curl https://storage.googleapis.com/download.dartlang.org/linux/debian/dart_unstable.list > /etc/apt/sources.list.d/dart_unstable.list && \
+  apt-get update
+```
 
+Then, there are multiple ways to install the different channels from `apt-get`:
+```
+$ apt-get -t unstable install dart # installs the latest dev dart
+$ apt-get -t testing install dart # installs the latest beta dart
+$ apt-get -t stable install dart # installs the latest stable dart
+$ api-get install dart # installs the latest version of dart
+```
+
+You can also install a specific version of Dart like this:
+```
+$ apt-get install dart=2.9.0-4.0.dev-1
+```
 
 [Chocolatey]: https://chocolatey.org
 
