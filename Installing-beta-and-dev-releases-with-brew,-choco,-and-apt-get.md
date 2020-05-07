@@ -4,7 +4,7 @@ These instructions supplement https://dart.dev/get-dart with additional details 
 
 ## Installing
 
-To install a **stable channel** release, use the `dart-beta` channel:
+To install a **stable channel** release, use the `dart` channel:
 
 ```terminal
 $ brew tap dart-lang/dart
@@ -17,7 +17,7 @@ To install a **beta channel** release, use the `dart-beta` channel:
 $ brew install dart-beta
 ```
 
-To install a **dev channel** release, use `--devel`:
+To install a **dev channel** release, use the `dart` channel and `--devel`:
 
 ```terminal
 $ brew install dart -- --devel
