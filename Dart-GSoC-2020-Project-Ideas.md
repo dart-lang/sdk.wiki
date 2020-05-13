@@ -1,3 +1,9 @@
+:warning: **Google Summer of Code 2020 is no longer accepting applications**.
+
+The list of accepted projects have been announced on [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com/organizations/6544944065413120/).
+
+------------------
+
 A list of Google Summer of Code project ideas for Dart. Students are welcome
 to invent additional proposals.
 
