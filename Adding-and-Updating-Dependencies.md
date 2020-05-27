@@ -12,16 +12,16 @@ person. Please refrain from speculating about licenses or make assumptions about
 
 We have a few rules to make sure that we can continue to build older versions of the SDK even if people delete or rewrite the history of repositories containing our third-party dependencies. There are two options for using repositories not hosted under https://github.com/dart-lang/ or https://github.com/google/:
 
-1. Move the dart-lang org, or fork it there. Moving is better than forking since it avoids fragmented versions. If you do fork, please state in the README that this is used for pulling in as a DEPS, don't make local changes, and be sure to not publish to pub from the dart-lang fork.
+1. Move it to the dart-lang org, or fork it there. Moving is better than forking since it avoids fragmented versions. If you do fork, please state in the README that this is used for pulling in as a DEPS, don't make local changes, and be sure to not publish to pub from the dart-lang fork.
 
-2. Get the github repo mirrored on the chromium git servers, and pull the dependency from there. This is the same way we do normal dependencies from dart-lang (see below), with one important exception:
+2. Get the github repo mirrored on the dart.googlesource.com git server, and pull the dependency from there. This is the same way we do normal dependencies from dart-lang (see below), with one important exception:
 **For security reasons, all code pulled in to build the Dart SDK must be reviewed by Google employees, no matter where it comes from.** This means that you, or a Google employee, need to do an initial review of all code up to and including the commit you put in the DEPS file for all external packages.
 
-All external packages must be pinned to a fixed commit (revision) in the DEPS file. If you update the DEPS to pin a newer version, you need to do another review of the changes between the two revisions. You can upload the review (of the changes in the dependency, not just the change in the DEPS file) to https://codereview.chromium.org for easy reviewing, and upstream any fixes in this dependency, before pinning the new version of the dependency.
+All external packages must be pinned to a fixed commit (revision) in the DEPS file. If you update the DEPS to pin a newer version, you need to do another review of the changes between the two revisions. You can upload the review (of the changes in the dependency, not just the change in the DEPS file) to https://dart-review.googlesource.com for easy reviewing, and upstream any fixes in this dependency, before pinning the new version of the dependency.
 
-For dependencies on https://github.com/dart-lang/ the setup is less complicated, but we still need a mirror. File an issue labeled 'area-infrastructure' requesting a mirror on github. The mirrors go to https://chromium.googlesource.com/external/github.com/dart-lang/<repo>.git. Once the mirror is set up, you can commit your changes to the DEPS file pointing at the github mirror.
+For all dependencies on GitHub, we need a mirror. File a GitHub issue labeled `area-infrastructure` (https://dart-bug.com) requesting a mirror. The mirrors go to https://dart.googlesource.com/external/github.com/<org>/<repo>.git. Once the mirror is set up, you can commit your changes to the DEPS file pointing at the github mirror.
 
-While you wait for the mirror to get set up, you can add the dependency to the DEPS file pointing directly to `http://github.com/dart-lang/<repo>.git`. This will let you develop against the dependency locally, but don't commit this.
+While you wait for the mirror to get set up, you can add the dependency to the DEPS file pointing directly to `http://github.com/<org>/<repo>.git`. This will let you develop against the dependency locally, but don't commit this.
 
 # Third-party binaries and binary data in general
 
@@ -31,8 +31,7 @@ We occasionally need add binary versions of tools to make our testing/build/dist
 
 We put third party binaries on Google Cloud Storage and fetch them using a DEPS hook. We pin the DEPS entries to the hashes of specific versions, and we never delete old entries from the bucket where they are located, since that would destroy our ability to do old builds. This allows us to only have a single location holding the binaries for bleeding edge, dev branch, and stable releases.
 
-Uploading binary data is done using upload_to_google_storage.py (http://src.chromium.org/svn/trunk/tools/depot_tools/upload_to_google_storage.py )
-and a corresponding hook is added to the DEPS file. Please note that only a select set of people have access to uploading. If you feel that you need access please contact dart-engprod@google.com
+Binary data is preferably added as a go/cipd package. Please note that only a select set of people have access to uploading CIPD package. If you feel that you need access or help please contact dart-engprod@google.com
 
 # README.google templates
 
