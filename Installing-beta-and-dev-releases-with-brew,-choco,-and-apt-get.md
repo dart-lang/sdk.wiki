@@ -17,10 +17,10 @@ To install a **beta channel** release, use the `dart-beta` formula:
 $ brew install dart-beta
 ```
 
-To install a **dev channel** release, use the `dart` formula and `--devel`:
+To install a **dev channel** release, use the `dart` formula and `--head`:
 
 ```terminal
-$ brew install dart -- --devel
+$ brew install dart -- --head
 ```
 
 ## Upgrading
