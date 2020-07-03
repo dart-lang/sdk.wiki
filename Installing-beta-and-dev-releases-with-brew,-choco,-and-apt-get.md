@@ -20,7 +20,7 @@ $ brew install dart-beta
 To install a **dev channel** release, use the `dart` formula and `--head`:
 
 ```terminal
-$ brew install dart -- --head
+$ brew install --head dart
 ```
 
 ## Upgrading
