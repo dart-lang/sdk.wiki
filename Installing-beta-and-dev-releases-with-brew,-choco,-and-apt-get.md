@@ -28,7 +28,11 @@ $ brew install --head dart
 To upgrade when a new release of Dart is available run:
 
 ```terminal
+# On the stable channel
 $ brew upgrade dart # replace dart with dart-beta if you are on the beta channel.
+
+# On the dev channel
+$ brew reinstall dart
 ```
 
 ## Switching channels
@@ -36,7 +40,11 @@ $ brew upgrade dart # replace dart with dart-beta if you are on the beta channel
 When switching channels (e.g. from stable to beta), first unlink the current release:
 
 ```terminal
+# stable or dev to beta
 $ brew unlink dart # replace dart with dart-beta if you are on the beta channel.
+
+# dev to stable
+$ brew install -f dart
 ```
 
 Then install using the command listed under Installing above.
