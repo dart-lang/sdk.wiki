@@ -86,10 +86,8 @@ at a time and then the old behavior can be removed once everything is migrated.
 
 ## Publishing a package
 
-If there are any risky changes for a release, always sync the package into
-google3 before publishing so that it can be validated against a larger corpus of
-code.
-
+-   Always sync the package into google3 before publishing so that it can be
+    validated against a larger corpus of code.
 -   Open a PR which removes the trailing `-dev` from the version in both the
     pubspec and the changelog. It is OK to do this in the same PR as another
     change if that change should be published immediately.
