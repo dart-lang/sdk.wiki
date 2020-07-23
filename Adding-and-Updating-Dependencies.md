@@ -19,7 +19,7 @@ We have a few rules to make sure that we can continue to build older versions of
 
 All external packages must be pinned to a fixed commit (revision) in the DEPS file. If you update the DEPS to pin a newer version, you need to do another review of the changes between the two revisions. You can upload the review (of the changes in the dependency, not just the change in the DEPS file) to https://dart-review.googlesource.com for easy reviewing, and upstream any fixes in this dependency, before pinning the new version of the dependency.
 
-For all dependencies on GitHub, we need a mirror. File a GitHub issue labeled `area-infrastructure` (https://dart-bug.com) requesting a mirror. The mirrors go to https://dart.googlesource.com/external/github.com/<org>/<repo>.git. Once the mirror is set up, you can commit your changes to the DEPS file pointing at the github mirror.
+For all dependencies on GitHub, we need a mirror. File a GitHub issue labeled `area-infrastructure` (https://dartbug.com) requesting a mirror. The mirrors go to https://dart.googlesource.com/external/github.com/<org>/<repo>.git. Once the mirror is set up, you can commit your changes to the DEPS file pointing at the github mirror.
 
 While you wait for the mirror to get set up, you can add the dependency to the DEPS file pointing directly to `http://github.com/<org>/<repo>.git`. This will let you develop against the dependency locally, but don't commit this.
 
