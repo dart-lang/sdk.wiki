@@ -9,17 +9,15 @@ This page describes how to build the Dart SDK using GN and Ninja.
 
 ## Linux, Mac
 
-Building with GN is the default. 'gclient sync' should pull everything that you'll need. If you want to fall-back on the gyp build you can set the environment variable `DART_USE_GYP` and rerun `gclient runhooks`. Though, keep in mind that gyp is deprecated, and any use of gyp should only be a temporary workaround.
-
+Building with GN is the default. 'gclient sync' should pull everything that you'll need.
 ## Windows
 
 ### Googlers
 
-You may be prompted to authenticate when running `gclient runhooks` or `gn.py` depending on whether `DART_USE_GN` is defined. This is so that `depot_tools` can retrieve the Visual Studio toolchain. Otherwise, the flow is the same, e.g.:
+You may be prompted to authenticate when running `gclient runhooks` or `gn.py`. This is so that `depot_tools` can retrieve the Visual Studio toolchain. Otherwise, the flow is the same, e.g.:
 
 ```
-$ python .\tools\gn.py -m all -a all
-$ python .\tools\build --gn -m debug,release -a ia32,x64 runtime create_sdk
+$ python .\tools\build  --no-goma --gn -m debug,release -a ia32,x64 runtime create_sdk
 ```
 
 For Googlers, there is no need for a full install of Visual Studio, but it is still possible if you would like to use the IDE.
