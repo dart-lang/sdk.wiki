@@ -23,7 +23,7 @@ To build the Dart SDK use the following commands.
 
 ```
 $ cd dart
-$ tools/build.py --mode=release --arch=x64 create_sdk
+$ tools/build.py --no-goma --mode=release --arch=x64 create_sdk
 ```
 
 The Dart SDK is now in the directory out/ReleaseX64/dart-sdk.
@@ -32,7 +32,7 @@ To only build the Dart standalone executable use these commands instead.
 
 ```
 $ cd dart
-$ tools/build.py --mode=release --arch=x64 runtime
+$ tools/build.py --no-goma --mode=release --arch=x64 runtime
 ```
 
 The Dart standalone executable is now in out/ReleaseX64/dart.
