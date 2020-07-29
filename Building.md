@@ -93,7 +93,7 @@ Build the 64-bit SDK:
 
 ```bash
 cd dart-sdk/sdk
-./tools/build.py --mode release --arch x64 create_sdk
+./tools/build.py --no-goma --mode release --arch x64 create_sdk
 ```
 
 The output will be in `out/ReleaseX64/dart_sdk` on Linux and Windows, and `xcodebuild/ReleaseX64/dart_sdk` on MacOS.
@@ -102,7 +102,7 @@ Build the 32-bit SDK:
 
 ```bash
 cd dart-sdk/sdk
-./tools/build.py --mode release --arch ia32 create_sdk
+./tools/build.py --no-goma --mode release --arch ia32 create_sdk
 ```
 The output will be in `out/ReleaseIA32/dart_sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart_sdk` on MacOS.
 
@@ -174,7 +174,7 @@ An then build according to the instructions for your platform.
 
 All tests are executed using the `test.py` script under `tools/`.  You may need to build everything once before testing, using `build.py` as described above. E.g.
 ```bash
-$ ./tools/build.py --mode release --arch ia32
+$ ./tools/build.py --no-goma --mode release --arch ia32
 ```
 
 Now you can run all tests as follows (Safari, Firefox, Chrome, and IE must be installed, if you want to run the tests on them.  Dartium, and drt (content\_shell) are automatically downloaded by the test scripts.):
@@ -269,5 +269,5 @@ Some common problems you might get when running tests for the first time:
 
 You can tell the build script to build the runtime targets only with the command:
 ```bash
-$ ./tools/build.py runtime
+$ ./tools/build.py --no-goma runtime
 ```
