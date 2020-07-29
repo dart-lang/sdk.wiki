@@ -55,7 +55,7 @@ Build
 
 ```
 cd dart
-tools/build.py -m release -a x64 create_sdk # creates just the 64 bit SDK
+tools/build.py --no-goma -m release -a x64 create_sdk # creates just the 64 bit SDK
 ```
 
 Get the compiled bits
