@@ -26,7 +26,7 @@ Follow instructions under "One-time Setup" under Android
 On Ubuntu, simply do:
 
 ```
-$ ./tools/build.py -m release -a arm create_sdk
+$ ./tools/build.py --no-goma -m release -a arm create_sdk
 ```
 
 You can also produce only a Dart VM runtime, no SDK, by replacing `create_sdk` with `runtime`. This process involves also building a VM that targets ia32, which is used to generate a few parts of the SDK.
@@ -34,7 +34,7 @@ You can also produce only a Dart VM runtime, no SDK, by replacing `create_sdk` w
 You can use a different toolchain using the -t switch. For example, if the path to your gcc is /path/to/toolchain/prefix-gcc, then you'd invoke the build script with:
 
 ```
-$ ./tools/build.py -m release -a arm -t /path/to/toolchain/prefix create_sdk
+$ ./tools/build.py --no-goma -m release -a arm -t /path/to/toolchain/prefix create_sdk
 ```
 
 The default clang cross-compiler toolchain will target ARMv7 processors. The Dart VM also supports ARMv6 (e.g. RaspberryPi), and has experimental support ARMv5TE processors (e.g. Lego Mindstorm). For those processors, you will need to provide your own compiler toolchain.
@@ -42,7 +42,7 @@ The default clang cross-compiler toolchain will target ARMv7 processors. The Dar
 You can also build a Dart VM and SDK supporting arm64 processors:
 
 ```
-$ ./tools/build.py -m release -a arm64 -t /path/to/arm64/toolchain/prefix create_sdk
+$ ./tools/build.py --no-goma -m release -a arm64 -t /path/to/arm64/toolchain/prefix create_sdk
 ```
 
 ## Android
@@ -50,13 +50,13 @@ $ ./tools/build.py -m release -a arm64 -t /path/to/arm64/toolchain/prefix create
 The standalone Dart VM can also target Android. For ARM devices:
 
 ```
-$ ./tools/build.py -m release -a arm --os=android create_sdk
+$ ./tools/build.py --no-goma -m release -a arm --os=android create_sdk
 ```
 
 and ARM64 devices:
 
 ```
-$ ./tools/build.py -m release -a arm64 --os=android create_sdk
+$ ./tools/build.py --no-goma -m release -a arm64 --os=android create_sdk
 ```
 
 For all of these configurations, the runtime only can be built using the runtime target as above.
