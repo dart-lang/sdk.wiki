@@ -89,6 +89,8 @@ fetch dart
 
 # Building
 
+**IMPORTANT: You must follow instructions for [Getting the source](#source) before attempting to build. Just cloning a GitHub repo or downloading and unpacking a ZIP of the SDK repository would not work.**
+
 Build the 64-bit SDK:
 
 ```bash
