@@ -15,32 +15,35 @@ Each supports several platforms and options. All told, we currently have 476
 supported, tested configurations.
 
 Since our testing needs are both complex and unique, we have several custom test
-formats and our own test runner for executing those tests. This doc explains how to work
-with tests and use the test runner.
+formats and our own test runner for executing those tests. This doc explains how
+to work with tests and use the test runner.
 
 ## Concepts
 
-There are several workflows to go through but many of them share the same
-concepts and terms, so let's get those out of the way first.
+There are several workflows that share the same concepts and terms, so let's get
+those out of the way first.
 
 *   **"test.py"**, **"test.dart"**, **test_runner** - The tool that runs tests.
     For many years, it had no real name, so was simply called "test.py" after
-    the main entrypoint script used to invoke it. (It's earliest incarnation,
-    before there were any functioning implementations of Dart was written in
-    Python.) When we started migrating away from status files, we created a
-    new entrypoint script, "test.dart". The pub package that contains all of
-    the real code is named "test_runner" and lives at `pkg/test_runner`.
+    the main entrypoint script used to invoke it. (It was originally written in
+    Python before we had any functioning Dart implementations.) When we started
+    migrating away from status files, we created a new entrypoint script,
+    "test.dart". The pub package that contains all of the real code is named
+    "test_runner" and lives at `pkg/test_runner`.
 
 *   **Test suite** - A collection of test files that can be run. Most suites
     correspond to a top level directory under `tests/`: `language_2`, `lib_2`,
-    and `co19_2` are each test suites. (The `_2` suffix is a vestige of the
-    migration from Dart 1.0 to Dart 2.0.) There are a couple of special suites
+    and `co19_2` are each test suites. There are a couple of special suites
     like `pkg` whose files live elsewhere and have special handling in the test
     runner.
 
+    The `_2` suffix is a vestige of the migration from Dart 1.0 to Dart 2.0.
+    Today, those contain the legacy, pre-null-safety tests, while the
+    corresponding suites without `_2` are the migrated null-safe tests.
+
 *   **Test** - A test is a Dart file (which may reference other files) that the
-    test runner will send to some Dart and then validate the resulting behavior.
-    Most test files are named with an `_test.dart` suffix.
+    test runner will send to a Dart implementation and then validate the
+    resulting behavior. Most test files are named with an `_test.dart` suffix.
 
 *   **Configuration** - A specific combination of tools and options that can be
     used to invoke a test. For example, "run on the VM on Linux in debug mode"
@@ -83,7 +86,7 @@ pass every test. Alas, there are many complications:
     at some point, but we don't want this constant failure to drown out other,
     newer, unexpected failures.
 
-All this means that it's not as simple as "run test and if no errors, great
+All this means that it's not as simple as "run test and if no errors then great,
 otherwise blow up." At a high level, what we really want is:
 
 * To encode the behavior we *intend* to ship.
@@ -93,9 +96,9 @@ otherwise blow up." At a high level, what we really want is:
 ### Expectation
 
 You can think of each test as having an intent. A human reading the test's code
-(and any special comments in it) and who understands Dart should be able to
-predict the behavior the test produces. For most tests, the intent is to run
-to completion without error. For example:
+(and any special comments in it) should be able to predict the behavior the test
+produces. For most tests, the intent is to run to completion without error. For
+example:
 
 ```dart
 import 'package:expect/expect.dart';
@@ -122,8 +125,8 @@ This test (a "multitest", see below), says that a conforming tool should produce
 a compile time error when the second line of code is included.
 
 Before running a test, the test runner parses the test file and infers an
-**expectation** from it -- what the human author says a tool should do when it
-runs the test. By default, the expectation is "pass", but some tests are
+**expectation** from it&mdash;what the human author says a tool should do when
+it runs the test. By default, the expectation is "pass", but some tests are
 expected to produce runtime errors or compile-time errors.
 
 ### Outcome
@@ -143,28 +146,27 @@ this the test's **status**.
 
 In the past, status was recorded in a separate set of [**status files**][status
 files]. These live in the repo under `tests/`. In order to change the expected
-behavior of a test, you have to manually change the status file and then commit
-that change. In practice, we've found this doesn't scale to the number of tools
-and configurations we have today.
+behavior of a test, you had to manually change the status file and then commit
+that change. In practice, we found this doesn't scale to the number of tools and
+configurations we have today.
 
 [status files]: https://github.com/dart-lang/sdk/wiki/Status-files
 
-As of this writing, we are in the process of moving to a new system where the
-results of previous test runs are stored in a **results database**. This
-database is updated automatically by the bots when tests complete. Every time
-a bot runs a test suite for some configuration it gathers up the outcome of
-every test and stores that in a database, associated with the commit that it
-was running against. That database can then be queried by tools to determine
-the status of any test for any supported configuration, at any point in the
-commit stream.
+Instead, we now store the results of previous test runs in a **results
+database**. This database is updated automatically by the bots when tests
+complete. Every time a bot runs a test suite for some configuration it gathers
+up the outcome of every test and records that in the database, associated with
+the commit that it ran against. That database is queried by tools (including the
+test runner itself) to determine the status of any test for any supported
+configuration, at any point in the commit stream.
 
 ### Skips and slows
 
-The separation between "status" and "expectation" is not as clear as it should
-be because the status files currently contain some data that is a hand-authored
-source of truth for what a test *should* do. In particular, some tests don't
-make sense for a certain configuration at all and should be **skipped**. For
-example, there's no point in running the "dart:io" tests on dart2js.
+However, we have not yet completely eliminated status files. They are still
+around because they are still the source of truth for some hand-authored data
+about what a test *should* do. In particular, some tests don't make sense for a
+certain configuration at all and should be **skipped**. For example, there's no
+point in running the "dart:io" tests on dart2js.
 
 Today, the place a human says "skip these 'dart:io' tests if the configuration
 uses dart2js" is in the *status* files. Likewise, some tests are particularly
@@ -198,40 +200,38 @@ If a test "fails", it could be:
 
 Ugh, I could go on. All this really means is that the combination of outcome,
 expectation, and status makes things confusing and you have to be careful when
-talking about tests and trying to understand the output of tools.
-
-Now that you're nice and confused...
+talking about tests and trying to understand the output of tools. Now that
+you're nice and confused...
 
 ## How the test runner works
 
-The basic process the test runner follows is:
+When you invoke the test runner, it walks all of the files in the specified
+test suites. For each test file:
 
-1.  Walk the specified test suites and find all of the test files. For each
-    test:
+1.  **Parse the test file to figure out its expectation.** As you'll see below,
+    there are a enough of special marker comments you can use in a test to tell
+    the test runner what the intent of the test is.
 
-2.  Parse the test file to figure out its expectation.
-
-3.  Figure out what commands to execute with what arguments. For a simple VM
+2.  **Figure out what commands to execute with what arguments.** For a simple VM
     test, that may be just "run the VM and give it the path to the test file".
-    For a web test, it's multiple commands. One to compile the test to
+    For a web test, it's multiple commands: One to compile the test to
     JavaScript, and then a separate command to run the result in a JavaScript
     environment. There is custom code in the test runner for each pair of
     compiler and runtime to do this.
 
-4.  Run the commands and wait for them to complete. There's a whole little
+3.  **Run the commands and wait for them to complete.** There's a whole little
     dependency graph build system in there that knows which commands depend on
     which ones and tries to run stuff in parallel when it can.
 
-5.  Analyze the result of the commands to determine the test's outcome. For each
-    command the test runner can invoke, it has some code to understand the
-    result. Often this is as simple as "if the exit code is zero, it's good".
-    Other times it actually parses stdout and stderr.
+4.  **Analyze the result of the commands to determine the test's outcome.** For
+    each command the test runner invokes, it has code to parse the command's
+    output. This is usually some combination of looking at the exit code,
+    stdout, and stderr.
 
-6.  Compare the expectation to the outcome. This produces a new value that the
-    test runner vaguely calls "actual". It's sort of a higher-order outcome
-    relative to the expectation. We should figure out a better word for it.
-
-    Some examples:
+5.  **Compare the expectation to the outcome.** This produces a new value that
+    the test runner vaguely calls "actual". It's sort of a higher-order outcome
+    relative to the expectation. We should figure out a better word for it. Some
+    examples:
 
     ```text
     expectation      + outcome          -> actual
@@ -243,12 +243,12 @@ The basic process the test runner follows is:
     ```
 
     In other words, if the outcome and the expectation align, that's a "pass" in
-    that the tool behaves like a human says its supposed to. If they disagree,
-    there is some kind of "failure"&mdash;either an error that was supposed to
-    reported and wasn't, or an unexpected error.
+    that the tool does what a human says its supposed to. If they disagree,
+    there is some kind of "failure"&mdash;either an error was supposed to
+    reported and wasn't, or an unexpected error occurred.
 
-7.  Compare actual to the status and report any difference. Now we know
-    what the tool did relative to what a human said it's supposed to do. Next is
+6.  **Compare actual to the status and report any difference.** Now we know what
+    the tool did relative to what a human said it's supposed to do. Next is
     figuring out how that result compares to the tool's *previous* behavior.
 
     If the result and status are the same, the test runner reports the test as
@@ -256,13 +256,14 @@ The basic process the test runner follows is:
     and status. To make things profoundly confusing, it refers to the status as
     "expectation".
 
+### A confusing example
+
 The fact that we have three levels of "result" which then get mixed together is
 what makes this so confusing, but each level does serve a useful function. The
-tools could definitely be clearer about how it's presented. Here's a maximally
-tricky example.
+tools could definitely be clearer about how it's presented.
 
-Let's say we decide to change Dart and make it a static error to add doubles and
-ints. You create this test:
+Here's a maximally tricky example. Let's say we decide to change Dart and make
+it a static error to add doubles and ints. You create this test:
 
 ```
 void main() {
@@ -279,8 +280,8 @@ defaults to "Pass". You'll get:
 *   Outcome: Pass. In Dart today, this code has no errors, so the analyzer
     doesn't report any compile error.
 *   Actual: MissingCompileTimeError. There was supposed to be an error reported,
-    but the tool didn't, so the result was a failure to report an expected
-    error.
+    but the tool didn't report any, so the result was a failure to report an
+    expected error.
 *   Status: Pass. This is the default status since it's a new test.
 
 Then the test runner prints out something like:
@@ -297,11 +298,9 @@ then the outcome will become CompileTimeError. Since that aligns with the
 expectation, the actual becomes Pass. That in turn matches the status, so the
 whole test will report as successful.
 
-In short:
-
-**When the test runner reports a test as succeeding it means the difference between
-the tool's actual behavior and intended behavior has not changed since the last
-time a human looked at it.**
+In short: **When the test runner reports a test as succeeding it means the
+difference between the tool's actual behavior and intended behavior has not
+changed since the last time a human looked at it.**
 
 ## Running tests locally
 
@@ -313,32 +312,21 @@ way and the way that doesn't work yet" joke).
 The old entrypoint is "test.py":
 
 ```sh
-$ ./tools/test.py -c dartdevc -r chrome language_2/spread_collections
-```
-
-This says, "Run the tests under 'spread_collections' in the 'language_2' test
-suite. Compile the tests to JavaScript using DDC. Run the result in Chrome." It
-takes a large number of options to describe a configuration, followed by a
-"selector". The selector syntax is a little strange but it's basically a test
-suite name followed by an optional somewhat glob-like path for the subset of
-tests you want to run.
-
-If you know the name of the configuration you want to run, you can use `-n`:
-
-```sh
 ./tools/test.py -n analyzer-mac language_2/spread_collections
 ```
 
-This runs the same tests, but using the "analyzer-mac" configuration. Each named
-configuration species values for all of the various options. This is somewhat
-better than cobbling together your own configuration using explicit flags
-because it keeps you on the path of configurations that are actually tested on
-the bots and officially supported.
+The `-n analyzer-mac` means "run the tests using the 'analyzer-mac' named
+configurations". Configurations are defined in the "test matrix", which is a
+giant JSON file at `tools/bots/test_matrix.json`. The
+`language_2/spread_collections` argument is a "selector". The selector syntax is
+a little strange but it's basically a test suite name followed by an optional
+somewhat glob-like path for the subset of tests you want to run.
 
-In either case, the test runner uses the old status files to determine the
-status of each test. This is dubious because those status files are no longer
-being maintained, so you will likely get spurious failures simply because the
-status is out of date even the tool is doing what it should.
+When running the test runner through the `test.py` entrypoint, it does not look
+up the current test status from the results database. Instead it just uses the
+old status files. This is dubious because those status files are no longer being
+maintained, so you will likely get spurious failures simply because the status
+is out of date even the tool is doing what it should.
 
 Eventually, this way of running tests should be removed, along with the status
 files.
@@ -351,35 +339,57 @@ The new entrypoint is "test.dart":
 $ ./tools/sdks/dart-sdk/bin/dart tools/test.dart -n analyzer-asserts-mac
 ```
 
-This ultimately uses the same test runner and works similar to "test.py", with
-a couple of key differences:
+This ultimately uses the same test runner and works similar to "test.py",
+except reads test status from the **results database**.
 
-*   Instead of using status files to determine the status of each test, it
-    reads from the **results database**.
+### Finding a configuration
 
-*   Instead of hand-crafting a configuration using flags like `-c` and `-r`,
-    you can only select a named configuration.
+Reading a several thousand line JSON file to find the name of the configuration
+that matches the way you want to run a batch of tests is not fun. Usually, you
+know what compiler and runtime you want to test, and you want something that
+can run on your local machine. To help you find a configuration that matches
+that, the test runner has a `--find-configurations` option.
 
-The first point necessitates the second. Since the results database
-is the source of truth for prior test status, and that database is populated
-by the bots, we only have statuses for a specific set of named points in the
-giant potential configuration manifold.
+Pass that, and the test runner prints out the list of configuration names that
+match an optional set of filters you provide, which can be any combination of:
 
-Status files work using arbitrary boolean expressions so, *in theory* they
-define the status for all possible configurations. In practice, users
-maintaining the status files only test a subset of the possible configurations
-when authoring these expressions, so they may evaluate to unintented values if
-you wander off into uncharted regions of the configuration space.
+```
+-m, --mode
+      Mode in which to run the tests.
+
+-c, --compiler
+      How the Dart code should be compiled or statically processed.
+
+-r, --runtime
+      Where the tests should be run.
+
+    --nnbd
+      Which set of non-nullable type features to use.
+
+-a, --arch
+      The architecture to run tests for.
+
+-s, --system
+      The operating system to run tests on.
+```
+
+If you don't provide them, then `mode` defaults to `release`, `system` to your
+machine's OS, and `arch` to `x64`. If you don't want those default filters, you
+can use `all` for any of those options to not filter by that.
+
+Pass `--help` to the test runner to see the allowed values for all of these.
+
+### Local configurations
 
 You typically want to run the tests locally using the same configuration that
 the status results are pulled from. It would be strange, for example, to use the
 status of some dart2js configuration to define the expected outcome of a batch
 of VM tests.
 
-But the bots don't always every configuration and sometimes there is a "nearby"
-configuration to what you want to run that will work for what you're testing
-locally. The common case is if you're running tests on a Mac but the bot only
-tests a Linux config. Results don't often vary by platform, so you can just
+But the bots don't always test every configuration and sometimes there is a
+"nearby" configuration to what you want to run that will work for what you're
+testing locally. The common case is if you're running tests on a Mac but the bot
+only tests a Linux config. Results don't often vary by platform, so you can just
 use the Linux results for your local run. To do that, there is an extra flag:
 
 ```sh
@@ -652,6 +662,18 @@ Using a single invocation to report all errors requires our tools to do decent
 error recovery and detect and report multiple errors. But our users expect that
 behavior anyway, and this lets us validate that and get a significant
 performance benefit.
+
+#### Web static errors
+
+Most static errors are reported by all Dart tools. The implementation of that
+error reporting either comes from analyzer or the CFE and the above two static
+error categories `[analyzer]` and `[cfe]` cover almost all static error tests.
+
+However, the web compilers DDC and dart2js also have a few additional static
+restrictions they place on Dart. Code that fails to meet those restrictions
+produces compile-time errors. We have static error tests for those too, and
+they use a separate `[web]` marker comment. Those tests are run on DDC and
+dart2js to ensure the error is reported.
 
 #### Divergent errors
 
