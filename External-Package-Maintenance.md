@@ -97,7 +97,8 @@ at a time and then the old behavior can be removed once everything is migrated.
     you are _completely_ confident they are safe to ignore.
 -   Add a git tag with the version that was published. Check other tags in the
     repo to decide whether to include a leading `v` in the tag. New repositories
-    should prefer to include the `v`. In a mono repo, start the tag with the
+    should prefer to include the `v`. In a
+    [mono repo](https://en.wikipedia.org/wiki/Monorepo), start the tag with the
     name of the package. For example
     [`build_runner-v1.7.0`](https://github.com/dart-lang/build/tree/build_runner-v1.7.0).
     Be sure to `git push --tags` after adding a tag.
