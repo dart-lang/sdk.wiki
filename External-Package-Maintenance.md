@@ -87,7 +87,9 @@ at a time and then the old behavior can be removed once everything is migrated.
 ## Publishing a package
 
 -   Always sync the package into google3 before publishing so that it can be
-    validated against a larger corpus of code.
+    validated against a larger corpus of code. If the package rolls with SDK
+    it should be updated in DEPS and published only after the next successful
+    SDK roll.
 -   Open a PR which removes the trailing `-dev` from the version in both the
     pubspec and the changelog. It is OK to do this in the same PR as another
     change if that change should be published immediately.
