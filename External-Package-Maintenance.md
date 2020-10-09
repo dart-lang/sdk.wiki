@@ -51,8 +51,8 @@ are other minor breaking changes that should come with it.
 -   Search the code for `@deprecated` members and remove them.
 
 In most packages a breaking version bump should be rare. Before making a breaking
-a breaking change you should weight many factors against the value provided by
-the change. Some of these factors include:
+change you should weight many factors against the value provided by the change.
+Some of these factors include:
 
 ### How many packages depend on this package?
 
@@ -62,10 +62,10 @@ changes if they were actually broken by the changes.
 ### Will this change cause downstream breaking changes in other packages?
 
 Be very careful about changes like this - as they can have much larger cascading
-affects.
+effects.
 
-**Example**: Changing a sync api to be async. This could cause other packages to
-change their apis to also be async, so they also have to do a breaking change.
+**Example**: Changing a sync API to be async. This could cause other packages to
+change their APIs to also be async, so they also have to do a breaking change.
 
 ### Does this change break any internal projects?
 
