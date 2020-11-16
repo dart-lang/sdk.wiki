@@ -44,7 +44,7 @@ $ git cherry-pick #HASH_FROM_MASTER_THAT_NEEDS_CHERRY_PICKING
 ### Step 3
 Then, build and run the tests, and ensure that all tests are passing. 
 
-If it does not merge cleanly please supply a patch by fixing merge conflicts locally and uploading a CL by doing `git cl upload`, and link to the review in the merge request.
+If it does not merge cleanly please supply a patch by fixing merge conflicts locally and uploading a changelist (CL) by doing `git cl upload`, and link to the review in the merge request. The CL needs to be reviewed (`Code-Review: +1`) like any other CL but will be landed by a release engineer. Do not land it yourself!
 
 ### Step 4
 Finally, please file an issue using the template.
