@@ -1,6 +1,6 @@
 # Null safety migration stats
 
-This page contains stats for the migration of packages on [pub.dev][]
+This page contains stats for the migration of packages on [pub.dev](https://pub.dev)
 to Dart's [sound null safety](https://dart.dev/null-safety) feature.
 
 The data below is based on the following criteria:
