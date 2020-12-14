@@ -9,6 +9,13 @@ The data below is based on the following criteria:
 * Package is unblocked for starting migrating to null safety: All direct dep of the package support null safety
 * Blocking score: The number of packages (incl. transitive deps) only blocked from null-safety migration by this package. If a package is blocked by N dependencies, then it only contributes with a blocking score of 1/N.
 
+_Note_: Pub.dev also has a list of
+[packages with null safety](https://pub.dev/packages?unlisted=1&prerelease-null-safe=1).
+This may show a slightly lower count than the "raw" counts below, as some
+categories of packages (e.g. those
+[marked discontinued](https://dart.dev/tools/pub/publishing#discontinue))
+are not shown in the pub.dev search UI.
+
 # Summary:
 
 ## Package counts (each package counts only once)
