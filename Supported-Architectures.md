@@ -6,3 +6,5 @@
 | Linux  | ia32, x64, armv7, armv8  | x64, armv7, armv8 |
 | macOS  | ia32, x64  | x64 |
 | Windows | ia32, x64 | x64 |
+
+Past versions of the Dart VM also supported mipsel, armv6 and armv5te.
