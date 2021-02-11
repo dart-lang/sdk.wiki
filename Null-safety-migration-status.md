@@ -20,13 +20,13 @@ are not shown in the pub.dev search UI.
 
 ## Package counts (each package counts only once)
 ```
-packages with null safety:                   719
+packages with null safety:                   813
 
-packages without null safety total:          15787
-packages without null safety blocked:        4888
-packages without null safety unblocked:      10899
+packages without null safety total:          15843
+packages without null safety blocked:        4460
+packages without null safety unblocked:      11383
 
-packages in total (w. Dart 2.12 support):    16506
+packages in total (w. Dart 2.12 support):    16656
 ```
 
 
@@ -36,160 +36,154 @@ packages in total (w. Dart 2.12 support):    16506
 
 Top 50 by blocking score (unblocked for migr.):
 ```
-  dio                                       236.3   Yes
+  dio                                       261.9   Yes
   shared_aws_api                            216.5   Yes
-  analyzer                                  199.2   No
-  path_provider                             195.6   Yes
-  shared_preferences                        184.0   No
-  build                                      81.5   No
-  source_gen                                 60.5   No
-  pointycastle                               59.2   Yes
-  package_info                               54.1   Yes
-  permission_handler                         50.4   No
-  web_socket_channel                         46.0   Yes
-  dart_style                                 36.2   No
-  google_maps_flutter                        36.0   No
-  _fe_analyzer_shared                        35.3   Yes
-  hex                                        34.9   Yes
-  image_picker                               33.8   No
-  flutter_webview_plugin                     32.5   Yes
-  redux                                      30.8   Yes
-  cached_network_image                       30.2   No
+  build                                     114.4   Yes
+  source_gen                                 83.8   No
+  permission_handler                         57.9   No
+  dart_style                                 49.0   Yes
+  web_socket_channel                         48.6   Yes
+  hex                                        43.4   Yes
+  google_maps_flutter                        38.4   No
+  flutter_webview_plugin                     35.3   Yes
+  cached_network_image                       34.0   No
+  flutter_cache_manager                      33.2   Yes
+  redux                                      31.9   Yes
   angel_framework                            27.8   No
-  flutter_cache_manager                      24.8   No
-  io                                         24.6   Yes
-  angular                                    22.8   No
-  code_builder                               22.4   Yes
-  http_server                                21.9   Yes
-  build_config                               21.5   No
-  encrypt                                    20.7   No
-  quiver_hashcode                            17.1   Yes
-  build_runner                               17.0   No
+  encrypt                                    27.5   Yes
+  build_config                               26.5   No
+  io                                         26.3   Yes
+  code_builder                               26.2   Yes
+  angular                                    22.9   No
+  http_server                                22.1   Yes
+  flutter_secure_storage                     20.9   Yes
+  json_serializable                          20.1   No
+  quiver_hashcode                            18.6   Yes
+  build_runner                               18.4   No
+  get                                        17.7   Yes
+  universal_html                             16.9   Yes
   foundation_fluttify                        16.8   Yes
-  uri                                        16.7   Yes
-  json_serializable                          16.6   No
-  universal_html                             15.8   Yes
-  flutter_secure_storage                     15.7   Yes
+  uri                                        16.8   Yes
+  firebase_storage                           16.4   No
   dart2_constant                             15.4   Yes
-  get                                        15.0   Yes
-  mango_ui                                   14.5   Yes
-  event_bus                                  14.3   Yes
-  flare_flutter                              14.0   No
-  auto_size_text                             13.9   Yes
+  mango_ui                                   15.0   Yes
+  event_bus                                  14.8   Yes
+  flare_flutter                              14.5   No
+  flutter_spinkit                            14.0   Yes
   stagexl                                    13.8   Yes
-  flutter_spinkit                            13.0   Yes
-  firebase_storage                           12.3   No
-  mustache                                   12.3   Yes
-  enum_to_string                             12.2   Yes
-  charts_flutter                             11.9   No
-  flame                                      11.9   Yes
-  syncfusion_flutter_core                    11.8   Yes
-  colorize                                   11.8   Yes
-  firebase                                   11.5   Yes
+  mustache                                   13.6   Yes
+  firebase                                   13.3   Yes
+  enum_to_string                             12.6   Yes
+  flame                                      12.6   Yes
+  resource                                   12.2   Yes
+  charts_flutter                             12.1   No
+  syncfusion_flutter_core                    12.0   Yes
+  colorize                                   11.9   Yes
+  pubspec_parse                              11.8   No
+  flutter_inappwebview                       11.6   Yes
+  flutter_map                                11.5   No
+  hive_flutter                               11.4   Yes
+  google_fonts                               11.1   Yes
+  ocg_app                                    11.0   No
+  console                                    10.7   Yes
 ```
 
 
 # New packages with null safety support last 7 days
 
 ```
-packages published last 7 days where latest version is null-safe (99):
-  http                                     2021-01-29      0.13.0-nullsafety.0
-  path_provider_linux                      2021-02-04      0.2.0-nullsafety
-  xdg_directories                          2021-02-03      0.2.0-nullsafety.1
-  path_provider_macos                      2021-02-03      0.0.5-nullsafety
-  shared_preferences_platform_interface    2021-02-02      2.0.0-nullsafety
-  shared_preferences_macos                 2021-02-04      0.0.2-nullsafety
-  cloud_firestore                          2021-02-03      0.17.0-1.0.nullsafety.0
-  cloud_firestore_platform_interface       2021-02-03      4.0.0-1.0.nullsafety.0
-  cloud_firestore_web                      2021-02-03      0.4.0-1.0.nullsafety.0
-  firebase_messaging                       2021-02-03      9.0.0-1.0.nullsafety.0
-  firebase_messaging_platform_interface    2021-02-03      2.0.0-1.0.nullsafety.0
-  firebase_messaging_web                   2021-02-03      0.2.0-1.0.nullsafety.0
-  html                                     2021-02-01      0.15.0-nullsafety.0
-  carousel_slider                          2021-01-30      4.0.0-nullsafety.0
-  hive                                     2021-01-31      1.6.0-nullsafety.2
-  shelf                                    2021-01-29      1.0.0-nullsafety.0
-  transparent_image                        2021-01-29      2.0.0-nullsafety.0
-  cross_file                               2021-01-29      0.3.0-nullsafety
-  google_maps_webservice                   2021-01-30      0.0.20-nullsafety.0
-  flutter_markdown                         2021-02-03      0.6.0-nullsafety.0
-  pdf                                      2021-02-03      3.0.0-nullsafety.0
-  googleapis_auth                          2021-01-29      1.0.0-nullsafety.0
-  riverpod                                 2021-02-01      0.13.0-nullsafety.1
-  flutter_riverpod                         2021-02-04      0.13.0-nullsafety.2
-  csv                                      2021-02-01      5.0.0-nullsafety.0
-  printing                                 2021-02-03      5.0.0-nullsafety.0
-  just_audio                               2021-02-02      0.7.0-nullsafety.1
-  just_audio_web                           2021-02-02      0.3.0-nullsafety.1
-  just_audio_platform_interface            2021-02-02      3.0.0-nullsafety.1
-  hooks_riverpod                           2021-02-04      0.13.0-nullsafety.2
-  grpc                                     2021-02-01      3.0.0-nullsafety.0
-  hydrated_bloc                            2021-01-31      7.0.0-nullsafety.0
-  bazel_worker                             2021-02-04      1.0.0-nullsafety.0
-  copy_with_extension                      2021-02-02      2.0.0-nullsafety.1
-  hasura_connect                           2021-01-29      3.0.0-nullsafety.0
-  otp                                      2021-02-01      3.0.0-nullsafety.0
-  oauth1                                   2021-02-03      2.0.0-nullsafety.0
-  subtitle_wrapper_package                 2021-02-03      2.0.0-nullsafety.0
-  share_plus                               2021-02-04      2.0.0-nullsafety.0
-  share_plus_linux                         2021-02-04      2.0.0-nullsafety.0
-  share_plus_windows                       2021-02-04      0.2.0-nullsafety.0
-  share_plus_platform_interface            2021-02-04      2.0.0-nullsafety.0
-  share_plus_web                           2021-02-04      0.2.0-nullsafety.0
-  blurhash_dart                            2021-01-31      1.0.0-nullsafety.0
-  jdenticon_dart                           2021-01-29      2.0.0-nullsafety.0
-  xrange                                   2021-01-31      2.0.0-nullsafety.0
-  giphy_get                                2021-01-31      1.1.2+1
-  flex_color_scheme                        2021-02-04      2.0.0-nullsafety.1
-  replay_bloc                              2021-01-31      0.0.1-nullsafety.0
-  copy_with_extension_gen                  2021-02-02      2.0.0-nullsafety.1
-  dart_twitter_api                         2021-02-03      0.4.0-nullsafety.0
-  dapackages                               2021-02-01      1.5.0-nullsafety.0
-  superellipse_shape                       2021-02-01      0.2.0-nullsafety.0
-  xml_rpc                                  2021-02-01      0.4.0-nullsafety.0
-  dartros                                  2021-02-01      0.1.0-nullsafety.1
-  snapshot                                 2021-01-29      0.2.0-nullsafety.0
-  actionlib_msgs                           2021-02-01      0.1.0-nullsafety.0
-  rosgraph_msgs                            2021-02-01      0.1.0-nullsafety.0
-  std_msgs                                 2021-02-01      0.1.0-nullsafety.0
-  dart_websocket                           2021-01-29      1.0.0
-  msix                                     2021-02-03      0.2.0-nullsafety.0
-  geometry_msgs                            2021-02-01      0.1.0-nullsafety.0
-  dev_test                                 2021-02-01      0.15.0-nullsafety.0
-  expandable_sliver_list                   2021-02-01      4.0.0-nullsafety.0
-  otp_consent                              2021-02-04      2.0.0-nullsafety.1
-  flutter_fader                            2021-02-01      2.0.0-nullsafety.1
-  sensor_msgs                              2021-02-01      0.1.0-nullsafety.0
-  vicodin                                  2021-02-02      1.0.5-nullsafety.0
-  android_alarm_manager_plus               2021-02-03      0.7.0-nullsafety.0
-  battery_plus_platform_interface          2021-02-04      0.3.0-nullsafety.0
-  android_intent_plus                      2021-02-02      0.5.0-nullsafety.1
-  battery_plus_macos                       2021-02-04      0.2.0-nullsafety.0
-  es_compression                           2021-02-02      2.0.0-nullsafety.0
-  bdd_widget_test                          2021-01-31      1.0.0-nullsafety.0
-  pedantic_sensuikan1973                   2021-01-29      2.0.0
-  csv_localizations                        2021-02-02      0.9.0-nullsafety.0
-  client_information                       2021-02-04      2.0.0-nullsafety.0
-  unleash                                  2021-01-31      0.2.0-nullsafety.0
-  firebase_auth_rest                       2021-02-04      2.0.0-nullsafety.0
-  webview_flutter_x5                       2021-02-03      2.0.0-nullsafety.4
-  socketlabs                               2021-01-29      0.1.0-nullsafety.1
-  pixel_border                             2021-01-31      2.0.0-nullsafety.0
-  isolate_json                             2021-01-31      2.0.0-nullsafety.1
-  hive_crdt                                2021-02-01      1.0.1-nullsafety.1
-  dart_pad_widget                          2021-01-29      2.0.0-nullsafety.0
-  value_t2_annotation                      2021-01-29      1.0.7-nullsafety.2
-  xcodeproj                                2021-01-29      0.2.0-nullsafety.0
-  yaml_localizations                       2021-01-29      0.4.0-nullsafety.0
-  length_unit                              2021-02-02      0.0.1
-  esp_rainmaker                            2021-02-01      1.0.0-nullsafety.1
-  flutter_class_parser                     2021-02-02      0.0.2
-  browser_routes                           2021-01-30      1.0.0-nullsafety.1
-  transition_x                             2021-02-01      2.0.0-nullsafety.0
-  async_value                              2021-02-01      0.0.1
-  responsive_screen_utils                  2021-02-03      0.0.2
-  automatic_spring_animation               2021-01-31      0.0.1-dev.2
-  morphable_shape                          2021-02-04      0.0.3
-  lyrics_parser                            2021-02-03      1.0.0-nullsafety.0
-  dartros_msgutils                         2021-02-01      0.1.0-nullsafety.1
+packages published last 7 days where latest version is null-safe (93):
+  path_provider                            2021-02-05      2.0.0-nullsafety
+  shared_preferences                       2021-02-09      2.0.0-nullsafety
+  shared_preferences_linux                 2021-02-08      0.0.4-nullsafety
+  shared_preferences_web                   2021-02-08      0.2.0-nullsafety
+  shared_preferences_windows               2021-02-08      0.0.3-nullsafety
+  image_picker                             2021-02-08      0.7.0-nullsafety
+  image_picker_platform_interface          2021-02-04      2.0.0-nullsafety
+  package_info                             2021-02-05      0.5.0-nullsafety
+  analyzer                                 2021-02-10      1.0.0
+  _fe_analyzer_shared                      2021-02-10      16.0.0
+  flutter_local_notifications_platform_interface 2021-02-06      3.0.0-nullsafety.0
+  auto_size_text                           2021-02-07      3.0.0-nullsafety.0
+  pointycastle                             2021-02-05      3.0.0-nullsafety.2
+  flutter_typeahead                        2021-02-10      3.0.0-nullsafety.0
+  email_validator                          2021-02-10      2.0.0-nullsafety
+  screenshot                               2021-02-10      1.0.0-nullsafety.1
+  sensors                                  2021-02-09      0.5.0-nullsafety
+  infinite_scroll_pagination               2021-02-06      3.0.0-nullsafety.0
+  app_review                               2021-02-09      2.1.0-nullsafety.0
+  adaptive_dialog                          2021-02-08      0.10.0+4
+  easy_web_view                            2021-02-09      1.4.0-nullsafety
+  quick_actions                            2021-02-09      0.5.0-nullsafety
+  focus_detector                           2021-02-06      2.0.0-nullsafety.0
+  wifi_info_flutter_platform_interface     2021-02-09      2.0.0-nullsafety
+  auto_size_text_field                     2021-02-09      1.0.0-nullsafety.1
+  file_testing                             2021-02-09      3.0.0
+  dart_date                                2021-02-09      1.1.0-nullsafety.0
+  simple_logger                            2021-02-09      1.8.0+1
+  protoc_plugin                            2021-02-11      20.0.0
+  giphy_picker                             2021-02-09      2.0.0-nullsafety.0
+  geolocator_web                           2021-02-10      2.0.0-nullsafety.0
+  expandable_text                          2021-02-07      2.0.0-nullsafety.0
+  data_tables                              2021-02-09      1.1.1-nullsafety.0
+  disposable_provider                      2021-02-09      2.3.0
+  file_selector_platform_interface         2021-02-08      2.0.0-nullsafety.0
+  built_redux                              2021-02-08      8.0.0-nullsafety.0
+  ml_linalg                                2021-02-04      13.0.0-nullsafety.0
+  pedantic_mono                            2021-02-08      1.11.0+2
+  ios_platform_images                      2021-02-08      0.2.0-nullsafety
+  file_selector_windows                    2021-02-06      0.0.2
+  file_selector_macos                      2021-02-06      0.0.3
+  geocode                                  2021-02-08      1.0.0-nullsafety.0
+  gviz                                     2021-02-09      0.4.0
+  flutter_sodium                           2021-02-05      0.2.0-nullsafety.1
+  subscription_holder                      2021-02-10      2.1.0
+  file_selector_linux                      2021-02-06      0.0.2
+  breakpoint                               2021-02-09      1.1.0-nullsafety.0
+  fast_rsa                                 2021-02-07      1.4.0-nullsafety.2
+  openpgp                                  2021-02-07      1.2.0-nullsafety.3
+  nyxx                                     2021-02-11      1.1.0-dev.2
+  ml_dataframe                             2021-02-08      0.5.0-nullsafety.0
+  ml_preprocessing                         2021-02-09      6.0.0-nullsafety.0
+  cqrs                                     2021-02-08      5.0.0-nullsafety.0
+  cupertino_controllers                    2021-02-09      1.0.2-nullsafety.1
+  isar_flutter                             2021-02-07      0.0.4
+  share_plus_macos                         2021-02-06      0.1.0-nullsafety.0
+  dynamic_tabs                             2021-02-10      1.1.1-nullsafety.2
+  nyxx_commander                           2021-02-09      1.1.0-dev.1
+  flutter_acrcloud                         2021-02-10      0.1.0
+  iso_calendar                             2021-02-07      1.0.0-nullsafety.0
+  katana                                   2021-02-11      0.8.0-nullsafety.9
+  google_language_fonts                    2021-02-09      2.0.0-nullsafety.0
+  model_notifier                           2021-02-11      0.8.0-nullsafety.9
+  katana_firebase                          2021-02-11      0.8.0-nullsafety.7
+  deleteable_tile                          2021-02-07      0.0.1-nullsafety.1
+  yaml2podo                                2021-02-05      0.1.30
+  flutter_statusbarcolor_ns                2021-02-07      0.3.0-nullsafety
+  memoizer_annotation                      2021-02-08      1.0.0-nullsafety4
+  katana_routing                           2021-02-11      0.8.0-nullsafety.5
+  expansion_widget                         2021-02-08      0.0.1-nullsafety.0
+  desktop                                  2021-02-04      0.1.1-2.12.0-0
+  ghost                                    2021-02-05      2.0.0-nullsafety.0
+  nyxx_extensions                          2021-02-09      1.1.0-dev.1
+  features                                 2021-02-10      1.1.0-nullsafety
+  super_string                             2021-02-06      1.0.0-nullsafety.1
+  loggable                                 2021-02-10      1.1.0
+  flutter_web_gl                           2021-02-11      0.0.1-nullsafety.0
+  dart_firebase                            2021-02-09      1.0.0-nullsafety.1
+  responsive_styled_widget                 2021-02-08      0.0.1
+  opengl_es_bindings                       2021-02-11      1.0.0-pre
+  wma_connectivity                         2021-02-11      0.0.1-nullsafety.1
+  page_flip_builder                        2021-02-10      0.1.0-nullsafety.2
+  camera_hijack_nullsafe                   2021-02-11      0.0.1-hns.6
+  adi_helpers                              2021-02-09      1.0.7-nullsafety2
+  nyxx_interactions                        2021-02-11      1.1.0-dev.1
+  firebase_model_notifier                  2021-02-11      0.8.0-nullsafety.4
+  slivers                                  2021-02-10      0.0.1+1
+  calc                                     2021-02-11      0.2.1
+  teledart_app                             2021-02-10      0.0.1-dev.1
+  uhst                                     2021-02-07      0.0.1-nullsafety.0
+  fetch                                    2021-02-10      0.0.3
+  mocktail_image_network                   2021-02-08      0.0.1-dev.1
+  dartx_nullsafety                         2021-02-09      0.6.0-nullsaftety.0
 ```
