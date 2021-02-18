@@ -14,6 +14,10 @@ All projects assume familiarity with Dart (and sometimes Flutter). Aspiring appl
 Applicants are welcome to find and fix bugs in [Dart](https://github.com/dart-lang/sdk) or some of the [packages written by the Dart team](https://pub.dev/publishers/dart.dev/packages). However, getting reviews can take a long time as code owners may be busy working on new features. So instead of requiring applicants to fix a _good first bug_, we
 suggest that applicants write a working code sample relevant for the proposed project.
 
+The code sample can be attached to the application as a [gist](https://gist.github.com/), or simply github repository. Suggested ideas for code samples include:
+
+
+
 :warning: TODO: Clear directions for sample code.
 
 **Do not spend too much energy on this piece of sample code**, we just want to see
@@ -40,7 +44,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 Write a standalone pub server following the [hosted pub repository specification](https://github.com/dart-lang/pub/blob/master/doc/repository-spec-v2.md). Goal could be to allow vendors to host private pub repositories for commercial packages, and/or facilitate internally mirroring of pub.dev for organizations with outgoing network restrictions. In addition to implementing a server, certain tweaks to the `pub` tool might be required for authentication with 3rd party servers.
 
 **Getting Started**
-Figure out how to make a webserver in Dart using shelf](https://pub.dev/packages/shelf),
+Figure out how to make a webserver in Dart using [shelf](https://pub.dev/packages/shelf),
 workout how to render HTML templates, convert Dart to JS for use clientside,
 handle REST requests and generally familarize yourself with the Dart server stack.
 
