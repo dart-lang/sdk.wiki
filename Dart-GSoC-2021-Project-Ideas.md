@@ -30,6 +30,45 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ----
 
+## **Idea:** Standalone pub-server
+
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
+ - **Difficulty**: medium
+ - **Skills**: dart, http, html, css, jwt,
+
+**Description**:
+Write a standalone pub server following the [hosted pub repository specification](https://github.com/dart-lang/pub/blob/master/doc/repository-spec-v2.md). Goal could be to allow vendors to host private pub repositories for commercial packages, and/or facilitate internally mirroring of pub.dev for organizations with outgoing network restrictions. In addition to implementing a server, certain tweaks to the `pub` tool might be required for authentication with 3rd party servers.
+
+**Getting Started**
+Figure out how to make a webserver in Dart using shelf](https://pub.dev/packages/shelf),
+workout how to render HTML templates, convert Dart to JS for use clientside,
+handle REST requests and generally familarize yourself with the Dart server stack.
+
+----
+
+## **Idea:** Extends git source in `pubspec.yaml` to understand tags
+
+ - **Possible Mentor(s)**: `sigurdm@google.com`, `jonasfj@google.com`
+ - **Difficulty**: advanced
+ - **Skills**: dart, git-wizardry,
+
+**Description**:
+Currently, `pubspec.yaml` can contain
+[git dependencies](https://dart.dev/tools/pub/dependencies#git-packages).
+However, `pub` does not support walking through the list of tags in a git repository
+and finding all versions of the `pubspec.yaml` in the repository. Hence, a git
+dependency always has exactly one version. What if `pub` could find all versions
+of a package from a git repository, and use those versions in the solver.
+
+**Getting Started**
+Explore existing support for `git` dependencies in Dart, figure out how to work
+with `--references` in git repositories, as well as commands for listing a
+specific file `pubspec.yaml` from various tags in a repository. Explore to what
+extend tags and files can be listed remotely without downloading
+the entire repository.
+
+----
+
 ## **Idea:** SPDX license detection package
 
  - **Possible Mentor(s)**: `jonasfj@google.com`
@@ -39,7 +78,8 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 **Description**:
 Write a Dart package for detecting SPDX license from a `LICENSE` file following
-the [SPDX License List Matching Guidelines](https://spdx.org/spdx-license-list/matching-guidelines).
+the [SPDX License List Matching Guidelines](https://spdx.org/spdx-license-list/matching-guidelines)
+or text similarity like [licensee](https://github.com/licensee/licensee) does.
 A goal would be properly represent the license of a package on pub.dev with an
 SPDX identifier.
 Stretch goal might be to handle `LICENSE` files with multiple licenses and
@@ -49,6 +89,7 @@ display an SPDX license expression on pub.dev.
 Try writing a small sample program that can fetch one of the [SPDX master files](https://github.com/spdx/license-list-XML/tree/master/src) and print it to terminal as
 markdown. Don't make it too perfect, just figure out how to parse the XML.
 For the proposal, it would be valuable to include:
+ * Comparison of text similarity approach to SPDX matching guidelines,
  * References to relevant documentation.
  * A discussion of strategies for handling complicated cases with multiple
    licenses in the same file.
