@@ -14,14 +14,10 @@ All projects assume familiarity with Dart (and sometimes Flutter). Aspiring appl
 Applicants are welcome to find and fix bugs in [Dart](https://github.com/dart-lang/sdk) or some of the [packages written by the Dart team](https://pub.dev/publishers/dart.dev/packages). However, getting reviews can take a long time as code owners may be busy working on new features. So instead of requiring applicants to fix a _good first bug_, we
 suggest that applicants write a working code sample relevant for the proposed project.
 
-The code sample can be attached to the application as a [gist](https://gist.github.com/), or simply github repository. Suggested ideas for code samples include:
-
-
-
-:warning: TODO: Clear directions for sample code.
+The code sample can be attached to the application as a [gist](https://gist.github.com/), or simply github repository. Suggested ideas below includes proposed "Good Sample Projects".
 
 **Do not spend too much energy on this piece of sample code**, we just want to see
-that you can code something relevant. Be aware that we have a limited number of
+that you can code something relevant -- and that this sample code can run and do something non-trivial. Be aware that we have a limited number of
 mentors available, and will only be able to accept a few applicants.
 
 Applications can be submitted through the [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com/) website. Students are encouraged to submit draft proposals, ideally linking to a Google Docs with permission for mentors to comment. See also the [student guide](https://google.github.io/gsocguides/student/writing-a-proposal) on writing a proposal.
@@ -43,10 +39,11 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 **Description**:
 Write a standalone pub server following the [hosted pub repository specification](https://github.com/dart-lang/pub/blob/master/doc/repository-spec-v2.md). Goal could be to allow vendors to host private pub repositories for commercial packages, and/or facilitate internally mirroring of pub.dev for organizations with outgoing network restrictions. In addition to implementing a server, certain tweaks to the `pub` tool might be required for authentication with 3rd party servers.
 
-**Getting Started**
+**Good Sample Project**
 Figure out how to make a webserver in Dart using [shelf](https://pub.dev/packages/shelf),
-workout how to render HTML templates, convert Dart to JS for use clientside,
-handle REST requests and generally familarize yourself with the Dart server stack.
+workout how to render HTML templates, convert Dart to JS for use client-side,
+handle REST requests and generally familiarize yourself with the Dart server stack.
+A hello world server than can serve files from disk, show some HTML and handle a simple REST request in JSON would be a good sample project.
 
 ----
 
@@ -64,12 +61,13 @@ and finding all versions of the `pubspec.yaml` in the repository. Hence, a git
 dependency always has exactly one version. What if `pub` could find all versions
 of a package from a git repository, and use those versions in the solver.
 
-**Getting Started**
+**Good Sample Project**
 Explore existing support for `git` dependencies in Dart, figure out how to work
 with `--references` in git repositories, as well as commands for listing a
 specific file `pubspec.yaml` from various tags in a repository. Explore to what
 extend tags and files can be listed remotely without downloading
 the entire repository.
+A good sample project, might be able to output `pubspec.yaml` for all tags in `git` given a specific git repository and path to `pubspec.yaml`.
 
 ----
 
@@ -118,7 +116,7 @@ For the proposal, it would be valuable to include:
 **Description**:
 {{description}}
 
-**Getting Started**
+**Good Sample Project**
 {{how to get started; good first bugs; ideas for code samples; warm-up exercises}}
 
 ----
