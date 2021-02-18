@@ -105,7 +105,7 @@ For the proposal, it would be valuable to include:
 
 ## **Idea:** Build a Cronet-based HTTP package with `dart:ffi` and `package:ffigen`
 
- - **Possible Mentor(s)**: `dacoharkes@google.com`
+ - **Possible Mentor(s)**: `dacoharkes@google.com`, `mannprerak2@gmail.com`
  - **Difficulty**: advanced
  - **Skills**: Dart, `dart:ffi`, API design, HTTP
 
