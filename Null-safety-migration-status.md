@@ -20,13 +20,13 @@ are not shown in the pub.dev search UI.
 
 ## Package counts (each package counts only once)
 ```
-packages with null safety:                   922
+packages with null safety:                   1096
 
-packages without null safety total:          15867
-packages without null safety blocked:        4401
-packages without null safety unblocked:      11466
+packages without null safety total:          15853
+packages without null safety blocked:        4162
+packages without null safety unblocked:      11691
 
-packages in total (w. Dart 2.12 support):    16789
+packages in total (w. Dart 2.12 support):    16949
 ```
 
 
@@ -36,170 +36,230 @@ packages in total (w. Dart 2.12 support):    16789
 
 Top 50 by blocking score (unblocked for migr.):
 ```
-  dio                                       267.5   Yes
+  dio                                       279.9   Yes
   shared_aws_api                            216.5   Yes
-  build                                     115.7   Yes
-  source_gen                                 84.2   No
-  permission_handler                         59.4   No
-  dart_style                                 49.5   Yes
-  web_socket_channel                         48.3   Yes
-  hex                                        42.9   Yes
-  google_maps_flutter                        39.4   Yes
-  flutter_webview_plugin                     36.4   Yes
-  cached_network_image                       35.4   No
-  flutter_cache_manager                      34.2   Yes
-  redux                                      31.9   Yes
-  angel_framework                            27.8   No
-  encrypt                                    27.5   Yes
+  build                                     117.3   Yes
+  source_gen                                 85.5   No
+  permission_handler                         61.9   Yes
+  cached_network_image                       51.4   Yes
+  dart_style                                 51.3   Yes
+  hex                                        41.7   Yes
+  flutter_webview_plugin                     38.4   Yes
+  encrypt                                    28.7   Yes
+  angel_framework                            28.3   No
+  code_builder                               27.3   Yes
   build_config                               27.2   No
-  io                                         27.2   Yes
-  code_builder                               26.5   Yes
-  angular                                    22.9   No
-  http_server                                22.1   Yes
-  flutter_secure_storage                     21.2   Yes
-  json_serializable                          20.1   No
-  build_runner                               18.5   No
-  universal_html                             18.1   Yes
-  get                                        17.7   Yes
+  angular                                    23.9   No
+  http_server                                22.7   Yes
+  json_serializable                          20.7   No
+  build_runner                               19.0   No
+  universal_html                             19.0   Yes
+  get                                        18.3   Yes
+  quiver_hashcode                            17.1   Yes
   foundation_fluttify                        16.8   Yes
-  quiver_hashcode                            16.6   Yes
+  flutter_spinkit                            15.6   Yes
+  event_bus                                  15.2   Yes
   mango_ui                                   15.0   Yes
-  event_bus                                  14.9   Yes
-  flare_flutter                              14.7   No
-  flutter_spinkit                            14.6   Yes
-  firebase                                   14.5   Yes
+  flare_flutter                              14.9   No
   dart2_constant                             14.2   Yes
-  syncfusion_flutter_core                    14.0   Yes
+  mustache                                   13.9   Yes
   stagexl                                    13.8   Yes
-  mustache                                   13.7   Yes
+  syncfusion_flutter_core                    13.0   Yes
+  resource                                   12.8   Yes
   charts_flutter                             12.7   No
-  enum_to_string                             12.6   Yes
+  colorize                                   12.6   Yes
   flame                                      12.6   Yes
-  colorize                                   12.4   Yes
-  resource                                   12.2   Yes
-  pubspec_parse                              11.8   No
-  flutter_inappwebview                       11.7   Yes
+  pubspec_parse                              12.5   No
+  photo_view                                 11.5   Yes
   flutter_map                                11.4   No
-  ocg_app                                    11.1   No
-  basic_utils                                11.0   Yes
-  console                                    10.7   Yes
-  flare_dart                                 10.6   Yes
-  angel_container                            10.6   Yes
-  chopper                                    10.5   Yes
+  angel_container                            10.8   Yes
+  flare_dart                                 10.8   Yes
+  console                                    10.8   Yes
+  chopper                                    10.6   Yes
+  ocg_app                                    10.6   No
+  swiss_knife                                10.5   No
+  awareframework_core                        10.5   No
+  latlong                                    10.2   No
+  gql                                        10.2   Yes
+  postgres                                   10.1   Yes
+  intl_translation                           10.0   No
+  jaguar_serializer                           9.9   Yes
+  jaguar                                      9.7   No
+  isolate                                     9.7   Yes
 ```
 
 
 # New packages with null safety support last 7 days
 
 ```
-packages published last 7 days where latest version is null-safe (109):
-  google_fonts                             2021-02-12      2.0.0-nullsafety.0
-  google_maps_flutter_platform_interface   2021-02-16      2.0.0-nullsafety.1
-  firebase_storage                         2021-02-18      8.0.0-1.0.nullsafety.1
-  firebase_storage_web                     2021-02-18      0.2.0-1.0.nullsafety.1
-  firebase_storage_platform_interface      2021-02-18      2.0.0-1.0.nullsafety.1
-  camera                                   2021-02-18      0.8.0-nullsafety.1
-  camera_platform_interface                2021-02-11      2.0.0-nullsafety
-  hive_flutter                             2021-02-18      1.0.0-nullsafety.0
-  flutter_signin_button                    2021-02-16      2.0.0-nullsafety.0
-  url_launcher_web                         2021-02-16      2.0.0-nullsafety
-  background_fetch                         2021-02-18      1.0.0-nullsafety.1
-  states_rebuilder                         2021-02-17      4.0.0-nullsafety.0+1
-  bottom_navy_bar                          2021-02-17      6.0.0-nullsafety.0
-  bloc_test                                2021-02-11      8.0.0-nullsafety.0
-  moor_flutter                             2021-02-14      4.0.0-nullsafety
-  back_button_interceptor                  2021-02-15      5.0.0-nullsafety.1
-  image_picker_for_web                     2021-02-13      2.0.0-nullsafety
-  matrix4_transform                        2021-02-13      2.0.0-nullsafety.1
-  globbing                                 2021-02-17      1.0.0
-  file_utils                               2021-02-17      1.0.0
-  uri                                      2021-02-17      1.0.0
-  android_alarm_manager                    2021-02-12      2.0.0-nullsafety
-  crypto_keys                              2021-02-14      0.2.0-nullsafety.2
-  jose                                     2021-02-16      0.3.0-nullsafety.2
-  x509                                     2021-02-16      0.2.0-nullsafety.3
-  http_extensions                          2021-02-17      1.0.0
-  http_extensions_cache                    2021-02-17      1.0.0
-  easy_logger                              2021-02-15      0.0.2-nullsafety
-  network_to_file_image                    2021-02-13      3.0.0-nullsafety.1
-  align_positioned                         2021-02-13      2.0.0-nullsafety.1
-  wifi_info_flutter                        2021-02-12      2.0.0-nullsafety
-  assorted_layout_widgets                  2021-02-13      4.0.0-nullsafety.1
-  github                                   2021-02-17      7.1.0-nullsafe.0
-  indexed_list_view                        2021-02-15      2.0.0-nullsafety.1
-  dotenv                                   2021-02-14      3.0.0-nullsafety.0
-  weak_map                                 2021-02-15      2.0.0-nullsafety.1
-  animated_size_and_fade                   2021-02-13      2.0.0-nullsafety.1
-  flutter_reactive_ble                     2021-02-13      3.0.0-nullsafety.0
-  device_info_plus_web                     2021-02-17      1.0.0-nullsafety.0
-  device_info_plus_platform_interface      2021-02-17      1.0.0-nullsafety.0
-  bloc_provider                            2021-02-12      0.8.0
-  device_info_plus                         2021-02-17      1.0.0-nullsafety.0
-  device_info_plus_linux                   2021-02-17      1.0.0-nullsafety.0
-  flutter_screen_lock                      2021-02-17      2.0.0-nullsafety
-  flex_color_picker                        2021-02-15      2.0.0-nullsafety.0
-  time_range                               2021-02-17      0.6.0
-  route_observer_mixin                     2021-02-12      1.5.0+1
-  date_range_form_field                    2021-02-16      1.0.0-nullsafety.2
-  sticky_infinite_list                     2021-02-14      4.0.0-nullsafety.0
-  vsync_provider                           2021-02-12      0.5.0
-  image_pixels                             2021-02-13      2.0.0-nullsafety.1
-  test_process                             2021-02-17      2.0.0
-  dart_random_choice                       2021-02-15      0.1.0-nullsafety.0
-  google_api_headers                       2021-02-18      0.2.0-nullsafety.0
-  fhir_yaml                                2021-02-16      0.3.0-nullsafety.0
-  device_info_plus_macos                   2021-02-17      1.0.0-nullsafety.0
-  flutter_gravatar                         2021-02-16      2.0.2
-  dartdap                                  2021-02-15      0.5.0
-  flutter_command                          2021-02-16      1.0.0-nullsafety.1
-  masamune                                 2021-02-18      0.8.0-nullsafety.10
-  http_extensions_retry                    2021-02-17      1.0.0
-  application_icon                         2021-02-14      2.0.0-nullsafety.0
-  dargon2                                  2021-02-11      2.0.0
-  http_extensions_base_url                 2021-02-17      1.0.0
-  ktx                                      2021-02-18      1.1.5-nullsafety
-  books_finder                             2021-02-15      3.0.0-nullsafety
-  http_extensions_headers                  2021-02-17      1.0.0
-  quiver_log                               2021-02-17      2.0.0-nullsafety.0
-  sketcher                                 2021-02-18      1.1.6
-  dateable                                 2021-02-18      3.0.0
-  singleton                                2021-02-18      0.0.3-nullsafety
-  floating_text                            2021-02-18      0.1.0-nullsafety.1
-  device_info_plus_windows                 2021-02-17      1.0.0-nullsafety.0
-  eva_color                                2021-02-17      1.2.0-null-safety
-  posix                                    2021-02-17      2.0.0-nullsafety.1
-  stacktrace_impl                          2021-02-17      2.0.0
-  tree_iterator                            2021-02-17      2.0.0
-  object_map                               2021-02-17      1.0.0-nullsafety+0
-  flutter_object_map                       2021-02-17      1.0.0-nullsafety+0
-  completer_ex                             2021-02-17      2.0.0
-  qrool                                    2021-02-15      0.0.1-259.9.beta
-  extensions_pack                          2021-02-17      0.0.8
-  localization_table                       2021-02-16      1.0.0-nullsafty.0
-  color_theme                              2021-02-13      1.0.0-nullsafety
-  rx_simplify                              2021-02-15      0.0.2-dev.1
-  rx_simplify_flutter                      2021-02-16      0.0.3-dev.1
-  vrouter                                  2021-02-16      1.0.0-nullsafety.3
-  http_extensions_protobuf                 2021-02-17      1.0.0
-  kindness                                 2021-02-16      2.0.0
-  gesture_callbacks                        2021-02-14      1.0.0-nullsafety
-  flutter_tapers                           2021-02-13      0.1.0-0
-  jwt_io                                   2021-02-14      1.1.6
-  flutter_fancy_tree_view                  2021-02-12      0.1.0-nullsafety.0
-  drawable                                 2021-02-16      0.1.0
-  ui_color                                 2021-02-14      1.20210214.0
-  bottom_popup_menu_button                 2021-02-13      0.0.1
-  simulated_annealing                      2021-02-15      0.1.3-nullsafety
-  result_class                             2021-02-17      1.0.0-nullsafety.1
-  pubglobalupdate                          2021-02-17      0.5.0
-  route_tree                               2021-02-17      1.0.0-nullsafety
-  native_button_view                       2021-02-15      0.0.1
-  modal_progress_hud_nsn                   2021-02-18      0.1.0-nullsafety-1
-  dartz_serializable                       2021-02-18      0.2.0-nullable.1
-  twitter_intent                           2021-02-13      1.0.0-nullsafety.1
-  percent_indicator_nullsafe               2021-02-18      3.0.0-nullsafety.9001
-  chest_flutter                            2021-02-13      0.1.0-0
-  web_toast                                2021-02-18      1.0.2-nullsafety
-  win32_suspend_process                    2021-02-17      0.1.2
-  qr_scanner                               2021-02-18      0.0.2-259.9.beta
+packages published last 7 days where latest version is null-safe (169):
+  flutter_cache_manager                    2021-02-25      3.0.0-nullsafety.0
+  permission_handler_platform_interface    2021-02-25      3.0.0
+  google_maps_flutter                      2021-02-24      2.0.0
+  firebase_analytics                       2021-02-25      7.1.0
+  firebase                                 2021-02-23      9.0.0
+  firebase_analytics_web                   2021-02-25      0.2.0
+  firebase_analytics_platform_interface    2021-02-25      1.1.0
+  web_socket_channel                       2021-02-19      2.0.0
+  flutter_secure_storage                   2021-02-21      4.0.0
+  io                                       2021-02-25      1.0.0
+  shelf_web_socket                         2021-02-24      1.0.0
+  firebase_database                        2021-02-25      6.1.0
+  flutter_inappwebview                     2021-02-25      5.0.3-nullsafety.1
+  firebase_dynamic_links                   2021-02-25      0.8.0
+  shelf_static                             2021-02-24      1.0.0
+  shelf_packages_handler                   2021-02-24      3.0.0
+  fl_chart                                 2021-02-19      0.20.0-nullsafety1
+  basic_utils                              2021-02-23      3.0.0-nullsafety.0
+  firebase_remote_config                   2021-02-25      0.9.0-dev.0
+  table_calendar                           2021-02-22      3.0.0-nullsafety.0
+  animated_text_kit                        2021-02-22      4.0.0
+  http_client_helper                       2021-02-25      0.3.1
+  signature                                2021-02-23      4.0.0-nullsafety
+  firebase_performance                     2021-02-25      0.6.0
+  redux                                    2021-02-23      5.0.0
+  firebase_ml_vision                       2021-02-25      0.11.0
+  in_app_purchase                          2021-02-25      0.4.1
+  flutter_facebook_auth                    2021-02-25      3.0.0-nullsafety.0
+  flutter_facebook_auth_platform_interface 2021-02-25      2.0.0-nullsafety.1
+  flutter_facebook_auth_web                2021-02-25      2.0.0-nullsafety.1
+  mailer                                   2021-02-25      4.0.0
+  flutter_native_splash                    2021-02-19      1.0.0
+  bot_toast                                2021-02-19      4.0.0+1
+  oktoast                                  2021-02-24      3.0.0
+  map_launcher                             2021-02-23      2.0.0-nullsafety.0
+  native_stack_traces                      2021-02-23      0.4.0
+  cookie_jar                               2021-02-22      2.0.0
+  flutter_isolate                          2021-02-24      2.0.0-nullsafety.0
+  photo_manager                            2021-02-25      1.0.0-nullsafety.0
+  firebase_in_app_messaging                2021-02-25      0.4.0
+  flutter_appauth                          2021-02-21      1.0.0-nullsafety.0
+  flutter_appauth_platform_interface       2021-02-24      3.0.0-nullsafety.2
+  faker                                    2021-02-21      2.0.0-rc.1
+  amazon_cognito_identity_dart_2           2021-02-22      1.0.0-nullsafety.0
+  cron                                     2021-02-24      0.3.0
+  package_info_plus                        2021-02-25      1.0.0-nullsafety.1
+  package_info_plus_linux                  2021-02-25      1.0.0-nullsafety.1
+  package_info_plus_platform_interface     2021-02-25      1.0.0-nullsafety.1
+  package_info_plus_macos                  2021-02-25      1.0.0-nullsafety.1
+  package_info_plus_windows                2021-02-25      1.0.0-nullsafety.1
+  package_info_plus_web                    2021-02-25      1.0.0-nullsafety.1
+  dart_internal                            2021-02-23      0.2.0
+  expansion_tile_card                      2021-02-19      2.0.0
+  flutter_state_notifier                   2021-02-20      0.7.0
+  system_info                              2021-02-19      1.0.0
+  flutter_archive                          2021-02-22      3.0.0
+  google_api_availability                  2021-02-23      3.0.0
+  custom_refresh_indicator                 2021-02-23      1.0.0-nullsafety.0
+  dbus                                     2021-02-23      0.2.1
+  black_hole_flutter                       2021-02-25      0.3.0
+  executor                                 2021-02-23      2.2.2
+  connectivity_plus                        2021-02-22      0.9.0-nullsafety.0
+  connectivity_plus_macos                  2021-02-22      0.5.0-nullsafety.0
+  connectivity_plus_platform_interface     2021-02-22      0.5.0-nullsafety.0
+  connectivity_plus_web                    2021-02-22      0.7.0-nullsafety.0
+  connectivity_plus_linux                  2021-02-22      0.4.0-nullsafety.1
+  web_scraper                              2021-02-24      0.1.4
+  wechat_assets_picker                     2021-02-25      5.0.0-nullsafety.5
+  file_selector                            2021-02-25      0.8.0
+  flutter_lorem                            2021-02-21      2.0.0
+  fast_immutable_collections               2021-02-21      2.0.0-nullsafety.2
+  flutter_file_dialog                      2021-02-22      2.0.0
+  flutter_grid_button                      2021-02-25      2.0.0-nullsafety.0+1
+  crypt                                    2021-02-20      4.0.1
+  flutter_dropzone                         2021-02-24      2.0.0-nullsafety.3
+  nepali_utils                             2021-02-23      3.0.1
+  drawerbehavior                           2021-02-25      2.0.0+4
+  flutter_dropzone_web                     2021-02-24      2.0.0-nullsafety.3
+  flutter_dropzone_platform_interface      2021-02-24      2.0.0-nullsafety.3
+  platform_info                            2021-02-18      3.0.0-nullsafety.1
+  holding_gesture                          2021-02-23      1.0.0-dev
+  ini                                      2021-02-23      2.1.0-beta
+  rx_shared_preferences                    2021-02-24      2.0.0-nullsafety.0
+  multiple_localization                    2021-02-21      0.2.0-nullsafety.0
+  rx_storage                               2021-02-24      1.0.0-nullsafety.0
+  connectivity_plus_windows                2021-02-22      0.2.0-nullsafety.0
+  queue                                    2021-02-23      3.0.0-nullsafety.0
+  wechat_camera_picker                     2021-02-25      2.0.0-nullsafety.4
+  nepali_date_picker                       2021-02-23      5.0.0
+  puppeteer                                2021-02-25      2.0.0
+  i18n                                     2021-02-24      3.0.0-nullsafety
+  pointer_interceptor                      2021-02-18      0.9.0
+  flutter_vpn                              2021-02-24      0.10.0
+  flutter_fortune_wheel                    2021-02-23      0.4.1
+  punycode                                 2021-02-25      1.0.0
+  calendar_time                            2021-02-23      2.0.0-nullsafety.0
+  objectid                                 2021-02-23      2.0.0-nullsafety.0
+  fhir                                     2021-02-23      0.3.0-nullsafety.0
+  ulid                                     2021-02-25      2.0.0
+  flamingo                                 2021-02-19      2.0.0-nullsafety.0
+  clean_framework                          2021-02-19      0.4.0
+  file_selector_web                        2021-02-25      0.8.1
+  cupertino_list_tile                      2021-02-25      0.2.0-nullsafety.0
+  azure_application_insights               2021-02-24      2.0.0
+  conditional_wrapper                      2021-02-24      2.0.0-nullsafety
+  function_tree                            2021-02-24      0.8.0-dev.1
+  firebase_ml_custom                       2021-02-25      0.2.0
+  espresso                                 2021-02-23      0.1.0
+  hsluv                                    2021-02-23      1.1.1
+  mvvm_builder                             2021-02-22      3.0.0-null.safety
+  multiline                                2021-02-18      3.0.0-nullsafety.0
+  fhir_at_rest                             2021-02-23      0.3.0-nullsafety.0
+  random_color_scheme                      2021-02-23      0.1.1
+  material_snackbar                        2021-02-23      2.0.0-nullsafety.1
+  hop_swipe_cards                          2021-02-24      2.0.0-nullsafety.1
+  flutter_qjs                              2021-02-22      0.3.6
+  unsplash_client                          2021-02-19      1.0.0
+  glass_kit                                2021-02-22      2.0.0-nullsafety.1
+  flutter_image_utilities                  2021-02-22      1.0.0
+  pubspec2                                 2021-02-18      1.0.0
+  enhanced_meteorify                       2021-02-22      3.0.0-nullsafety.3
+  battery_plus_linux                       2021-02-22      0.3.0-nullsafety.1
+  desktop_notifications                    2021-02-19      0.2.0
+  battery_plus_web                         2021-02-19      0.4.0-nullsafety.0
+  battery_plus_windows                     2021-02-19      0.3.0-nullsafety.0
+  coordinator_layout                       2021-02-25      1.0.0+1
+  ansi_logger                              2021-02-19      2.0.2
+  sensors_plus_web                         2021-02-22      1.0.0-nullsafety.0
+  sensors_plus_platform_interface          2021-02-22      1.0.0-nullsafety.0
+  pub_release                              2021-02-25      6.0.1
+  bluez                                    2021-02-23      0.1.1
+  sensors_plus                             2021-02-22      1.0.0-nullsafety.0
+  color_blindness                          2021-02-23      0.1.0
+  strict_config                            2021-02-20      2.0.1
+  battery_plus                             2021-02-22      1.0.0-nullsafety.0
+  gl_dart                                  2021-02-20      1.0.0-nullsafety.0
+  glfw_dart                                2021-02-21      1.0.0-nullsafety.0
+  vmiso                                    2021-02-23      2.0.0-nullsafety.0
+  pref                                     2021-02-20      2.0.0-nullsafety
+  libusb                                   2021-02-19      0.3.23-nullsafety.0
+  fsm2                                     2021-02-19      2.0.1
+  fhir_auth                                2021-02-24      0.3.0-nullsafety.5
+  keep_keyboard_popup_menu                 2021-02-24      2.0.0-nullsafety.0
+  on_upgrade                               2021-02-24      1.0.0-nullsafety.3
+  drop_zone                                2021-02-23      1.0.1
+  conventional                             2021-02-21      0.0.2-pre
+  gg_value                                 2021-02-24      0.0.9+3
+  cbl_native                               2021-02-23      1.1.0
+  layoutr                                  2021-02-24      1.0.0-nullsafety.0
+  fhir_bulk                                2021-02-23      0.3.0-nullsafety.0
+  clean_settings_nnbd                      2021-02-23      0.1.0
+  qrolo                                    2021-02-19      0.0.2-nullsafety.1.2.12.0-259.9.beta
+  flutter_analyzer                         2021-02-20      1.0.0+2
+  rpc_gen                                  2021-02-25      0.1.1
+  gg_once_per_cycle                        2021-02-24      0.0.1+2
+  to_string_pretty                         2021-02-20      1.1.0-nullsafety.1
+  json_serializable_fic                    2021-02-24      0.0.1-nullsafety.0
+  yeet                                     2021-02-22      0.0.1
+  route_tree_flutter                       2021-02-21      1.0.0-nullsafety
+  jetlog                                   2021-02-19      1.0.0-rc.3
+  iroute                                   2021-02-20      0.1.0-dev.1
+  investec_open_api                        2021-02-21      0.1.0-nullsafety
+  humanizer                                2021-02-25      0.0.1-nullsafety
+  flutter_player                           2021-02-22      0.0.1
+  simple_api                               2021-02-25      0.0.3
+  firebase_remote_config_platform_interface 2021-02-25      0.2.0-dev.0
+  fhir_uscore                              2021-02-25      0.3.0-nullsafety.5
+  testify                                  2021-02-22      0.0.2-nullsafety.1
+  cbl_ffi                                  2021-02-23      0.1.0
 ```
