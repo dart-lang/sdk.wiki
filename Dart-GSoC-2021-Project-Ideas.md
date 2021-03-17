@@ -26,7 +26,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ----
 
-## **Idea:** {{IntelliJ Live Templates}}
+## **Idea:** IntelliJ Live Templates
 
  - **Possible Mentor(s)**: `jwren@google.com`
  - **Difficulty**: medium
