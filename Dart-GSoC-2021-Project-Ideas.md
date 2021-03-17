@@ -26,7 +26,18 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ----
 
-:warning: TODO: Insert additional good ideas from our draft document.
+## **Idea:** {{IntelliJ Live Templates}}
+
+ - **Possible Mentor(s)**: `jwren@google.com`
+ - **Difficulty**: medium
+ - **Skills**: Dart, Flutter, Java
+
+**Description**:
+
+Curate and implement live templates in the Flutter and Dart IntelliJ plugins.  After this, the candidate may work in other feature areas of the Dart and Flutter IntelliJ plugin stack.
+
+**Good Sample Project**
+To start follow the directions here, https://github.com/flutter/flutter-intellij/blob/master/CONTRIBUTING.md, to get the Flutter plugin for IntelliJ compiling and running locally from source.  Review the current set of provided templates here in these files in GitHub, then review the feature in other languages and frameworks with an eye on having our live templates feel consistent with IntelliJ.
 
 ----
 
