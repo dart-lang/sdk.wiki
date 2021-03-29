@@ -6,7 +6,6 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * `jonasfj@google.com`
  * `dacoharkes@google.com`
  * `jwren@google.com`
- * `sigurdm@google.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -43,7 +42,7 @@ To start follow the directions here, https://github.com/flutter/flutter-intellij
 
 ## **Idea:** Standalone pub-server
 
- - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`
  - **Difficulty**: medium
  - **Skills**: dart, http, html, css, jwt,
 
@@ -60,7 +59,7 @@ A hello world server than can serve files from disk, show some HTML and handle a
 
 ## **Idea:** Extends git source in `pubspec.yaml` to understand tags
 
- - **Possible Mentor(s)**: `sigurdm@google.com`, `jonasfj@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`
  - **Difficulty**: advanced
  - **Skills**: dart, git-wizardry,
 
