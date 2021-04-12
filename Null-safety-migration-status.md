@@ -88,7 +88,9 @@ Top 50 by blocking score (unblocked for migr.):
   data_connection_checker                     6.2   Yes
 ```
 
+# New packages with null safety support last 7 days
 
+```
 packages published last 7 days where latest version is null-safe (280):
   validators                               2021-04-08      3.0.0
   eventify                                 2021-04-11      1.0.0
