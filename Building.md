@@ -17,26 +17,20 @@
 Dart uses some new C++ features from C++11 (previously called C++0x).  Compilers that support these features
 are GCC version 4.8 (4.6 is known not to work) and Microsoft Visual Studio 2017 or newer (available in a free community edition for many users).  The clang compiler for linux, included in the Dart distribution, and the compilers used by Xcode on macOS (previously called OS X) are also known to work.
 
-## Python 2 
+## Python 
 
-Dart SDK current requires Python 2 to build as our build scripts are not compatible with Python 3. 
+Dart SDK requires Python 3 to build. 
 
 If you default installation is Python 3 you could workaround this by using `virtualenv`: 
 
-```
-$ virtualenv .env -p python2
-$ source .env/bin/activate
-# Can now run Dart SDK build scripts
-```
-
-On Windows you should instead ensure that `python.bat` wrapper from `depot_tools` comes ahead of any other python binaries in your `PATH` as per [these](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_get_depot_tools) instructions.
+On Windows you should ensure that `python.bat` wrapper from `depot_tools` comes ahead of any other python binaries in your `PATH` as per [these](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_get_depot_tools) instructions. There are still some steps that require python2 on Windows for now, but Python 3 also has to be available in the path.
 
 ## Linux
 
 Install build tools:
 
 ```bash
-sudo apt-get install g++-multilib git python curl
+sudo apt-get install g++-multilib git python3 curl
 ```
 
 Install Chromium's [depot tools](http://dev.chromium.org/developers/how-tos/install-depot-tools):
