@@ -76,6 +76,7 @@ You can choose whatever name you want for the directory to check dart out in, he
 ```bash
 mkdir dart-sdk
 cd dart-sdk
+# On Windows, this needs to be run in a shell with Administrator rights.
 fetch dart
 ```
 
