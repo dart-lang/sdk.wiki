@@ -93,7 +93,7 @@ cd dart-sdk/sdk
 ./tools/build.py --no-goma --mode release --arch x64 create_sdk
 ```
 
-The output will be in `out/ReleaseX64/dart_sdk` on Linux and Windows, and `xcodebuild/ReleaseX64/dart_sdk` on MacOS.
+The output will be in `out/ReleaseX64/dart-sdk` on Linux and Windows, and `xcodebuild/ReleaseX64/dart-sdk` on MacOS.
 
 Build the 32-bit SDK:
 
@@ -101,7 +101,7 @@ Build the 32-bit SDK:
 cd dart-sdk/sdk
 ./tools/build.py --no-goma --mode release --arch ia32 create_sdk
 ```
-The output will be in `out/ReleaseIA32/dart_sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart_sdk` on MacOS.
+The output will be in `out/ReleaseIA32/dart-sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart-sdk` on MacOS.
 
 See also [building for ARM](https://github.com/dart-lang/sdk/wiki/Building-Dart-SDK-for-ARM-processors).
 
