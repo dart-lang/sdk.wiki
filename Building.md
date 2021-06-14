@@ -21,8 +21,6 @@ are GCC version 4.8 (4.6 is known not to work) and Microsoft Visual Studio 2017 
 
 Dart SDK requires Python 3 to build. 
 
-If you default installation is Python 3 you could workaround this by using `virtualenv`: 
-
 On Windows you should ensure that `python.bat` wrapper from `depot_tools` comes ahead of any other python binaries in your `PATH` as per [these](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_get_depot_tools) instructions. There are still some steps that require python2 on Windows for now, but Python 3 also has to be available in the path.
 
 ## Linux
