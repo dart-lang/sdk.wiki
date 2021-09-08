@@ -27,10 +27,10 @@ These snapshots are CPU architecture specific, so a snapshot created by an x64 V
 
 # AOT Application Snapshots (app-aot)
 
-There is also an *app-aot* variant that does not use a training run, but compiles the entire program starting from main ahead-of-time (AOT). These snapshots can be generated using `dart2aot` script and can be run using `dartaotruntime` binary, both included with SDK starting from version 2.4. 
+There is also an *app-aot* variant that does not use a training run, but compiles the entire program starting from main ahead-of-time (AOT). These snapshots can be generated using the `dart compile aot-snapshot` command and can be run using `dartaotruntime` binary, both included with SDK starting from version 2.4. 
 
 ```
-$ dart2aot hello.dart hello.dart.aot
+$ dart compile aot-snapshot hello.dart -o hello.dart.aot
 $ dartaotruntime hello.dart.aot
 Hello, world! 
 ```
