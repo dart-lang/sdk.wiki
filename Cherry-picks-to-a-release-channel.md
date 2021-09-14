@@ -2,7 +2,7 @@ With the Dart and Flutter joint release process, we're using a combined [Dart & 
 
 **Note**: This process applies to bugs and regressions. Feature work is not considered for cherrypicking and will need to wait for the next release.
 
-# The cherry pick process
+## The cherry pick process
 1. A issue is opened, triaged by subteams, ...
 1. Issue fixed and verified in master
 1. Engineer checks the CL merges cleanly to the destination branch
