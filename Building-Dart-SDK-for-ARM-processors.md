@@ -8,7 +8,7 @@ If you are building natively on the device you will be running on, you can skip 
 
 ## Linux
 
-If you are running Ubuntu, you can obtain a cross-compiler by doing the following:	
+If you are running Debian/Ubuntu, you can obtain a cross-compiler by doing the following:	
 
 ```	
 $ sudo apt-get install g++-arm-linux-gnueabihf  # For 32-bit ARM (ARMv7)	
@@ -23,7 +23,7 @@ Follow instructions under "One-time Setup" under Android
 
 ## Linux
 
-On Ubuntu, simply do:
+With the default Debian/Ubuntu toolchains, simply do:
 
 ```
 $ ./tools/build.py --no-goma -m release -a arm create_sdk
@@ -36,8 +36,6 @@ You can use a different toolchain using the -t switch. For example, if the path 
 ```
 $ ./tools/build.py --no-goma -m release -a arm -t /path/to/toolchain/prefix create_sdk
 ```
-
-The default clang cross-compiler toolchain will target ARMv7 processors. The Dart VM also supports ARMv6 (e.g. RaspberryPi), and has experimental support ARMv5TE processors (e.g. Lego Mindstorm). For those processors, you will need to provide your own compiler toolchain.
 
 You can also build a Dart VM and SDK supporting arm64 processors:
 
