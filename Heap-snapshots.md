@@ -18,7 +18,7 @@ The predecessors of an object are the objects that directly reference it.
 
 ### Dominators
 
-In a heap dominator tree, an object X is a parent of object Y if every path from the root to Y goes through X. This allows you to find "choke points" that are holding onto a lot of memory. If an object becomes garbage, all its children in the dominator tree become garbage as well.
+In a heap [dominator](https://en.wikipedia.org/wiki/Dominator_(graph_theory)) tree, an object X is a parent of object Y if every path from the root to Y goes through X. This allows you to find "choke points" that are holding onto a lot of memory. If an object becomes garbage, all its children in the dominator tree become garbage as well.
 
 ![Graph theory dominators](images/dominators.svg)
 ![Observatory dominators](images/observatory-dominators.png)
