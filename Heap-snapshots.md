@@ -5,6 +5,67 @@ The [VM service protocol](https://github.com/dart-lang/sdk/blob/main/runtime/vm/
 
 ## Concepts
 
+```dart
+class R {
+  var field1;
+  var field2;
+}
+class A {
+  var field1;
+  var field2;
+}
+class B {
+  var field1;
+  var field2;
+}
+class C {
+  var field1;
+  var field2;
+}
+class D {
+  var field1;
+  var field2;
+  var field3;
+}
+class E {
+  var field1;
+  var field2;
+}
+class F {
+  var field1;
+  var field2;
+}
+class G {
+  var field1;
+  var field2;
+}
+
+var root;
+
+main() {
+    var r = new R();
+    var a = new A();
+    var b = new B();
+    var c = new C();
+    var d = new D();
+    var e = new E();
+    var f = new F();
+    var g = new G();
+    r.field1 = a;
+    r.field2 = b;
+    a.field1 = c;
+    b.field1 = c;
+    b.field2 = d;
+    c.field1 = d;
+    d.field1 = b;
+    d.field2 = e;
+    d.field3 = f;
+    e.field1 = g;
+    f.field1 = g;
+    root = r;
+}
+```
+
 ### Successors
 
 The successors of an object are the objects it directly references, such as through an instance variable or an array element.
