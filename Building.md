@@ -87,7 +87,8 @@ fetch dart
 Build the 64-bit SDK:
 
 ```bash
-cd dart-sdk/sdk
+# From within the "dart-sdk" directory.
+cd sdk
 ./tools/build.py --no-goma --mode release --arch x64 create_sdk
 ```
 
@@ -96,7 +97,8 @@ The output will be in `out/ReleaseX64/dart-sdk` on Linux and Windows, and `xcode
 Build the 32-bit SDK:
 
 ```bash
-cd dart-sdk/sdk
+# From within the "dart-sdk" directory.
+cd sdk
 ./tools/build.py --no-goma --mode release --arch ia32 create_sdk
 ```
 The output will be in `out/ReleaseIA32/dart-sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart-sdk` on MacOS.
@@ -109,6 +111,7 @@ By default the build and test scripts select the debug binaries. You can build a
 
 We recommend that you use a local file system at least for the output of the builds. The output directory is `out` on linux, `xcodebuild` on Mac OS, and `build` on Windows.  If your code is in some NFS partition, you can link the `out` directory to a local directory:
 ```bash
+
 $ cd sdk/
 $ mkdir -p /usr/local/dart-out/
 $ ln -s -f /usr/local/dart-out/ out
