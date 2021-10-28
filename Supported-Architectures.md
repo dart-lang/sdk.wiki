@@ -4,7 +4,7 @@
 | Fuchsia | x64, armv8 | x64, armv8 |
 | iOS  | armv7, armv8  | armv7, armv8 |
 | Linux  | ia32, x64, armv7, armv8  | x64, armv7, armv8 |
-| macOS  | ia32, x64  | x64 |
+| macOS  | x64, armv8  | x64, armv8 |
 | Windows | ia32, x64 | x64 |
 
 Past versions of the Dart VM also supported mipsel, armv6 and armv5te.
