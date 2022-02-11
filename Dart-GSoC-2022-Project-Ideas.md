@@ -35,6 +35,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
  - **Possible Mentor(s)**: `{{email}}`
  - **Difficulty**: {{easy | medium | advanced}}
+ - **Project size**: {{large | small}}; ...
  - **Skills**: {{keyword}}; ...
 
 **Description**:
