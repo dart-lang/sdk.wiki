@@ -13,7 +13,7 @@ All projects assume familiarity with Dart (and sometimes Flutter). Aspiring appl
 Applicants are welcome to find and fix bugs in [Dart](https://github.com/dart-lang/sdk) or some of the [packages written by the Dart team](https://pub.dev/publishers/dart.dev/packages). However, getting reviews can take a long time as code owners may be busy working on new features. So instead of requiring applicants to fix a _good first bug_, we
 suggest that applicants write a working code sample relevant for the proposed project.
 
-The code sample can be attached to the application as a [gist](https://gist.github.com/), or simply github repository. Suggested ideas below includes proposed "Good Sample Projects".
+The code sample can be attached to the application as a [**secret** gist](https://gist.github.com/) (please use _secret gists_, and do not share these with other applicants). Suggested ideas below includes proposed "Good Sample Projects".
 
 **Do not spend too much energy on this piece of sample code**, we just want to see
 that you can code something relevant -- and that this sample code can run and do something non-trivial. Be aware that we have a limited number of
@@ -25,8 +25,41 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ----
 
+## **Idea:** JNI interop for Dart
 
-----
+ - **Possible Mentor(s)**: `dacoharkes@google.com`
+ - **Difficulty**: Hard
+ - **Project size**: Large
+ - **Skills**: Dart, Java, C
+
+**Description**:
+Use `dart:ffi` to bind Java library in Flutter through [JNI](https://developer.android.com/training/articles/perf-jni). This would ideally encompass ergonomic Dart bindings for [JNI C interface](https://github.com/openjdk/jdk/blob/master/src/java.base/share/native/include/jni.h) and a bindings generator that can scan Java code or JARs and generate Dart bindings which uses JNI.
+
+1. This project requires a way to scan Java code or JARs. For inspiration: package:ffigen scans C header files with libclang.
+2. Design data structures to hold the information. And generate the C JNI code + Dart bindings.
+3. This project needs an architecture design as well. Does it fit in package:ffigen? Or should we make a new package?
+4. Make the package work for a killer use case. What Java library would you want to use from Dart?
+
+
+## **Idea:** Detecting Semantic Version Violations
+
+ - **Possible Mentor(s)**: `jonasfj@google.com`
+ - **Difficulty**: Hard
+ - **Project size**: Large
+ - **Skills**: Dart, Static Analysis
+
+**Description**:
+Dart packages on pub.dev use [semantic versioning](https://semver.org/). We should be able to detect obvious compatibility violations. For each version of a package we can generate a JSON file with a summary of public methods/types/properties and their signatures. By comparing the summary of two package versions (which are supposed to be compatible), we should be able to detect obvious cases where semantic versioning was violated because class, member, property or type was removed or changed in a backwards incompatible manner.
+
+Naturally, not all semantic version violations can be detected. But a subset would be detectable. This could be used for scoring on pub.dev, or offered as a utility package authors can run in CI before publishing their package.
+
+**Good Sample Project**
+Create a command-line Dart application that given a Dart file will use `package:analyzer` to print a list of all exported top-level symbols.
+For example, given [`retry.dart`](https://github.com/google/dart-neats/blob/master/retry/lib/retry.dart) this application should print two lines containing `RetryOptions` and `retry`. Feel free to expand it print additional information about exported symbols, such as type, methods, etc.
+
+# :construction:  More ideas are coming :construction: 
+
+
 
 ## Template for additional ideas
 
