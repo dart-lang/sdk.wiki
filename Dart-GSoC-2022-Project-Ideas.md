@@ -40,6 +40,8 @@ Use `dart:ffi` to bind Java library in Flutter through [JNI](https://developer.a
 3. This project needs an architecture design as well. Does it fit in package:ffigen? Or should we make a new package?
 4. Make the package work for a killer use case. What Java library would you want to use from Dart?
 
+**Good Sample Project**
+Create a Flutter app that (1) calls a Java method from Dart with JNI, and (2) calls a Dart method from Java with JNI.
 
 ## **Idea:** Detecting Semantic Version Violations
 
