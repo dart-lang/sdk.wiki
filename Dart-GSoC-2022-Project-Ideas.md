@@ -29,7 +29,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
  - **Possible Mentor(s)**: `dacoharkes@google.com`
  - **Difficulty**: Hard
- - **Project size**: Large
+ - **Project size**: Large (350 hours)
  - **Skills**: Dart, Java, C
 
 **Description**:
@@ -47,7 +47,7 @@ Create a Flutter app that (1) calls a Java method from Dart with JNI, and (2) ca
 
  - **Possible Mentor(s)**: `jonasfj@google.com`
  - **Difficulty**: Hard
- - **Project size**: Large
+ - **Project size**: Large (350 hours)
  - **Skills**: Dart, Static Analysis
 
 **Description**:
