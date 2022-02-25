@@ -5,7 +5,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
 **Potential mentors**
  * `jonasfj@google.com`
  * `dacoharkes@google.com`
- * ...
+ * ... (more to come, in particular backup mentors)
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -59,8 +59,28 @@ Naturally, not all semantic version violations can be detected. But a subset wou
 Create a command-line Dart application that given a Dart file will use `package:analyzer` to print a list of all exported top-level symbols.
 For example, given [`retry.dart`](https://github.com/google/dart-neats/blob/master/retry/lib/retry.dart) this application should print two lines containing `RetryOptions` and `retry`. Feel free to expand it print additional information about exported symbols, such as type, methods, etc.
 
-# :construction:  More ideas are coming :construction: 
 
+## **Idea:** Changelog Parser for pub.dev
+
+ - **Possible Mentor(s)**: `jonasfj@google.com`
+ - **Difficulty**: Medium
+ - **Project size**: Small (175 hours)
+ - **Skills**: Dart, Parsing
+
+**Description**:
+Most packages on pub.dev contain a `CHANGELOG.md` file. When rendering this
+file we would like to parse it and link versions to sections. There is already
+some rudimentary code for parsing changelogs, but this doesn't handle
+complex cases and does not link to versions. This project would be to write
+a Dart package for parsing changelogs. Ideally, we should be able to parse
+a large percentage of the existing changelogs on pub.dev correctly. This is
+difficult because changelogs are written by hand, and different packages
+have slightly different formats.
+
+Goal is to integrate this with pub.dev, document a simple format for writing
+changelogs and successfully parse the vast majority of changelogs on pub.dev.
+
+# :construction:  More ideas are coming :construction: 
 
 
 ## Template for additional ideas
