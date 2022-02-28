@@ -5,6 +5,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
 **Potential mentors**
  * `jonasfj@google.com`
  * `dacoharkes@google.com`
+ * `sigurdm@google.com`
  * ... (more to come, in particular backup mentors)
 
 ## Project Application Process
@@ -45,7 +46,7 @@ Create a Flutter app that (1) calls a Java method from Dart with JNI, and (2) ca
 
 ## **Idea:** Detecting Semantic Version Violations
 
- - **Possible Mentor(s)**: `jonasfj@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, Static Analysis
@@ -62,7 +63,7 @@ For example, given [`retry.dart`](https://github.com/google/dart-neats/blob/mast
 
 ## **Idea:** Changelog Parser for pub.dev
 
- - **Possible Mentor(s)**: `jonasfj@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
  - **Difficulty**: Medium
  - **Project size**: Small (175 hours)
  - **Skills**: Dart, Parsing
