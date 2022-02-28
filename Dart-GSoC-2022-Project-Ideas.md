@@ -114,7 +114,7 @@ Tasks:
 * [ ] Recognize latest activity on issues and ping maintainer if they require to reply back.
 * [ ] Gather information and show them as graphs, numbers and etc to give better understanding of overall performance of the organization.
 
-**Good Sample Project** Authentication with Github and access level (authorization) or sanity checks before releasing a package.
+**Good Sample Project** Authentication with Github and access level (authorization) and keep track of all issues grouped by packages/repositories.
 
 Org: https://github.com/fluttercommunity
 
@@ -141,8 +141,8 @@ Tasks:
 * [ ] Add a better triage issue bot to help reduce duplication of issues.
 * [ ] Reduce the build time on CI/CD.
 * [ ] Add integration tests for all packages.
-* [ ] Sensors_plus missing platforms support MacOs, Linux, and Windows.
+* [ ] Sensors_plus missing platforms support for MacOs, Linux, and Windows.
 
-**Good Sample Project** Add missing functionalities to share plus, sensor plus, or network info plus.
+**Good Sample Project** Sensors_plus missing platforms support for MacOs, Linux, and Windows.
 
 Repo: https://github.com/fluttercommunity/plus_plugins/
