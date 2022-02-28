@@ -81,24 +81,43 @@ have slightly different formats.
 Goal is to integrate this with pub.dev, document a simple format for writing
 changelogs and successfully parse the vast majority of changelogs on pub.dev.
 
-# :construction:  More ideas are coming :construction: 
 
+## **Idea:** Flutter Community Admin Dashboard
 
-## Template for additional ideas
-
-```md
-## **Idea:** {{title}}
-
- - **Possible Mentor(s)**: `{{email}}`
- - **Difficulty**: {{easy | medium | advanced}}
- - **Project size**: {{large | small}}; ...
- - **Skills**: {{keyword}}; ...
+ - **Possible Mentor(s)**: Majid Hajian ([mhadaily](https://github.com/mhadaily)), Simon Lightfoot ([slightfoot](https://github.com/slightfoot))
+ - **Difficulty**: medium
+ - **Project size**: large
+ - **Skills**: Dart, Flutter
 
 **Description**:
-{{description}}
+The Flutter Community (FC) is providing several packages to the community and pub. dev that is all maintained differently. It’s hard for Flutter Community admins to engage with all of the changes, releases, changelogs, and activities on all packages. 
 
-**Good Sample Project**
-{{how to get started; good first bugs; ideas for code samples; warm-up exercises}}
+One of the main challenges is keeping track of releases, especially allowing maintainers to trigger package releases on pub dev without giving them super admin access. 
 
-----
-```
+The FC dashboard would be an intelligent platform where it would gather information including issues, latest activity on repositories, maintainers, level of access, trigger to build and deploy to pub.dev, and more for all Admins as well as maintainers with different levels of permission. 
+
+Naturally, This dashboard is going to be an assistant to admins to figure out inactivities on different repositories and try to ping maintainers or admins in order to engage with PRs or users. 
+
+The deployment to pub.dev would also be maintained and managed on the dashboard instead of pub.dev, therefore, we would have a history of releases with full logs on who has done what. 
+
+Last but not least, it would be great to make the dashboard even smarter by adding some AI tooling that can potentially recognize issues that are not active or need to be closed or help maintainer to organize their way of working on their packages. We potentially like to see the UI done in Flutter so that we can deploy the app on all platforms if we need to! 
+
+Org: https://github.com/fluttercommunity
+
+## **Idea:** Flutter Plus Plugins
+
+ - **Possible Mentor(s)**: Majid Hajian ([mhadaily](https://github.com/mhadaily)), Miguel Beltran ([miquelbeltran](https://github.com/miquelbeltran))
+ - **Difficulty**: medium to hard
+ - **Project size**: small
+ - **Skills**: Dart, Flutter
+
+**Description**:
+Plus plugins are an essential package for Dart and Flutter community as they provide real possibilities. The plus team forked this package a few years ago and added all platform supports to be usable on Flutter applications. 
+
+The team have even added new features that made the plugins more outstanding and unique, much better than the original plugins. 
+
+Thousands of users use the plugins! Plus team requires to close as many issues as possible and extend the functionality of these packages. We have many feature requests and many bugs to fix where implementing them would bring considerable benefits to the Flutter community. 
+
+The new functionalities are not limited to only iOS and Android but also Web, Linux, Windows, and Mac. We are also looking at revamping our website, documentation, examples and introducing even more “plus” plugins to support more functionalities on all platforms. 
+
+Repo: https://github.com/fluttercommunity/plus_plugins/
