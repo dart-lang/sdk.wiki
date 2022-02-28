@@ -104,6 +104,18 @@ The deployment to pub.dev would also be maintained and managed on the dashboard 
 
 Last but not least, it would be great to make the dashboard even smarter by adding some AI tooling that can potentially recognize issues that are not active or need to be closed or help maintainer to organize their way of working on their packages. We potentially like to see the UI done in Flutter so that we can deploy the app on all platforms if we need to! 
 
+Tasks:
+
+* [ ] Authentication with Github and access level (authorization).
+* [ ] A single bot to release packages by author / maintainer request with permission.
+* [ ] Sanity checks before releasing a package.
+* [ ] Keep track of all issues grouped by packages / repositories.
+* [ ] Keep track of activity such as latest commit or number of PRs for all repositories.
+* [ ] Recognize latest activity on issues and ping maintainer if they require to reply back.
+* [ ] Gather information and show them as graphs, numbers and etc to give better understanding of overall performance of the organization.
+
+**Good Sample Project** Authentication with Github and access level (authorization) or sanity checks before releasing a package.
+
 Org: https://github.com/fluttercommunity
 
 ## **Idea:** Flutter Plus Plugins
@@ -121,5 +133,16 @@ The team have even added new features that made the plugins more outstanding and
 Thousands of users use the plugins! Plus team requires to close as many issues as possible and extend the functionality of these packages. We have many feature requests and many bugs to fix where implementing them would bring considerable benefits to the Flutter community. 
 
 The new functionalities are not limited to only iOS and Android but also Web, Linux, Windows, and Mac. We are also looking at revamping our website, documentation, examples and introducing even more “plus” plugins to support more functionalities on all platforms. 
+
+Tasks:
+
+* [ ] Add missing functionalities to share plus, sensor plus, and network info plus.
+* [ ] Close as many issues as possible.
+* [ ] Add a better triage issue bot to help reduce duplication of issues.
+* [ ] Reduce the build time on CI/CD.
+* [ ] Add integration tests for all packages.
+* [ ] Sensors_plus missing platforms support MacOs, Linux, and Windows.
+
+**Good Sample Project** Add missing functionalities to share plus, sensor plus, or network info plus.
 
 Repo: https://github.com/fluttercommunity/plus_plugins/
