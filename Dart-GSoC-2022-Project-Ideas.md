@@ -3,10 +3,12 @@ A list of Google Summer of Code project ideas for Dart.
 For GSoC related discussions please use the [dart-gsoc group](https://groups.google.com/forum/#!forum/dart-gsoc).
 
 **Potential mentors**
- * `jonasfj@google.com`
- * `dacoharkes@google.com`
- * `sigurdm@google.com`
- * ... (more to come, in particular backup mentors)
+ * Jonas Jensen ([jonasfj](https://github.com/jonasfj)) `jonasfj@google.com`
+ * Daco Harkes ([dcharkes](https://github.com/dcharkes)) `dacoharkes@google.com`
+ * Sighurd Meldgaard ([sigurdm](https://github.com/sigurdm))‎ `sigurdm@google.com`
+ * Majid Hajian ([mhadaily](https://github.com/mhadaily))
+ * Simon Lightfoot ([slightfoot](https://github.com/slightfoot))
+ * Miguel Beltran ([miquelbeltran](https://github.com/miquelbeltran))
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
