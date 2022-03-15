@@ -6,6 +6,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Jonas Jensen ([jonasfj](https://github.com/jonasfj)) `jonasfj@google.com`
  * Daco Harkes ([dcharkes](https://github.com/dcharkes)) `dacoharkes@google.com`
  * Sighurd Meldgaard ([sigurdm](https://github.com/sigurdm))‎ `sigurdm@google.com`
+ * Liam Appelbe‎ ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
  * Majid Hajian ([mhadaily](https://github.com/mhadaily))
  * Simon Lightfoot ([slightfoot](https://github.com/slightfoot))
  * Miguel Beltran ([miquelbeltran](https://github.com/miquelbeltran))
@@ -30,7 +31,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ## **Idea:** JNI interop for Dart
 
- - **Possible Mentor(s)**: `dacoharkes@google.com`
+ - **Possible Mentor(s)**: `dacoharkes@google.com`, `liama@google.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, Java, C
