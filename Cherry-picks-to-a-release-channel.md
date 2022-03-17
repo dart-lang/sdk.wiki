@@ -18,7 +18,7 @@ The new issue should contain the following information:
  * The reason for cherry pick, user impact, and a brief risk assessment (low/medium/high)
  * The `cherry-pick-review` label
 
-If approved, the scrum team will apply the proper label(s) - `cp-approved`, and one or both of `merge-to-beta` and `merge-to-stable`.
+If approved, the scrum team will apply the proper label(s) - `cherry-pick-approved`, and one or both of `merge-to-beta` and `merge-to-stable`.
 
 Then:
 1. Dart EngProd team members will perform the merge and ensure it landed.
