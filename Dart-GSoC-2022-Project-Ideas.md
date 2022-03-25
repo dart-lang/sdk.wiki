@@ -84,7 +84,6 @@ have slightly different formats.
 Goal is to integrate this with pub.dev, document a simple format for writing
 changelogs and successfully parse the vast majority of changelogs on pub.dev.
 
-
 ## **Idea:** Flutter Community Admin Dashboard
 
  - **Possible Mentor(s)**: Majid Hajian ([mhadaily](https://github.com/mhadaily)), Simon Lightfoot ([slightfoot](https://github.com/slightfoot))
@@ -101,25 +100,24 @@ The FC dashboard would be an intelligent platform where it would gather informat
 
 Naturally, This dashboard is going to be an assistant to admins to figure out inactivities on different repositories and try to ping maintainers or admins in order to engage with PRs or users. 
 
-The deployment to pub.dev would also be maintained and managed on the dashboard instead of pub.dev, therefore, we would have a history of releases with full logs on who has done what. 
+The publishing to pub.dev would also be maintained and managed on the dashboard instead of pub.dev, therefore, we would have a history of releases with full logs on who has done what. 
 
 Last but not least, it would be great to make the dashboard even smarter by adding some AI tooling that can potentially recognize issues that are not active or need to be closed or help maintainer to organize their way of working on their packages. We potentially like to see the UI done in Flutter so that we can deploy the app on all platforms if we need to! 
 
 Tasks:
 
-* [ ] Authentication with Github and access level (authorization).
-* [ ] A single bot to release packages by author / maintainer request with permission.
-* [ ] Sanity checks before releasing a package.
-* [ ] Keep track of all issues grouped by packages / repositories.
-* [ ] Keep track of activity such as latest commit or number of PRs for all repositories.
-* [ ] Recognize latest activity on issues and ping maintainer if they require to reply back.
-* [ ] Gather information and show them as graphs, numbers and etc to give better understanding of overall performance of the organization.
+* [ ] Simple login with Github only
+* [ ] Gather information and show them as graphs, numbers and etc. to give a better understanding of the overall performance of the organization 
+* [ ] Details of each repo under the orgs, such as number of issues, in active issues, closing and maintainers 
+
+Ideally the dashboard can be hosted using Firebase. A project proposal for this idea is encouraged to include an outline of what metrics/information/graphs that would be surfaced in the dashboard. 
+
 
 **Good Sample Project** Authentication with Github and access level (authorization) and keep track of all issues grouped by packages/repositories.
 
 Org: https://github.com/fluttercommunity
 
-## **Idea:** Flutter Plus Plugins
+## **Idea:** Write integration Test for Plus Plugins 
 
  - **Possible Mentor(s)**: Majid Hajian ([mhadaily](https://github.com/mhadaily)), Miguel Beltran ([miquelbeltran](https://github.com/miquelbeltran))
  - **Difficulty**: medium to hard
@@ -127,23 +125,23 @@ Org: https://github.com/fluttercommunity
  - **Skills**: Dart, Flutter
 
 **Description**:
-Plus plugins are an essential package for Dart and Flutter community as they provide real possibilities. The plus team forked this package a few years ago and added all platform supports to be usable on Flutter applications. 
+The [plus plugins](https://plus.fluttercommunity.dev/) as provided by fluttercommunity are important as they expose many platform specific APIs. These plus plugins were forked from packages maintained by Flutter a few years ago, after which additional platform support and features have been introduced.
 
-The team have even added new features that made the plugins more outstanding and unique, much better than the original plugins. 
+Thousands of users use the plugins! The plus team spends a lot of time handling issues, addressing issues and reviewing pull-requests to fix bugs, add new features and support additional platforms. This work is time consuming because minor bugs can negatively impact developers who rely on these packages for creating apps. Thus, great care is required when reviewing code and additional new features or platforms.
 
-Thousands of users use the plugins! Plus team requires to close as many issues as possible and extend the functionality of these packages. We have many feature requests and many bugs to fix where implementing them would bring considerable benefits to the Flutter community. 
+Adding integration tests for all plus plugin packages could help reduce the risk of introducing bugs when fixing bugs and adding new features or platforms.
 
-The new functionalities are not limited to only iOS and Android but also Web, Linux, Windows, and Mac. We are also looking at revamping our website, documentation, examples and introducing even more “plus” plugins to support more functionalities on all platforms. 
+This project idea is to write integration tests for all plus packages using the `integration_test` package. At a minimum it is desirable to have some tests for each plugin. But depending on much time is available, it would be attractive to expand the project to include:
+ * Testing most of the functionality using integration tests.
+ * Integration tests that work on multiple platforms.
+ * Running integration in continuous integration (Github Actions, when possible)
+ * Collecting code coverage from integration tests.
+ * Submitting code coverage statistics to coveralls.io
 
-Tasks:
+Links:
+ * [Example](https://github.com/fluttercommunity/plus_plugins/blob/main/packages/android_alarm_manager_plus/example/integration_test/android_alarm_manager_plus.dart)
+ * [Repository](https://github.com/fluttercommunity/plus_plugins/)
 
-* [ ] Add missing functionalities to share plus, sensor plus, and network info plus.
-* [ ] Close as many issues as possible.
-* [ ] Add a better triage issue bot to help reduce duplication of issues.
-* [ ] Reduce the build time on CI/CD.
-* [ ] Add integration tests for all packages.
-* [ ] Sensors_plus missing platforms support for MacOs, Linux, and Windows.
+**Good Sample Project** contribute to the [plus_plugins repository](https://github.com/fluttercommunity/plus_plugins/) by fixing small issues.
 
-**Good Sample Project** Sensors_plus missing platforms support for MacOs, Linux, and Windows.
 
-Repo: https://github.com/fluttercommunity/plus_plugins/
