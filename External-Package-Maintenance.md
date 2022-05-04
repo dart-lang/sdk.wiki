@@ -95,13 +95,14 @@ at a time and then the old behavior can be removed once everything is migrated.
     change if that change should be published immediately.
 -   `pub publish`. Don't ignore any warnings or errors reported by pub unless
     you are _completely_ confident they are safe to ignore.
--   Add a git tag with the version that was published. Check other tags in the
-    repo to decide whether to include a leading `v` in the tag. New repositories
-    should prefer to include the `v`. In a
+-   Add a git tag with the version that was published (e.g., `git tag v1.2.3`). Check
+    other tags in the repo to decide whether to include a leading `v` in the tag
+    (`git tag` or `git tag -l`). New repositories should prefer to include the `v`. In a
     [mono repo](https://en.wikipedia.org/wiki/Monorepo), start the tag with the
     name of the package. For example
     [`build_runner-v1.7.0`](https://github.com/dart-lang/build/tree/build_runner-v1.7.0).
-    Be sure to `git push --tags` after adding a tag.
+    Be sure to `git push --tags` after adding a tag. Note that you can tag a specific commit -
+    instead of just tagging head - with `git tag v1.2.3 <commit-hash>`.
 
 # Handling pull requests
 
