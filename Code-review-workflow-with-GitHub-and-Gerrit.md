@@ -38,7 +38,7 @@ Pick a branch name not existing locally nor in the remote repo, we recommend tha
 
 ## Step 5: Upload CL using 'git cl' (installed with gcl)
 
-    > git cl upload origin/master
+    > git cl upload origin/main
     > git cl web
 
 Then click on the `Start Review` button to send email to the reviewers from the Gerrit website.
@@ -47,7 +47,7 @@ Then click on the `Start Review` button to send email to the reviewers from the 
 
     > echo "better file contents" > awesome_example.txt
     > git commit -a -m "An awesomer commit"
-    > git cl upload origin/master
+    > git cl upload origin/main
 
 ## Step 7: Sync up to latest changes
 
@@ -56,29 +56,29 @@ If new changes have been made to the repo, you need sync up to the new changes b
 There are two ways to sync up:
   * merging
 
-        > git pull origin master
-        > git cl upload origin/master
+        > git pull origin main
+        > git cl upload origin/main
 
   * rebasing
 
-        > git pull --rebase origin master
-          (which is similar to first pull and merge in master, and then rebase:
-            > git checkout master
+        > git pull --rebase origin main
+          (which is similar to first pull and merge in main, and then rebase:
+            > git checkout main
             > git pull
-            > git rebase master uname_example)
-        > git cl upload origin/master
+            > git rebase main uname_example)
+        > git cl upload origin/main
 
 ## Step 8: Submit your changes
 
-    > git cl land origin/master
+    > git cl land origin/main
 
-This command will close the issue in Gerrit and submit your code directly on master.
+This command will close the issue in Gerrit and submit your code directly on main.
 
 ## Step 9: Clean up the mess
 
 After submitting, you can delete your local branch so that the repo is clean and tidy :)
  
-    > git checkout master
+    > git checkout main
     > git branch -D uname_example    # delete local branch
 
 ## Step 10: Goto step 3
