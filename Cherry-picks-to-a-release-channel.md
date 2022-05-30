@@ -1,3 +1,5 @@
+Cherry-picking is the process of selecting and merging an existing bug fix from our main development branch into a release branch (e.g. from `main` to beta or stable).
+
 With the Dart and Flutter joint release process, we're using a combined [Dart & Flutter Cherrypick Review and Approval Process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process). This document is a supplement to the main process and describes the process and flow within the Dart team.
 
 **Note**: This process applies to bugs and regressions. Feature work is not considered for cherrypicking and will need to wait for the next release.
