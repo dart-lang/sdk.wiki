@@ -37,10 +37,10 @@ those out of the way first.
     like `pkg` whose files live elsewhere and have special handling in the test
     runner.
 
-    The `_2` suffix is a vestige of the migration from Dart 1.0 to Dart 2.0.
-    Today, those contain the legacy, pre-null-safety tests, while the
-    corresponding suites without `_2` are the migrated null-safe tests.
-
+    Directories with the `_2` suffix contain pre-null-safety tests, while the
+    corresponding suites without `_2` are the null-safe tests. (The `_2`
+    suffix is a vestige of the migration from Dart 1.0 to Dart 2.0.)
+    
 *   **Test** - A test is a Dart file (which may reference other files) that the
     test runner will send to a Dart implementation and then validate the
     resulting behavior. Most test files are named with an `_test.dart` suffix.
