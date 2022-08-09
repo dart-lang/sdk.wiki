@@ -14,7 +14,7 @@ Flags should be retired once they have been in stable for a full release cycle (
 
 Example:
 
-> The Dart community has been working on implementing telepathic code generation to be released in Dart 6.2.  Users of the Dart 6.1 beta can try this experimental feature using the `telepathy=true` flag.  The feature seems to be stable and successful.  In dart 6.2 the feature is no longer behind an experimental flag and is enabled by default.  The team now cleans up the experimental flag tests and removes the flag before launching Dart 6.3.
+> The Dart community has been working on implementing telepathic code generation to be released in Dart 6.2.  Users of the Dart 6.1 beta can try this experimental feature using the `--enable-experiment=telepathy` flag.  The feature seems to be stable and successful.  In dart 6.2 the feature is no longer behind an experimental flag and is enabled by default.  The team now cleans up the experimental flag tests and removes the flag before launching Dart 6.3.
 
 ### Flag retirement work
 
