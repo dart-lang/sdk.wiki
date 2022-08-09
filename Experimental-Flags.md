@@ -22,6 +22,6 @@ Example:
 2. Ensure non-test code does not rely on experimental flags.
 3. Verify that tests in `/pkg/*` directory do not rely on experimental flags.
 4. Set `expired: true` in `tools/experimental_features.yaml` under the experimental flag entry.
-5. Run the `update scripts`.
+5. Run the update scripts to update generated flag-handling code.
 6. Alert the EngProd team of work completion.
 7. EngProd team increments the SDK version.
