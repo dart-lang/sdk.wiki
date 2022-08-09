@@ -8,13 +8,16 @@ Once there is a decision to enable the flag by default in a release, we need to 
 
 Flags should be retired once they have been in stable for a full release cycle (~3 months) and have not caused a significant amount of issues.
 
-1. Feature is developed and hidden behind a flag in beta 1 of version n.
-2. Feature flag is enabled by default in beta 1 of version n+1.
-3. Feature flag is retired in beta 1 of version n+2.
+1. Feature is developed and hidden behind a flag, which is usually made public in beta 1 of version n-1.
+2. Feature flag is enabled by default in beta 1 of version n.
+3. Feature flag is retired in beta 1 of version n+1.
+
+Typically, a feature will be experimentally available in the SDK prior to the feature being officially released, but there can be exceptions.
+Development of a feature can span several versions, either because it's a big feature like null safety, or because the feature got deprioritized like triple-shift. Feature development can also be very short and happen entirely within a single release cycle, with the experiment only available through dev-releases of version n.
 
 Example:
 
-> The Dart community has been working on implementing telepathic code generation to be released in Dart 6.2.  Users of the Dart 6.1 beta can try this experimental feature using the `--enable-experiment=telepathy` flag.  The feature seems to be stable and successful.  In dart 6.2 the feature is no longer behind an experimental flag and is enabled by default.  The team now cleans up the experimental flag tests and removes the flag before launching Dart 6.3.
+> The Dart community has been working on implementing telepathic code generation to be released in Dart 6.2.  Users of the Dart 6.1 beta can try this experimental feature using the `--enable-experiment=telepathy` flag. The feature seems to be stable and successful.  In dart 6.2 the feature is no longer behind an experimental flag and is enabled by default.  The team now cleans up the experimental flag tests and removes the flag before launching Dart 6.3.
 
 ### Flag retirement work
 
