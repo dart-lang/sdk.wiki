@@ -78,6 +78,8 @@ cd dart-sdk
 fetch dart
 ```
 
+Dart SDK uses `gclient` to manage dependencies which are described in the `DEPS` file. If you switch branches or update `sdk` checkout you need to run `gclient sync` to bring dependencies in sync with the SDK version.
+
 <a name="building"/>
 
 # Building
