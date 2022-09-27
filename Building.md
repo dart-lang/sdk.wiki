@@ -12,11 +12,6 @@
 
 # Dependencies
 
-## C++11
-
-Dart uses some new C++ features from C++11 (previously called C++0x).  Compilers that support these features
-are GCC version 4.8 (4.6 is known not to work) and Microsoft Visual Studio 2017 or newer (available in a free community edition for many users).  The clang compiler for linux, included in the Dart distribution, and the compilers used by Xcode on macOS (previously called OS X) are also known to work.
-
 ## Python 
 
 Dart SDK requires Python 3 to build. 
@@ -28,7 +23,7 @@ On Windows you should ensure that `python.bat` wrapper from `depot_tools` comes 
 Install build tools:
 
 ```bash
-sudo apt-get install g++-multilib git python3 curl
+sudo apt-get install git python3 curl
 ```
 
 Install Chromium's [depot tools](http://dev.chromium.org/developers/how-tos/install-depot-tools):
