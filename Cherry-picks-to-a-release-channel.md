@@ -1,53 +1,87 @@
-Cherry-picking is the process of selecting and merging an existing bug fix from our main development branch into a release branch (e.g. from `main` to beta or stable).
+Cherry-picking is the process of selecting and merging an existing bug fix from our main development branch into a release branch (e.g. from `main` to `beta` or `stable`) for inclusion into the next hotfix release.
 
 With the Dart and Flutter joint release process, we're using a combined [Dart & Flutter Cherrypick Review and Approval Process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process). This document is a supplement to the main process and describes the process and flow within the Dart team.
 
-**Note**: This process applies to bugs and regressions. Feature work is not considered for cherrypicking and will need to wait for the next release.
+**Note**: This process applies to bugs and regressions. Feature work is not considered for cherry picking and will need to wait for the next release.
 
-## The cherry pick process
-1. A issue is opened, triaged by subteams, ...
-1. Issue fixed and verified in master
-1. Engineer checks the CL merges cleanly to the destination branch
-1. Engineer ensures that all tests are passing
-1. Engineer or TL open a new issue (please use the [merge request template][merge-template])
-1. TPM brings the issue to the next scrum meeting for approval
+## Notice a cherry-pick is required
 
----
+Resolve the issue and land the fix on the main branch along with tests to
+confirm whether the issue was in fact fixed. Identity whether the latest beta
+and stable releases contain the issue and judge whether the fix should be
+backported. Two changelists may be required if both channels are affected.
 
-The new issue should contain the following information:
+## Upload cherry-pick as a changelist
 
- * Brief description of the problem
- * The reason for cherry pick, user impact, and a brief risk assessment (low/medium/high)
- * The `cherry-pick-review` label
-
-If approved, the scrum team will apply the proper label(s) - `cherry-pick-approved`, and one or both of `merge-to-beta` and `merge-to-stable`.
-
-Then:
-1. Dart EngProd team members will perform the merge and ensure it landed.
-1. Dart EngProd team members will open issues to notify Flutter team to cherrypick the changes (Sample: https://github.com/flutter/flutter/issues/55575)
-
-## Getting your changes ready for cherry pick
-
-### Step 1
-
-Resolve the issue and land it as a CL against the master branch. Validate that the issue was resolved in master.
-
-### Step 2
-Check that your CL merges cleanly to the stable branch (for beta, replace stable with beta):
+Cherry-pick your changelist's commit onto a new branch targeting beta or stable:
 
 ```console
 $ git fetch
 $ git new-branch --upstream origin/stable cherry
-$ git cherry-pick #HASH_FROM_MASTER_THAT_NEEDS_CHERRY_PICKING
+$ git cherry-pick --edit $commit
 ```
 
-### Step 3
-Then, build and run the tests, and ensure that all tests are passing. 
+Update the commit message accordingly:
 
-If it does not merge cleanly please supply a patch by fixing merge conflicts locally and uploading a changelist (CL) by doing `git cl upload`, and link to the review in the merge request. The CL needs to be reviewed (`Code-Review: +1`) like any other CL but will be landed by a release engineer. Do not land it yourself!
+1. Add a `[beta]` or `[stable]` gerrit hashtag at the start of the first line.
+2. Rename the `Reviewed-on` field to `Cherry-pick` to link to the original
+   changelist being cherry-picked.
+2. Remove the conflicting fields `Change-id`, `Commit-queue`, `Reviewed-by` that
+   are not true of the new changelist.
 
-### Merge to beta/stable template
+E.g.:
 
-Please use this [merge to beta/stable request template][merge-template] template.
+```
+[stable] Fix foo crash.
 
-[merge-template]: https://github.com/dart-lang/sdk/issues/new?assignees=mit-mit%2Cwhesse%2Cathomas%2Cvsmenon%2Citsjustkevin&labels=cherry-pick-review&template=1_cherry_pick.yml&title=%5BCP%5D+%3Ctitle%3E
+Avoid foo doing bar instead.
+
+Add reproducing test case.
+
+Bug: https://github.com/dart/sdk/issues/12345678
+Cherry-pick: https://dart-review.googlesource.com/c/sdk/+/12345678
+```
+
+For stable, consider adding a `CHANGELOG.md` entry about the issue or the
+release leads will write one when authoring the next patch release.
+
+Upload the changelist to gerrit for approval:
+
+```console
+git cl upload
+```
+
+Trigger a commit queue dry run and add any appropriate try builders to confirm
+the fix is correct.
+
+## Request cherry-pick approval
+
+Request approval for releasing the fix to beta/stable using
+this [cherry-pick to beta/stable request template][cherry-pick-template]:
+
+* Brief description of the problem.
+* The reason for cherry pick, user impact, and a brief risk assessment
+  (low/medium/high).
+* Link to the changelist.
+* The `cherry-pick-review` label.
+
+Edit the changelist's commit message with a link to the cherry-pick request to
+close it upon the changelist landing:
+
+```
+Fixes: https://github.com/dart/sdk/issues/56781234
+```
+
+Await the appropriate consensus and approval via the `cherry-pick-approved` for
+them or any OWNER to review the changelist.
+
+Once the cherry-pick issue is approved and the changelist is reviewed, submit it
+to the commit queue. The tryjobs will compare the test results with the previous
+commit on the beta/stable branch and fail if any regressions are introduced. If
+any regressions must be introduced, or the try builders don't work on the older
+beta/stable code, then bypass the commit queue by force submitting.
+
+The release engineers will automatically bundle the cherry-pick into the next
+hotfix release of beta/stable and no further actions are required.
+
+[cherry-pick-template]: https://github.com/dart-lang/sdk/issues/new?assignees=mit-mit%2Cwhesse%2Cathomas%2Cvsmenon%2Citsjustkevin&labels=cherry-pick-review&template=2_cherry_pick.yml&title=%5BCP%5D+%3Ctitle%3E
