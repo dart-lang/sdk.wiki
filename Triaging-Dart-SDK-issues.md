@@ -36,7 +36,7 @@
 		* Milestone flag should be changed to release X+1 or
 		* p1 issues can be changed to p2/3 and milestone flag removed
 
-## `needs-info`
+## Using the `needs-info` label
 
 If you need additional information from an issue reporter to triage or otherwise act
 on an issue, say so, and consider adding the `needs-info` label to the issue. Issues
