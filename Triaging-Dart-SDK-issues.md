@@ -40,7 +40,7 @@
 
 If you need additional information from an issue reporter to triage or otherwise act
 on an issue, say so, and consider adding the `needs-info` label to the issue. Issues
-with a `needs-info` label are triaged by our [no response][] bot; it will auto-close
+with a `needs-info` label are triaged by our [no response] bot; it will auto-close
 the issue after 14 days if the issue reporter does not respond.
 
 [SDK triage query]: https://goto.google.com/dart-triage
@@ -50,4 +50,4 @@ the issue after 14 days if the issue reporter does not respond.
 [p1-high]: https://github.com/dart-lang/sdk/labels/p1-high
 [p2-medium]: https://github.com/dart-lang/sdk/labels/p2-medium
 [p3-low]: https://github.com/dart-lang/sdk/labels/p3-low
-[no response](https://github.com/dart-lang/sdk/blob/main/.github/workflows/no-response.yml)
+[no response]: https://github.com/dart-lang/sdk/blob/main/.github/workflows/no-response.yml
