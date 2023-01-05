@@ -5,8 +5,7 @@
 ```
 export ASAN_OPTIONS="handle_segv=0:detect_leaks=1:detect_stack_use_after_return=0:disable_coredump=0:abort_on_error=1"
 export ASAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer"
-./tools/gn.py --mode release --arch x64 --sanitizer asan
-./tools/build.py --mode release --arch x64 runtime runtime_precompiled create_sdk
+./tools/build.py --mode release --arch x64 --sanitizer asan runtime runtime_precompiled create_sdk
 ./tools/sdks/dart-sdk/bin/dart ./tools/test.dart -n dartk-asan-linux-release-x64 -N dartk-asan-linux-release-x64
 ```
 
@@ -15,8 +14,7 @@ export ASAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer
 ```
 export MSAN_OPTIONS="handle_segv=0:detect_leaks=1:detect_stack_use_after_return=0:disable_coredump=0:abort_on_error=1"
 export MSAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer"
-./tools/gn.py --mode release--arch x64 --sanitizer msan
-./tools/build.py --mode release --arch x64 runtime runtime_precompiled create_sdk
+./tools/build.py --mode release --arch x64 --sanitizer msan runtime runtime_precompiled create_sdk
 ./tools/sdks/dart-sdk/bin/dart ./tools/test.dart -n dartk-asan-linux-release-x64 -N dartk-msan-linux-release-x64
 ```
 
@@ -25,8 +23,7 @@ export MSAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer
 ```
 export ASAN_OPTIONS="handle_segv=0:detect_leaks=1:detect_stack_use_after_return=0:disable_coredump=0:abort_on_error=1"
 export ASAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer"
-./tools/gn.py --mode release --arch x64 --sanitizer lsan
-./tools/build.py --mode release --arch x64 runtime runtime_precompiled create_sdk
+./tools/build.py --mode release --arch x64 --sanitizer lsan runtime runtime_precompiled create_sdk
 ./tools/sdks/dart-sdk/bin/dart ./tools/test.dart -n dartk-asan-linux-release-x64 -N dartk-lsan-linux-release-x64
 ```
 ## ThreadSanitizer
@@ -34,8 +31,7 @@ export ASAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer
 ```
 export TSAN_OPTIONS="handle_segv=0:disable_coredump=0:abort_on_error=1"
 export TSAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer"
-./tools/gn.py --mode release --arch x64 --sanitizer tsan --no-goma
-./tools/build.py --mode release --arch x64 dart runtime runtime_precompiled create_sdk
+./tools/build.py --mode release --arch x64 --sanitizer tsan dart runtime runtime_precompiled create_sdk
 ./tools/sdks/dart-sdk/bin/dart ./tools/test.dart -n dartk-asan-linux-release-x64 -N dartk-tsan-linux-release-x64
 ```
 ## UndefinedBehaviorSanitizer
@@ -43,8 +39,7 @@ export TSAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer
 ```
 export UBSAN_OPTIONS="handle_segv=0:disable_coredump=0:abort_on_error=1"
 export UBSAN_SYMBOLIZER_PATH="$PWD/buildtools/linux-x64/clang/bin/llvm-symbolizer"
-./tools/gn.py --mode release --arch x64 --sanitizer ubsan
-./tools/build.py --mode release --arch x64 runtime runtime_precompiled create_sdk
+./tools/build.py --mode release --arch x64 --sanitizer ubsan runtime runtime_precompiled create_sdk
 ./tools/sdks/dart-sdk/bin/dart ./tools/test.dart -n dartk-linux-release-x64 -N dartk-ubsan-linux-release-x64
 ```
 
