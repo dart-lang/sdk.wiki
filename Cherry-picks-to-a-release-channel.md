@@ -38,7 +38,7 @@ Avoid foo doing bar instead.
 
 Add reproducing test case.
 
-Bug: https://github.com/dart/sdk/issues/12345678
+Bug: https://github.com/dart-lang/sdk/issues/12345678
 Cherry-pick: https://dart-review.googlesource.com/c/sdk/+/12345678
 ```
 
