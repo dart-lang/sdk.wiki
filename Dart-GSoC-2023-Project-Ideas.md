@@ -56,7 +56,7 @@ This will likely involve:
    * Passing the code sample through `dart format`, and/or,
    * Running the code sample in an isolate and compare stdout to comments from the sample.
 
-For this project, we'll create a [`dartdoc_test`](https://pub.dev/packages/dartdoc_test) package that can be used by
+For this project, we'll finish the [`dartdoc_test`](https://pub.dev/packages/dartdoc_test) package, such that it can be used by
 package authors who wish to test code samples in their documentation comments.
 
 As part of this project, we'll likely have to define conventions for what is expected of a
