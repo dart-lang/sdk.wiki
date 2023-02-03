@@ -36,7 +36,7 @@ In this project we would parse Go files and generate C wrappers and Dart binding
 
 ## **Idea:** Testing documentation comments
 
- - **Possible Mentor(s)**: jonasfj@google.com
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, static analysis
