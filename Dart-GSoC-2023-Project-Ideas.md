@@ -26,7 +26,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 **IMPORTANT**: Remember to submit _final proposals_ before [the April 4th deadline](https://developers.google.com/open-source/gsoc/timeline).
 
 
-## **GOgen**
+## **Idea:** GOgen
 
  - **Possible Mentor(s)**: dacoharkes@google.com
  - **Difficulty**: Hard
