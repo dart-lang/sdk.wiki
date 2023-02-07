@@ -29,7 +29,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ## **Idea:** GOgen (or Rustgen, or ...)
 
- - **Possible Mentor(s)**: dacoharkes@google.com, yousefi@google.com
+ - **Possible Mentor(s)**: dacoharkes@google.com, yousefi@google.com, liama@google.com
  - **Difficulty**: Hard
  - **Project size**: / Large (350 hours)
  - **Skills**: Dart, Go
