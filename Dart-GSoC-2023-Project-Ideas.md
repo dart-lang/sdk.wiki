@@ -7,6 +7,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Daco Harkes ([dcharkes](https://github.com/dcharkes)) `dacoharkes@google.com`
  * Sigurd Meldgaard ([sigurdm](https://github.com/sigurdm))‎ `sigurdm@google.com`
  * Liam Appelbe‎ ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
+ * Hossein Yousefi‎ ([HosseinYousefi](https://github.com/HosseinYousefi)) `yousefi@google.com`
 
 
 ## Project Application Process
@@ -26,9 +27,9 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 **IMPORTANT**: Remember to submit _final proposals_ before [the April 4th deadline](https://developers.google.com/open-source/gsoc/timeline).
 
 
-## **Idea:** GOgen
+## **Idea:** GOgen (or Rustgen, or ...)
 
- - **Possible Mentor(s)**: dacoharkes@google.com
+ - **Possible Mentor(s)**: dacoharkes@google.com, yousefi@google.com
  - **Difficulty**: Hard
  - **Project size**: / Large (350 hours)
  - **Skills**: Dart, Go
