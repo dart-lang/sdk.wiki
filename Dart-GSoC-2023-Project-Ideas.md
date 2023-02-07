@@ -95,6 +95,35 @@ Finally, a project proposal is encouraged to outline implementation stages, incl
 
 **Good Sample Project**: Build a function that given some Dart code as a string will run analysis on the Dart code and count static errors (feel free to extend with lints, etc).
 
+## **Idea:** Build a Dart HTTP client using Java APIs
+
+ - **Possible Mentor(s)**: `bquinlan@google.com`
+ - **Difficulty**: Hard
+ - **Project size**: Large (350 hours)
+ - **Skills**: Dart, Java, Android
+
+**Description**: Write a HTTP client that conforms to the [`package:http` `Client` interface](https://pub.dev/documentation/http/latest/http/Client-class.html) and uses [native Java APIs](https://docs.oracle.com/en/java/javase/12/docs/api/java.net.http/java/net/http/package-summary.html) through [`package:jnigen`](https://pub.dev/packages/jnigen). This will allow us to provide several features requested by our users such as:
+
+ * Support for `KeyStore` `PrivateKey`s ([#50669](https://github.com/dart-lang/sdk/issues/50669))
+ * Support for the system proxy ([#50434](https://github.com/dart-lang/sdk/issues/50434))
+ * Support for user-installed certificates ([#50435](https://github.com/dart-lang/sdk/issues/50435))
+
+Successfully completely this project will likely involve:
+
+  * Determining exactly what APIs should be make available in Dart.
+  * Creating a JNI bindings for those APIs using [`package:jnigen`](https://pub.dev/packages/jnigen).
+  * Creating a higher-level interface over the JNI bindings e.g. so the Dart developer can work with [Dart URIs](https://api.dart.dev/stable/dart-core/Uri-class.html) rather than [java.net.URI](https://developer.android.com/reference/java/net/URI).
+  * Creating a [`package:http` `Client`](https://pub.dev/documentation/http/latest/http/Client-class.html) implementation using the interface above.
+  * Verifying that the `Client` implementation passes the [conformance tests](https://github.com/dart-lang/http/tree/master/pkgs/http_client_conformance_tests).
+
+You'll like working on this project because:
+
+ * It will be easy to implement incrementally. After the basic functionality is present, more advanced APIs can be added as time permits.
+ * There are existing [conformance tests](https://github.com/dart-lang/http/tree/master/pkgs/http_client_conformance_tests) to validate the correctness of the work.
+ * Dart users want it!
+
+**Good Sample Project**: Try writing a small [Flutter](https://flutter.dev/) application that makes HTTP requests using Java API bindings created with [`package:jnigen`](https://pub.dev/packages/jnigen).
+
 ----
 
 ## **Idea:** TODO
