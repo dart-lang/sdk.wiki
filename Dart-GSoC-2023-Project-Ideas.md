@@ -8,7 +8,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Sigurd Meldgaard ([sigurdm](https://github.com/sigurdm))‎ `sigurdm@google.com`
  * Liam Appelbe‎ ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
  * Hossein Yousefi‎ ([HosseinYousefi](https://github.com/HosseinYousefi)) `yousefi@google.com`
-
+ * Majid Hajian ([mhadaily](https://github.com/mhadaily)) `mhadaily@gmail.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -48,7 +48,6 @@ In this project we would parse Go files and generate C wrappers and Dart binding
 **Good Sample Project**: (1) Build a small sample project where you interop with a Go library. (2) Build a prototype for generating the bindings for that library, and (3) use a Go parser to generate those bindings.
 
 
-----
 
 ## **Idea:** Testing documentation comments
 
@@ -123,6 +122,35 @@ You'll like working on this project because:
  * Dart users want it!
 
 **Good Sample Project**: Try writing a small [Flutter](https://flutter.dev/) application that makes HTTP requests using Java API bindings created with [`package:jnigen`](https://pub.dev/packages/jnigen).
+
+
+
+## **Idea:** : Refactor Plus packages to utilize new Dart 3 language features 
+
+ - **Possible Mentor(s)**: Majid Hajian <mhadaily@gmail.com>
+ - **Difficulty**: Hard
+ - **Project size**: / Medium (175 hours)
+ - **Skills**: Dart
+
+**Description**: Dart 3 introduces a few new language features. There are several features such as Records, pattern matching and new direct platform library interop which potentially helps to improve code readability and better API design for packages. 
+
+We would like to explore the possibilities of the new language features that could help to improve packages and create a new API (potentially) or refactor internal coding that make the package to take full advantage of Dart 3. We would like to also prepare a guideline after this refactoring for other maintainers to figure out what could be improved or changed.
+
+We are using [Federated plugins](https://docs.flutter.dev/development/packages-and-plugins/developing-packages#federated-plugins)  therefore this is likely to involve:
+ 
+* refactoring `platform_interface` class for each package,
+* refactoring app-faceing and platform-specific-implementation packages,
+* potentially removing native code and replacing it with direct dart API calls,
+* rewriting the entire package unit and e-2-e tests,
+* replacing CI/CD existing workflow making it compatible with upcoming language feature, and
+* potentially breaking the API and releasing a new major version.
+
+Some of these questions might be debated in the project proposal. A project proposal is encouraged to outline implementation stages, including stretch goals.
+
+**Good Sample Project**: Create new packages for both [Device_Info](https://github.com/fluttercommunity/plus_plugins/tree/main/packages/device_info_plus) or [Connectivity_Plus](https://github.com/fluttercommunity/plus_plugins/tree/main/packages/connectivity_plus) and redesign part of the APIs including in platform interface and use Dart 3 language features, then create a Flutter project from Master branch and then use these packages with latest Flutter and Dart 3 version that uses all APIs.
+
+
+
 
 ----
 
