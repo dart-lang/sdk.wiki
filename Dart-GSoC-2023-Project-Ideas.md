@@ -9,6 +9,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Liam Appelbe‎ ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
  * Hossein Yousefi‎ ([HosseinYousefi](https://github.com/HosseinYousefi)) `yousefi@google.com`
  * Majid Hajian ([mhadaily](https://github.com/mhadaily)) `mhadaily@gmail.com`
+ * Brian Quinlan ([bquinlan](https://github.com/brianquinlan)) `bquinlan@google.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -96,7 +97,8 @@ Finally, a project proposal is encouraged to outline implementation stages, incl
 
 ## **Idea:** Build a Dart HTTP client using Java APIs
 
- - **Possible Mentor(s)**: `bquinlan@google.com`
+ - **Possible Mentor(s)**: `bquinlan@google.com`, `yousefi@google.com`
+
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, Java, Android
@@ -120,6 +122,8 @@ You'll like working on this project because:
  * It will be easy to implement incrementally. After the basic functionality is present, more advanced APIs can be added as time permits.
  * There are existing [conformance tests](https://github.com/dart-lang/http/tree/master/pkgs/http_client_conformance_tests) to validate the correctness of the work.
  * Dart users want it!
+
+A good project proposal will describe what Java APIs are necessary to implement the [`package:http` `Client` interface](https://pub.dev/documentation/http/latest/http/Client-class.html) and an **excellent* project proposal will discuss what features [`package:jnigen`](https://pub.dev/packages/jnigen) needs to to use those APIs from Dart.
 
 **Good Sample Project**: Try writing a small [Flutter](https://flutter.dev/) application that makes HTTP requests using Java API bindings created with [`package:jnigen`](https://pub.dev/packages/jnigen).
 
