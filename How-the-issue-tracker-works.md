@@ -77,18 +77,18 @@ others.
 Priority labels indicate the team's urgency around resolving the issue. They
 roughly mean:
 
-*   **[p0-critical][]**: "World is on fire." Issues like multiple products
+*   **[P0][]**: "World is on fire." Issues like multiple products
     unusable, a security issue exposing personal information, or a dramatic
     performance regression. As many team members as needed should drop
     everything to fix this.
 
-*   **[p1-high][]**: "Something's broken." A single project is unusable or has
+*   **[P1][]**: "Something's broken." A single project is unusable or has
     many test failures. It should be fixed before resuming normal work.
 
-*   **[p2-medium][]**: "Business as usual." These are normal issues and feature
+*   **[P2][]**: "Business as usual." These are normal issues and feature
     requests that we can work into our schedule without any particular urgency.
 
-*   **[p3-low][]**: "If you get a chance." Cosmetic or minor bugs with no
+*   **[P3][]**: "If you get a chance." Cosmetic or minor bugs with no
     urgency and low visibility. Polish or nice-to-haves.
 
 Almost every issue should have exactly one of these labels.
@@ -295,10 +295,10 @@ There are a few other miscellaneous labels you might run into:
 [merge-to-dev]: https://github.com/dart-lang/sdk/labels/merge-to-dev
 [merge-to-stable]: https://github.com/dart-lang/sdk/labels/merge-to-stable
 [needs-info]: https://github.com/dart-lang/sdk/labels/needs-info
-[p0-critical]: https://github.com/dart-lang/sdk/labels/p0-critical
-[p1-high]: https://github.com/dart-lang/sdk/labels/p1-high
-[p2-medium]: https://github.com/dart-lang/sdk/labels/p2-medium
-[p3-low]: https://github.com/dart-lang/sdk/labels/p3-low
+[P0]: https://github.com/dart-lang/sdk/labels/P0
+[P1]: https://github.com/dart-lang/sdk/labels/P1
+[P2]: https://github.com/dart-lang/sdk/labels/P2
+[P3]: https://github.com/dart-lang/sdk/labels/P3
 [type-bug]: https://github.com/dart-lang/sdk/labels/type-bug
 [type-code-health]: https://github.com/dart-lang/sdk/labels/type-code-health
 [type-documentation]: https://github.com/dart-lang/sdk/labels/type-documentation
