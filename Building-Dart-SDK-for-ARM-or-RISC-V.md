@@ -61,11 +61,9 @@ For all of these configurations, the runtime only can be built using the runtime
 
 ## Debian Packages
 
-You can create Debian packages targeting ARM as follows:
+You can create Debian packages targeting ARM or RISC-V as follows:
 
 ```
 $ ./tools/linux_dist_support/create_tarball.py
-$ ./tools/linux_dist_support/create_debian_packages.py -a {ia32, x64, armhf} [-t /path/to/cross/toolchain/prefix]
+$ ./tools/linux_dist_support/create_debian_packages.py -a {ia32, x64, arm, arm64, riscv64}
 ```
-
-If you are on Ubuntu, and no -t switch is given, you'll get a Debian package targeting ARMv7. The argument to the -a switch should be appropriate for the platform you are targeting.
