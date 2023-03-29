@@ -129,7 +129,7 @@ A good project proposal will describe what Java APIs are necessary to implement 
 
 
 
-## **Idea:** : Refactor Plus packages to utilize new Dart 3 language features 
+## **Idea:** Refactor Plus packages to utilize new Dart 3 language features 
 
  - **Possible Mentor(s)**: Majid Hajian <mhadaily@gmail.com>
  - **Difficulty**: Hard
