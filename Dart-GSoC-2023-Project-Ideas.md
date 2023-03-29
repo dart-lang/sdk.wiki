@@ -93,7 +93,8 @@ A project proposal should also discuss how package authors would run the code sa
 Finally, a project proposal is encouraged to outline implementation stages, including strech goals.
 
 
-**Good Sample Project**: Build a function that given some Dart code as a string will run analysis on the Dart code and count static errors (feel free to extend with lints, etc).
+**Good Sample Project**: Create a function that given some Dart code will use `package:analyzer` to do static analysis of the code and count static errors. Additional step would be to try and use `package:analyzer` to extract documentation comments from source code and use `package:markdown` to extract code-snippets from source code comments, and then run analysis on the extracted source code snippets. Ideally, all of this could be done, in-memory without writing files to disk.
+
 
 ## **Idea:** Build a Dart HTTP client using Java APIs
 
