@@ -156,16 +156,3 @@ Some of these questions might be debated in the project proposal. A project prop
 
 
 
-----
-
-## **Idea:** TODO
-
- - **Possible Mentor(s)**: TODO
- - **Difficulty**: Hard / Easy
- - **Project size**: Medium (175 hours) / Large (350 hours)
- - **Skills**: Dart, TODO
-
-**Description**: TODO
-
-
-**Good Sample Project**: TODO
