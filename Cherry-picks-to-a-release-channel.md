@@ -51,8 +51,8 @@ Upload the changelist to gerrit for approval:
 git cl upload
 ```
 
-Trigger a commit queue dry run and add any appropriate try builders to confirm
-the fix is correct.
+Send the CL for code review.  Trigger a commit queue dry run and add any
+appropriate try builders to confirm the fix is correct.
 
 ## Request cherry-pick approval
 
