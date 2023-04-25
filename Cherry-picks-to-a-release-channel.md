@@ -51,8 +51,8 @@ Upload the changelist to gerrit for approval:
 git cl upload
 ```
 
-Send the CL for code review.  Trigger a commit queue dry run and add any
-appropriate try builders to confirm the fix is correct.
+Trigger a commit queue dry run and add any appropriate try builders to confirm
+the fix is correct.
 
 ## Request cherry-pick approval
 
@@ -72,8 +72,8 @@ close it upon the changelist landing:
 Fixes: https://github.com/dart/sdk/issues/56781234
 ```
 
-Await the appropriate consensus and approval via the `cherry-pick-approved` for
-them or any OWNER to review the changelist.
+Send the changelist for review. Await the appropriate consensus and approval via the
+`cherry-pick-approved` for them or any OWNER to review the changelist.
 
 Once the cherry-pick issue is approved and the changelist is reviewed, submit it
 to the commit queue. The tryjobs will compare the test results with the previous
