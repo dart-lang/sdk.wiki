@@ -68,7 +68,7 @@ this [cherry-pick to beta/stable request template][cherry-pick-template]:
 Edit the changelist's commit message with a link to the cherry-pick request:
 
 ```
-Fixes https://github.com/dart/sdk/issues/56781234
+Cherry-pick request: https://github.com/dart/sdk/issues/56781234
 ```
 
 Send the changelist for review. Await the appropriate consensus and approval via the
