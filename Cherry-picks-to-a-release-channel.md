@@ -65,8 +65,7 @@ this [cherry-pick to beta/stable request template][cherry-pick-template]:
 * Link to the changelist.
 * The `cherry-pick-review` label.
 
-Edit the changelist's commit message with a link to the cherry-pick request to
-close it upon the changelist landing:
+Edit the changelist's commit message with a link to the cherry-pick request:
 
 ```
 Fixes https://github.com/dart/sdk/issues/56781234
