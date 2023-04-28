@@ -17,7 +17,7 @@ Cherry-pick your changelist's commit onto a new branch targeting beta or stable:
 
 ```console
 $ git fetch
-$ git new-branch --upstream origin/stable cherry
+$ git new-branch --upstream origin/stable cherry    # or origin/beta
 $ git cherry-pick --edit $commit
 ```
 
