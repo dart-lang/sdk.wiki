@@ -69,7 +69,7 @@ Edit the changelist's commit message with a link to the cherry-pick request to
 close it upon the changelist landing:
 
 ```
-Fixes: https://github.com/dart/sdk/issues/56781234
+Fixes https://github.com/dart/sdk/issues/56781234
 ```
 
 Send the changelist for review. Await the appropriate consensus and approval via the
