@@ -65,10 +65,11 @@ this [cherry-pick to beta/stable request template][cherry-pick-template]:
 * Link to the changelist.
 * The `cherry-pick-review` label.
 
-Edit the changelist's commit message with a link to the cherry-pick request:
+Edit the changelist's commit message with a link to the cherry-pick request to
+close it upon the changelist landing:
 
 ```
-Cherry-pick request: https://github.com/dart/sdk/issues/56781234
+Fixes: https://github.com/dart/sdk/issues/56781234
 ```
 
 Send the changelist for review. Await the appropriate consensus and approval via the
@@ -88,3 +89,45 @@ Once the cherry-pick has landed in a hotfix release, the release engineering tea
 will close the cherry-pick issue.
 
 [cherry-pick-template]: https://github.com/dart-lang/sdk/issues/new?assignees=mit-mit%2Cwhesse%2Cathomas%2Cvsmenon%2Citsjustkevin&labels=cherry-pick-review&template=2_cherry_pick.yml&title=%5BCP%5D+%3Ctitle%3E
+
+## Cherry-picking a commit in a dependency.
+
+If you need to cherry pick a single commit (here `$commit-to-cherry-pick`) in a dependency (here `third-party/pkg/pub`) to a release-channel (here `beta`).
+
+First in the sdk, find the current revision at the release branch:
+
+```
+dart-sdk/sdk/ > git checkout beta && git pull
+dart-sdk/sdk/ > gclient getdep -r sdk/third_party/pkg/pub
+a3f8b2fd36ec432450caf907474a02023ef3e44e
+```
+
+Now in a clone of the dependency, create a cherry-pick on a new branch, and push it to the origin repo:
+```
+pub/ > git checkout -b cherry-pick a3f8b2fd36ec432450caf907474a02023ef3e44e
+pub/ > git cherry-pick $commit-to-cherry-pick
+pub/ > git push -u origin cherry_pick:cherry_pick
+pub/ > git rev-parse HEAD
+6d1857c84cfb8a014aefedaf2d453214bf5ddb96 # <-- this is the revision we want to move to.
+```
+
+Wait a little while for the change to be mirrored to [dart.googlesource.com](https://dart.googlesource.com/).
+
+Now, go back to the sdk, create a bump-commit and a CL that moves the release-channel to the new commit using the manage-deps tool:
+
+```
+dart-sdk/sdk/ > tools/manage_deps.dart bump third_party/pkg/pub --target=6d1857c84cfb8a014aefedaf2d453214bf5ddb96
+```
+
+Update the CL to be relative to the release-channel:
+
+```
+dart-sdk/sdk/ > git branch --set-upstream-to=origin/beta
+dart-sdk/sdk/ > git cl upload
+```
+
+This CL can be used in the cherry-pick flow above. Remember to mark it active for review.
+
+After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
+
+TODO(sigurdm): describe the commands to do this.
