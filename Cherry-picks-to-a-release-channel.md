@@ -75,11 +75,12 @@ Fixes: https://github.com/dart/sdk/issues/56781234
 Send the changelist for review. Await the appropriate consensus and approval via the
 `cherry-pick-approved` for them or any OWNER to review the changelist.
 
-Once the cherry-pick issue is approved and the changelist is reviewed, submit it
-to the commit queue. The tryjobs will compare the test results with the previous
-commit on the beta/stable branch and fail if any regressions are introduced. If
-any regressions must be introduced, or the try builders don't work on the older
-beta/stable code, then bypass the commit queue by force submitting.
+Once the cherry-pick issue is approved and the changelist is reviewed, the 
+cherry-pick author will submit it to the commit queue. The tryjobs will compare 
+the test results with the previous commit on the beta/stable branch and fail if 
+any regressions are introduced. If any regressions must be introduced, or the 
+try builders don't work on the older beta/stable code, then bypass the commit queue 
+by force submitting.
 
 The release engineers will apply the `cherry-pick-merged` label and the cherry-pick 
 will be automatically bundled into the next hotfix release of beta/stable and no 
