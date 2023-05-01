@@ -128,6 +128,18 @@ dart-sdk/sdk/ > git cl upload
 
 This CL can be used in the cherry-pick flow above. Remember to mark it active for review.
 
-After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
+After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main/master`). Otherwise there is a risk it will be GC'ed.
 
-TODO(sigurdm): describe the commands to do this.
+The following commands should create such a merge. (Inspired by https://stackoverflow.com/questions/47670237/how-to-merge-a-branch-into-master-without-changes)
+```
+pub/ > git merge origin/master -sours # Create a merge commit with the protected branch and the cherry pick as parents.
+Merge made by the 'ours' strategy.
+pub/ > git rev-parse HEAD # Find the current commit ID
+b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b
+pub/ > git reset origin/master --hard # Reset worktree to be as on master/main
+HEAD is now at ....
+pub/ > git reset b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b --soft # Make the branch point to the merge
+pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes relative to main/master.
+```
+
+Now create a PR for this merge, and make sure to "merge" instead of "squash" it (you might have to temporarily change repo settings to do this).
