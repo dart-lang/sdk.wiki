@@ -22,20 +22,20 @@ code, bump the _patch_ version.
 
 Any time the code in the repo does not match exactly the code of a version
 published on `pub`, both the `pubspec.yaml` and `CHANGELOG.md` should include a
-`-dev` version. We bump the version on the _first_ change after a publish, even
+`-wip` version. We bump the version on the _first_ change after a publish, even
 if we don't plan on publishing the code in that state or if the change doesn't
 impact consumers.
 
-When opening a PR, check if the `pubspec` and `CHANGELOG` already have a `-dev`
+When opening a PR, check if the `pubspec` and `CHANGELOG` already have a `-wip`
 version listed. If there is already a version, check what variety of version
 bump it is from the previous published version and compare to the type for the
 change you are making. If necessary you can "upgrade" the version change, for
-instance if the current `-dev` version is a _patch_ number higher than what is
+instance if the current `-wip` version is a _patch_ number higher than what is
 published, and you are adding a feature, rewrite the version into a _minor_
 version change from what is published.
 
-If the version is not currently a `-dev`, perform the appropriate version bump
-and add a `-dev`. Add a section in the `CHANGELOG` to match. Include the `-dev`
+If the version is not currently a `-wip`, perform the appropriate version bump
+and add a `-wip`. Add a section in the `CHANGELOG` to match. Include the `-wip`
 suffix in both places to avoid potential confusion about what versions are
 published. If the change has no external impact (for instance a safe refactoring
 or lint cleanup) it is OK to leave the `CHANGELOG` section empty. If the change
@@ -90,7 +90,7 @@ at a time and then the old behavior can be removed once everything is migrated.
     validated against a larger corpus of code. If the package rolls with SDK
     it should be updated in DEPS and published only after the next successful
     SDK roll.
--   Open a PR which removes the trailing `-dev` from the version in both the
+-   Open a PR which removes the trailing `-wip` from the version in both the
     pubspec and the changelog. It is OK to do this in the same PR as another
     change if that change should be published immediately.
 -   `pub publish`. Don't ignore any warnings or errors reported by pub unless
