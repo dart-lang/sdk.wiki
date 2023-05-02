@@ -23,7 +23,7 @@ On Windows you should ensure that `python.bat` wrapper from `depot_tools` comes 
 Install build tools:
 
 ```bash
-sudo apt-get install git python3 curl xz
+sudo apt-get install git python3 curl xz-utils
 ```
 
 Install Chromium's [depot tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up):
