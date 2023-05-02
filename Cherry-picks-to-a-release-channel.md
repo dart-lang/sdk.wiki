@@ -95,7 +95,7 @@ will close the cherry-pick issue.
 
 If you need to cherry pick a single commit (here `$commit-to-cherry-pick`) in a dependency (here `third-party/pkg/pub`) to a release-channel (here `beta`).
 
-First in the sdk, find the current revision at the release branch:
+First in the SDK checkout, find the current revision at the release branch:
 
 ```
 dart-sdk/sdk/ > git checkout beta && git pull
@@ -114,7 +114,7 @@ pub/ > git rev-parse HEAD
 
 Wait a little while for the change to be mirrored to [dart.googlesource.com](https://dart.googlesource.com/).
 
-Now, go back to the sdk, create a bump-commit and a CL that moves the release-channel to the new commit using the manage-deps tool:
+Now, go back to the SDK checkout, create a bump-commit and a CL that moves the release-channel to the new commit using the manage-deps tool:
 
 ```
 dart-sdk/sdk/ > tools/manage_deps.dart bump third_party/pkg/pub --target=6d1857c84cfb8a014aefedaf2d453214bf5ddb96
@@ -129,18 +129,18 @@ dart-sdk/sdk/ > git cl upload
 
 This CL can be used in the cherry-pick flow above. Remember to mark it active for review.
 
-After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main/master`). Otherwise there is a risk it will be GC'ed.
+After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
 
 The following commands should create such a merge. (Inspired by https://stackoverflow.com/questions/47670237/how-to-merge-a-branch-into-master-without-changes)
 ```
-pub/ > git merge origin/master -sours # Create a merge commit with the protected branch and the cherry pick as parents.
+pub/ > git merge origin/main -sours # Create a merge commit with the protected branch and the cherry pick as parents.
 Merge made by the 'ours' strategy.
 pub/ > git rev-parse HEAD # Find the current commit ID
 b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b
-pub/ > git reset origin/master --hard # Reset worktree to be as on master/main
+pub/ > git reset origin/main --hard # Reset worktree to be as on main
 HEAD is now at ....
 pub/ > git reset b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b --soft # Make the branch point to the merge
-pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes relative to main/master.
+pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes relative to main.
 ```
 
 Now create a PR for this merge, and make sure to "merge" instead of "squash" it (you might have to temporarily change repo settings to do this).
