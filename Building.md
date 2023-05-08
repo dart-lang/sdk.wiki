@@ -100,7 +100,7 @@ cd sdk
 ```
 The output will be in `out/ReleaseIA32/dart-sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart-sdk` on MacOS.
 
-See also [building for ARM](https://github.com/dart-lang/sdk/wiki/Building-Dart-SDK-for-ARM-processors).
+See also [Building Dart SDK for ARM or RISC-V](https://github.com/dart-lang/sdk/wiki/Building-Dart-SDK-for-ARM-or-RISC-V).
 
 ## Tips
 
