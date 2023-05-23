@@ -8,7 +8,7 @@ To see the current list of pinned packages of the Flutter SDK at head, see the �
 - https://github.com/flutter/flutter/blob/master/packages/flutter_test/pubspec.yaml
 - https://github.com/flutter/flutter/blob/master/packages/flutter_localizations/pubspec.yaml
 
-If you’re not using one of the above package (e.g. `package:flutter_localizations`) then you won’t be affected by their package pinning.
+If you’re not using one of the above packages (e.g. `package:flutter_localizations`) then you won’t be affected by its package pinning.
 
 ## How does the pinning affect me?
 
