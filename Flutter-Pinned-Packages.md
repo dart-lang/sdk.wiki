@@ -19,7 +19,7 @@ dependencies:
   path: ^1.8.0
 ```
 
-Similarly, if you’re using a package which itself has a dependency on a pinned package, that package needs to support the pinned version (your transitive dependencies also need to support the pinned version).
+Similarly, if you’re using a package which itself has a dependency on a pinned package, that package needs to support the pinned version (i.e. your transitive dependencies also need to support the pinned version).
 
 Generally people experience issues with pinning if their pubspec constraints don’t support the pinned Flutter version, or - transitively - if one of their package dependencies don’t support the pinned version.
 
