@@ -23,6 +23,32 @@ For all dependencies on GitHub, we need a mirror. File a GitHub issue labeled `a
 
 While you wait for the mirror to get set up, you can add the dependency to the DEPS file pointing directly to `http://github.com/<org>/<repo>.git`. This will let you develop against the dependency locally, but don't commit this.
 
+# Rolling dependencies
+
+Generally, in order to roll a dependency, you edit the SDK's DEPS file (at the top level of the repo) to reference the new commit for the particular package. You then run `gclient sync -D` to bring that commit into your local checkout, and follow the normal contribution process to contribute that change to the SDK (ala `git checkout -b roll_dep_foo; git add DEPS; git commit -m "[deps] update foo dep"; git cl upload`).
+
+We also have two tools in the SDK that can help you roll deps.
+
+## Rolling a specific dependency
+
+To roll a specific dependency, you can use the `tools/manage_deps.dart` script. From the SDK top level directory, run something like:
+
+```
+dart tools/manage_deps.dart bump third_party/pkg/package_config
+```
+
+That will update the DEPS file to the latest commit for the `package_config` dep and optionally create a CL.
+
+## Rolling all package dependencies
+
+In order to roll all Dart packages referenced in the DEPS file to their latest versions, run:
+
+```
+dart tools/rev_sdk_deps.dart
+```
+
+That will modify the DEPS file in-place, updating all the Dart packages deps to their latest versions. With this tool, you then need to create a CL of the changes yourself.
+
 # Third-party binaries and binary data in general
 
 We occasionally need add binary versions of tools to make our testing/build/distribution infrastructure easier to maintain. These can be tools derived from our own source code (like fixed stable versions of the Dart standalone binary), or can be open source tools (like the standalone Firefox binary). Please be absolutely sure that the binary is compatible with our license. If your binary is not needed for building/distributing the core dart tool-chain you should consider other options (e.g., lazily fetching the files from the source or from Google Cloud Storage). In any case, always be vigilant about the license and please cc dart-engprod@google.com on any third party additions.
