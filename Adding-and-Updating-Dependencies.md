@@ -25,19 +25,19 @@ While you wait for the mirror to get set up, you can add the dependency to the D
 
 # Rolling dependencies
 
-Generally, in order to roll a dependency, you edit the SDK's DEPS file (at the top level of the repo) to reference the new commit for the particular package. You then run `gclient sync -D` to bring that commit into your local checkout, and follow the normal contribution process to contribute that change to the SDK (ala `git checkout -b roll_dep_foo; git add DEPS; git commit -m "[deps] update foo dep"; git cl upload`).
+Generally, in order to roll a dependency, you edit the SDK's [DEPS](https://github.com/dart-lang/sdk/blob/main/DEPS) file to reference the new commit for the particular package. You then run `gclient sync -D` to bring that commit into your local checkout, and follow the normal contribution process to contribute that change to the SDK (ala `git checkout -b roll_dep_foo; git add DEPS; git commit -m "[deps] update foo dep"; git cl upload`).
 
-We also have two tools in the SDK that can help you roll deps.
+We also have two tools in the SDK that can help you roll deps:
 
 ## Rolling a specific dependency
 
-To roll a specific dependency, you can use the `tools/manage_deps.dart` script. From the SDK top level directory, run something like:
+To roll a specific dependency, you can use the `tools/manage_deps.dart` script. From the SDK top level directory, run:
 
 ```
 dart tools/manage_deps.dart bump third_party/pkg/package_config
 ```
 
-That will update the DEPS file to the latest commit for the `package_config` dep and optionally create a CL.
+That will update the DEPS file to the latest commit for the `package_config` dep and optionally create a CL for that change.
 
 ## Rolling all package dependencies
 
@@ -47,7 +47,7 @@ In order to roll all Dart packages referenced in the DEPS file to their latest v
 dart tools/rev_sdk_deps.dart
 ```
 
-That will modify the DEPS file in-place, updating all the Dart packages deps to their latest versions. With this tool, you then need to create a CL of the changes yourself.
+That will modify the DEPS file in-place, updating all the Dart packages deps to their latest versions. You can then create a CL of the changes via the normal contribution process.
 
 # Third-party binaries and binary data in general
 
