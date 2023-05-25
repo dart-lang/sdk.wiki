@@ -10,6 +10,10 @@ To see the current list of pinned packages of the Flutter SDK at head, see the �
 
 If you’re not using one of the above packages (e.g. `package:flutter_localizations`) then you won’t be affected by its package pinning.
 
+## Why does Flutter pin package versions?
+
+By pinning its dependencies it is ensured the future release of a new package-version will not break apps made with an old Flutter SDK.
+
 ## How does the pinning affect me?
 
 If you’re developing a Flutter app, your app can only use the specific version of a package that Flutter has pinned. If you have a direct dependency on a pinned package, your pubspec constraint must support the version pinned by Flutter. E.g. if Flutter has pinned `package:path` to `1.8.3`, your pubspec constraint must support that version:
