@@ -139,7 +139,7 @@ pub/ > git rev-parse HEAD # Find the current commit ID
 b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b
 pub/ > git reset origin/main --hard # Reset worktree to be as on main
 HEAD is now at ....
-pub/ > git reset b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b --soft # Make the branch point to the merge
+pub/ > git reset --soft b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b # Make the branch point to the merge
 pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes relative to main.
 ```
 
