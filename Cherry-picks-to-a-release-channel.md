@@ -103,6 +103,8 @@ Fixes: https://github.com/dart/sdk/issues/56781234
 Send the changelist for review. Await the appropriate consensus and approval via the
 `cherry-pick-approved` for them or any OWNER to review the changelist.
 
+# Submitting the cherry-pick
+
 Once the cherry-pick issue is approved and the changelist is reviewed, the 
 cherry-pick author will submit it to the commit queue. The tryjobs will compare 
 the test results with the previous commit on the beta/stable branch and fail if 
