@@ -23,4 +23,11 @@ All CLs changing core libraries sources (i.e. Dart files residing in `sdk/lib` d
 * or `CoreLibraryReviewExempt: ...` footer which explains why this change is exempt from the requirement.
 
 Rationale for this requirement is to avoid API or implementation changes which have negative impact on one of the platforms.
- 
+
+# Changelog
+
+All CLs to the stable branch must modify the `CHANGELOG.md` file to explain the changes. The beta branch does not have `CHANGELOG.md` entries.
+
+If changes are important enough to cherry-pick to stable, they are important enough to tell our users about. Infrastructure changes that are invisible to users can be exempted using the `Changelog-Exempt: ...` footer explaining why a CHANGELOG entry isn't needed.
+
+See the [instructions for writing stable changelogs](Cherry-picks-to-a-release-channel#changelog) for more information.
