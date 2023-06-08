@@ -11,7 +11,7 @@ confirm whether the issue was in fact fixed. Identity whether the latest beta
 and stable releases contain the issue and judge whether the fix should be
 backported. Two changelists may be required if both channels are affected.
 
-## Upload cherry-pick as a changelist
+## How to cherry-pick a changelist
 
 Cherry-pick your changelist's commit onto a new branch targeting beta or stable:
 
@@ -19,6 +19,7 @@ Cherry-pick your changelist's commit onto a new branch targeting beta or stable:
 $ git fetch
 $ git new-branch --upstream origin/stable cherry    # or origin/beta
 $ git cherry-pick --edit $commit
+$ $EDITOR CHANGELOG.md     # stable only, see below
 ```
 
 Update the commit message accordingly:
@@ -42,8 +43,35 @@ Bug: https://github.com/dart-lang/sdk/issues/12345678
 Cherry-pick: https://dart-review.googlesource.com/c/sdk/+/12345678
 ```
 
-For stable, consider adding a `CHANGELOG.md` entry about the issue or the
-release leads will write one when authoring the next patch release.
+## Changelog
+
+Stable cherry-picks [must have CHANGELOG.md entries](Gerrit-Submit-Requirements#changelog) explaining the changes. The release engineers don't have your full context and rely on this information.
+
+Beta releases don't have changelog entries.
+
+If the `CHANGELOG.md` does not already have a section for the next stable hotfix, add such a section and increase the patch number (e.g. `3.0.4` -> `3.0.5`) without a date. If a section has a release date, it has already been released and should not be modified. The date will be added when the stable release is authored and it is decided when the release will be published.
+
+```markdown
+## 3.0.5
+
+This is a patch release that:
+
+- Fixes all bugs in the Dart SDK (issue [#123456])
+
+[#123456]: https://github.com/dart-lang/sdk/issues/123456
+
+## 3.0.4 - 2023-06-07
+
+This is a patch release that:
+
+...
+```
+
+Link to your cherry-pick request as subsequently filed below. You can upload the changelist again with the final link once the github issue has been filed. The cherry-pick request on github is often more useful for users than the original bug, since it explains the rationale concisely and links to the underlying bug for more information.
+
+If the cherry-pick is infrastructure only and is invisible to users, the `Changelog-Exempt: ...` footer exempts the change from the changelog requirement.
+
+## Uploading the cherry-pick changelist
 
 Upload the changelist to gerrit for approval:
 
@@ -91,7 +119,7 @@ will close the cherry-pick issue.
 
 [cherry-pick-template]: https://github.com/dart-lang/sdk/issues/new?assignees=mit-mit%2Cwhesse%2Cathomas%2Cvsmenon%2Citsjustkevin&labels=cherry-pick-review&template=2_cherry_pick.yml&title=%5BCP%5D+%3Ctitle%3E
 
-## Cherry-picking a commit in a dependency.
+## Cherry-picking a commit in a dependency
 
 If you need to cherry pick a single commit (here `$commit-to-cherry-pick`) in a dependency (here `third-party/pkg/pub`) to a release-channel (here `beta`).
 
