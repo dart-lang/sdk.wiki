@@ -24,7 +24,7 @@
 ## Example
 
 ```
-[VM - GC] Short (50 chars or less) summary of changes
+[VM - GC] Summarize changes in 50 chars or less
 
 More detailed explanatory text, if necessary. Wrap it to about 72 characters or so. In some
 contexts, the first line is treated as the subject of an email and the rest of the text as the
