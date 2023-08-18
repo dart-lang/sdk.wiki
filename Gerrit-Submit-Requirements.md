@@ -31,3 +31,15 @@ All CLs to the stable branch must modify the `CHANGELOG.md` file to explain the 
 If changes are important enough to cherry-pick to stable, they are important enough to tell our users about. Infrastructure changes that are invisible to users can be exempted using the `Changelog-Exempt: ...` footer explaining why a CHANGELOG entry isn't needed.
 
 See the [instructions for writing stable changelogs](Cherry-picks-to-a-release-channel#changelog) for more information.
+
+# Cherry-Pick
+
+All CLs to the stable and beta branches go through the [cherry-pick approval process](Cherry-picks-to-a-release-channel) and have metadata reflecting the process.
+
+The commit message must contain the `[stable]` or `[beta]` hashtags to ensure reviewers notice the change is a cherry-pick to a release branch.
+
+The `Cherry-pick` footer must link to the original review on the main branch. Use the footer multiple times if multiple changes are bundled into the cherry-pick. If the change is original and isn't cherry-picked from main, then describe why the change is original. The purpose of the footer is to help reviewers understand the original change and know it is safe on the release branch.
+
+The `Cherry-pick-approval` footer must link to the github issue where the cherry-pick's rationale is being approved. The purpose of the footer is to help reviewers understand why the cherry-pick is needed and to ensure the approvals are obtained before submission.
+
+The commit message must not contain the old `Reviewed-on`, `Reviewed-by`, and `Commit-queue` footers from the old commit message as they are not true of the new change. The appropriate new footers will be automatically generated on submission.
