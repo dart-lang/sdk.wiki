@@ -27,7 +27,7 @@ Update the commit message accordingly:
 1. Add a `[beta]` or `[stable]` gerrit hashtag at the start of the first line.
 2. Rename the `Reviewed-on` field to `Cherry-pick` to link to the original
    changelist being cherry-picked.\
-3. Add a temporary `Cherry-pick-approval` field to be filled in later.
+3. Add a temporary `Cherry-pick-request` field to be filled in later.
 4. Remove the conflicting fields `Change-id`, `Commit-queue`, `Reviewed-by` that
    are not true of the new changelist.
 
@@ -42,7 +42,7 @@ Add reproducing test case.
 
 Bug: https://github.com/dart-lang/sdk/issues/12345678
 Cherry-pick: https://dart-review.googlesource.com/c/sdk/+/12345678
-Cherry-pick-approval: TBA
+Cherry-pick-request: TBA
 ```
 
 ## Changelog
@@ -99,12 +99,12 @@ Edit the changelist's commit message with a link to the cherry-pick request and
 close it upon the changelist landing:
 
 ```
-Cherry-pick-approval: https://github.com/dart/sdk/issues/56781234
+Cherry-pick-request: https://github.com/dart/sdk/issues/56781234
 Fixes: https://github.com/dart/sdk/issues/56781234
 ```
 
 Send the changelist for review. Await the appropriate consensus and approval via the
-`cherry-pick-approved` for them or any OWNER to review the changelist.
+`cherry-pick-request` for them or any OWNER to review the changelist.
 
 ## Submitting the cherry-pick
 
