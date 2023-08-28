@@ -147,22 +147,7 @@ pub/ > git rev-parse HEAD
 
 Wait a little while for the change to be mirrored to [dart.googlesource.com](https://dart.googlesource.com/).
 
-Now, go back to the SDK checkout, create a bump-commit and a CL that moves the release-channel to the new commit using the manage-deps tool:
-
-```
-dart-sdk/sdk/ > tools/manage_deps.dart bump third_party/pkg/pub --target=6d1857c84cfb8a014aefedaf2d453214bf5ddb96
-```
-
-Update the CL to be relative to the release-channel:
-
-```
-dart-sdk/sdk/ > git branch --set-upstream-to=origin/beta
-dart-sdk/sdk/ > git cl upload
-```
-
-This CL can be used in the cherry-pick flow above. Remember to mark it active for review.
-
-After the CL has been merged we need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
+We need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
 
 The following commands should create such a merge. (Inspired by https://stackoverflow.com/questions/47670237/how-to-merge-a-branch-into-master-without-changes)
 ```
@@ -177,3 +162,18 @@ pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes 
 ```
 
 Now create a PR for this merge, and make sure to "merge" instead of "squash" it (you might have to temporarily change repo settings to do this).
+
+Now, go back to the SDK checkout, create a bump-commit and a CL that moves the release-channel to the new cherry-pick commit (not the merge) using the manage-deps tool:
+
+```
+dart-sdk/sdk/ > tools/manage_deps.dart bump third_party/pkg/pub --target=6d1857c84cfb8a014aefedaf2d453214bf5ddb96
+```
+
+Update the CL to be relative to the release-channel:
+
+```
+dart-sdk/sdk/ > git branch --set-upstream-to=origin/beta
+dart-sdk/sdk/ > git cl upload
+```
+
+This CL can be used in the cherry-pick flow above.
