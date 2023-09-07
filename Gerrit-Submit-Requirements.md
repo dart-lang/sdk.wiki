@@ -42,4 +42,4 @@ The `Cherry-pick` footer must link to the original review on the main branch. Us
 
 The `Cherry-pick-request` footer must link to the github issue where the cherry-pick's rationale is being approved. The purpose of the footer is to help reviewers understand why the cherry-pick is needed and to ensure the approvals are obtained before submission.
 
-The commit message must not contain the old `Reviewed-on`, `Reviewed-by`, and `Commit-queue` footers from the old commit message as they are not true of the new change. The appropriate new footers will be automatically generated on submission.
+The commit message must not contain the old `Reviewed-on`, `Reviewed-by`, and `Commit-Queue` footers from the old commit message as they are not true of the new change. The appropriate new footers will be automatically generated on submission.
