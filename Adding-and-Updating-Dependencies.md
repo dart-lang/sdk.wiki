@@ -4,7 +4,7 @@ for building and testing, and as libraries compiled into the Dart SDK. Please fo
 # Third-party source dependencies
 
 > [!IMPORTANT]  
-> New dependencies need explicit approval from Dart leadership before being added to the Dart SDK `DEPS` file unless they are Dart core packages (Googlers see go/dart-sdk-deps-block for background information). To get approval, file an issue in the Dart SDK repo. 
+> New dependencies need explicit approval from Dart leadership before being added to the Dart SDK `DEPS` file unless they are [Dart core packages](https://pub.dev/publishers/dart.dev/packages) (Googlers see go/dart-sdk-deps-block for background information). To get approval, file an issue in the Dart SDK repo. 
 
 When adding new third party source dependencies please be very careful. Make sure that the license for the software is compatible with our license - a large set of licenses are more restrictive when you actually link in the source instead of just using the tools.
 For example, a compiler's license might allow using it to compile our binary, but could be too restrictive to allow using its source code as part of the source code for a Dart SDK tool.
