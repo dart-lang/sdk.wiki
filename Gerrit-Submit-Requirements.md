@@ -11,6 +11,9 @@ TEST=vm/cc/IL_Canonicalize_RepresentationChange
 TEST=ci
 # Some debug code was added which is not worth testing on CI.
 TEST=manually by running a test with debug flags
+
+Tested: Used a footer to describe testing. No blank lines allowed before other footers.
+Change-Id: abcdef
 ```
 
 Rationale for this requirement is to encourage both the author and reviewers to consider if the change comes with adequate test coverage. 
