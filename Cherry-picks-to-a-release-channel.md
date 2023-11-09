@@ -158,7 +158,7 @@ b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b
 pub/ > git reset origin/main --hard # Reset worktree to be as on main
 HEAD is now at ....
 pub/ > git reset --soft b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b # Make the branch point to the merge
-pub/ > git ci --amend -a --no-edit # Update the merge commit to have no changes relative to main.
+pub/ > git commit --amend -a --no-edit # Update the merge commit to have no changes relative to main.
 ```
 
 Now create a PR for this merge, and make sure to "merge" instead of "squash" it (you might have to temporarily change repo settings to do this).
