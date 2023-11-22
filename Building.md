@@ -64,6 +64,17 @@ Install Chromium's depot tools following [this](http://commondatastorage.googlea
 
 # Getting the source
 
+> [!NOTE] 
+> Googlers only: add this to your ~/.gitconfig file _before_ running `fetch dart`:
+> ```
+> # Googlers need this in ~/.gitconfig or the checkout won't work correctly.
+> [url "sso://dart/"]
+>     insteadOf = https://dart.googlesource.com/
+>     insteadOf = https://dart-review.googlesource.com/
+>     insteadOf = http://dart.googlesource.com/
+>     insteadOf = http://dart-review.googlesource.com/
+> ```
+
 You can choose whatever name you want for the directory to check dart out in, here it is called `dart-sdk`.
 
 ```bash
