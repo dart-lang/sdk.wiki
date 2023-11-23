@@ -149,16 +149,31 @@ Wait a little while for the change to be mirrored to [dart.googlesource.com](htt
 
 We need to ensure that the cherry-picked commit on the dependency gets merged into the protected branch (here `main`). Otherwise there is a risk it will be GC'ed.
 
-The following commands should create such a merge. (Inspired by https://stackoverflow.com/questions/47670237/how-to-merge-a-branch-into-master-without-changes)
+The following script creates such a merge:
+
 ```
-pub/ > git merge origin/main -sours # Create a merge commit with the protected branch and the cherry pick as parents.
-Merge made by the 'ours' strategy.
-pub/ > git rev-parse HEAD # Find the current commit ID
-b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b
-pub/ > git reset origin/main --hard # Reset worktree to be as on main
-HEAD is now at ....
-pub/ > git reset --soft b6cfdcfedfdda95b1d4d08d93a325fbecc6a7e5b # Make the branch point to the merge
-pub/ > git commit --amend -a --no-edit # Update the merge commit to have no changes relative to main.
+#!/bin/bash
+BRANCH="<name of branch to merge>"
+REPO="<name of repository>"
+
+# Defaults that may need to be changed.
+TARGET_BRANCH="main" # sometimes repositories use a different default branch.
+ORG="dart-lang" # most dependencies are in dart-lang, but not all.
+REMOTE=origin # use upstream if that is the target repo's remote.
+
+# Clone the repo if you don't already have a clone.
+gh repo clone "$ORG/$REPO"
+
+# Switch to the repo's directory.
+cd "$REPO"
+
+# Fetch and create a branch tracking the target branch.
+git fetch "$REMOTE"
+git switch -c "merge-$BRANCH" "$REMOTE/$TARGET_BRANCH"
+
+# Create a merge commit.
+git merge -sours "$REMOTE/$BRANCH"
+gh pr create
 ```
 
 Now create a PR for this merge, and make sure to "merge" instead of "squash" it (you might have to temporarily change repo settings to do this).
