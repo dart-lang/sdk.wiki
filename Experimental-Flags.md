@@ -2,6 +2,9 @@
 
 When working on new features, it is common to control the availability of the feature through a flag. These features are turned off by default during the development cycle and enabled by default after there is sufficient signal that the feature is ready.
 
+Experiment flags are defined in this SDK file:
+https://github.com/dart-lang/sdk/blob/main/tools/experimental_features.yaml
+
 Once there is a decision to enable the flag by default in a release, we need to retire the flag.
 
 ### When do we retire flags?
