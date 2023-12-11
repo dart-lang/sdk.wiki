@@ -1,6 +1,6 @@
 ## Where are they
 
-Archived builds of the SDK and Dartium, and other products, are stored in Google cloud storage in the dart-archive bucket.  These can be browsed with the (unsupported) gsdview app, at [http://gsdview.appspot.com/dart-archive/channels/](http://gsdview.appspot.com/dart-archive/channels/).
+Archived builds of the SDK and Dartium, and other products, are stored in Google cloud storage in the dart-archive bucket.
 
 The supported way to access and download a file is with the Google storage api, but this does not let you browse directories easily.  For example, the latest Windows SDK from bleeding-edge (the master branch on github) is downloaded from
 https://dart-archive.storage.googleapis.com/channels/dev/raw/latest/sdk/dartsdk-windows-x64-release.zip.
