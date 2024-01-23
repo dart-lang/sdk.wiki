@@ -24,6 +24,19 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 **IMPORTANT**: Remember to submit _final proposals_ before [the April 2nd deadline](https://developers.google.com/open-source/gsoc/timeline).
 
+## **Idea:** FFIgenpad
+
+ - **Possible Mentor(s)**: @dcharkes
+ - **Difficulty**: Hard
+ - **Project size**: Large (350 hours)
+ - **Skills**: Dart, Dart FFI, Web
+
+**Description**: (TODO)
+
+Original idea: https://github.com/dart-lang/sdk/issues/54505#issuecomment-1875349949 (TODO)
+
+**Good Sample Project**: (TODO)
+
 # Template:
 
 Copy this template.
