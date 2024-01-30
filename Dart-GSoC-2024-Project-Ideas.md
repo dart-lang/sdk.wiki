@@ -7,6 +7,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Daco Harkes ([dcharkes](https://github.com/dcharkes)) `dacoharkes@google.com`
  * Hossein Yousefi‎ ([HosseinYousefi](https://github.com/HosseinYousefi)) `yousefi@google.com`
  * Chinmoy Chakraborty ([chinmoy12c](https://github.com/chinmoy12c)) `chinmoy12c@gmail.com`
+ * Liam Appelbe ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -36,6 +37,28 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 Original idea: https://github.com/dart-lang/sdk/issues/54505#issuecomment-1875349949 (TODO)
 
 **Good Sample Project**: (TODO)
+
+## **Idea:** Swift/ObjC compatibility tool
+
+ - **Possible Mentor(s)**: @liamappelbe
+ - **Difficulty**: Hard
+ - **Project size**: Large (350 hours)
+ - **Skills**: Swift
+
+**Description**:
+
+`package:ffigen` allows Dart to interact with ObjC. Swift modules can be invoked from ObjC (and Dart through ffi),
+but only if the classes and methods have been annotated with `@objc`. So if a user wants to interact with a Swift
+module they don't own from Dart, they need to write a wrapper module that mirrors the API, but has `@objc`
+annotations.
+
+It should be possible to write a tool that can automatically generate this ObjC compatibility wrapper. The official
+[Swift parsing library](https://github.com/apple/swift-syntax) is written in Swift, so the tool should probably
+also be written in Swift. In fact, the candidate doesn't even really need any Dart experience, just Swift and
+maybe a little bit of ObjC.
+
+**Good Sample Project**: Use the Swift parsing library to load a module and print some of its metadata (e.g.
+print a list of the classes in the module).
 
 # Template:
 
