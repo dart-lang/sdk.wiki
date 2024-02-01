@@ -9,6 +9,7 @@ For GSoC related discussions please use the [dart-gsoc group](https://groups.goo
  * Chinmoy Chakraborty ([chinmoy12c](https://github.com/chinmoy12c)) `chinmoy12c@gmail.com`
  * Liam Appelbe ([liamappelbe](https://github.com/liamappelbe)) `liama@google.com`
  * Prerak Mann ([mannprerak2](https://github.com/mannprerak2)) `mannprerak2@gmail.com`
+ * Jackson Gardner ([eyebrowsoffire](https://github.com/eyebrowsoffire)) `jacksongardner@google.com`
 
 ## Project Application Process
 All projects assume familiarity with Dart (and sometimes Flutter). Aspiring applicants are encouraged to [learn Dart](https://dart.dev/guides/language/language-tour) and try to write some code.
@@ -28,7 +29,7 @@ Applications can be submitted through the [summerofcode.withgoogle.com](https://
 
 ## **Idea:** FFIgenpad
 
- - **Possible Mentor(s)**: @dcharkes @mannprerak2
+ - **Possible Mentor(s)**: @dcharkes @mannprerak2 @eyebrowsoffire
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: C, WASM, Web development, Dart
