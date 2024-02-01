@@ -67,6 +67,33 @@ maybe a little bit of ObjC.
 **Good Sample Project**: Use the Swift parsing library to load a module and print some of its metadata (e.g.
 print a list of the classes in the module).
 
+## **Idea:** JNIgen transformations
+
+ - **Possible Mentor(s)**: @HosseinYousefi
+ - **Difficulty**: Hard
+ - **Project size**: Large (350 hours)
+ - **Skills**: Dart, Java
+
+**Description**: Add the ability to rename, exclude, convert to operators, add members, and generally transform the classes and methods using visitor pattern. Something like this:
+
+```dart
+Config(
+  visitors: [Foo2BarRenamer()], // User passes the visitor to config
+);
+
+class Foo2BarRenamer extends JnigenVisitor {
+  void visitClass(Class c) {
+    if (c.name == 'foo') c.name = 'bar';
+    c.visitMethods(this);
+    // ...
+  }
+  // ...
+}
+
+```
+
+**Good Sample Project**: Create a simple renamer/excluder visitor, so JNIgen users can pass that in, and rename/exclude classes, methods, and fields. You will have to create a user-facing AST that wraps the original AST. For the sample project, the wrapper AST could only expose `name` or `included` properties.
+
 # Template:
 
 Copy this template.
