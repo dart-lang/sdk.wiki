@@ -64,11 +64,15 @@ annotations.
 
 It should be possible to write a tool that can automatically generate this ObjC compatibility wrapper. The official
 [Swift parsing library](https://github.com/apple/swift-syntax) is written in Swift, so the tool should probably
-also be written in Swift. In fact, the candidate doesn't even really need any Dart experience, just Swift and
-maybe a little bit of ObjC.
+also be written in Swift. In fact, the candidate doesn't even really need any Dart experience, just Swift and ObjC.
 
 **Good Sample Project**: Use the Swift parsing library to load a module and print some of its metadata (e.g.
 print a list of the classes in the module).
+
+A great project proposal will also talk about which Swift language features can be feasibly supported by this tool.
+For example, is it possible to write an `@objc` wrapper method for an `async` Swift method? What would that look
+like? Swift is a modern language, and ObjC is not, so there are probably a lot of features that will be problematic
+to wrap in a compatibility class.
 
 ## **Idea:** JNIgen transformations
 
