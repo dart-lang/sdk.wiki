@@ -48,6 +48,8 @@ In order to avoid needing a server to do the backend, we'd like to compile the D
 * Compile some Dart code to WasmGC and call it from a web app.
 * Explore compiling libclang from the llvm repository to WASM.
 
+**Expected outcome**: A web app (possibly hosted on github.io).
+
 ## **Idea:** Swift/ObjC compatibility tool
 
  - **Possible Mentor(s)**: @liamappelbe
@@ -73,6 +75,8 @@ A great project proposal will also talk about which Swift language features can 
 For example, is it possible to write an `@objc` wrapper method for an `async` Swift method? What would that look
 like? Swift is a modern language, and ObjC is not, so there are probably a lot of features that will be problematic
 to wrap in a compatibility class.
+
+**Expected outcome**: A dart package available on [pub.dev](https://pub.dev/).
 
 ## **Idea:** JNIgen transformations
 
@@ -100,6 +104,8 @@ class Foo2BarRenamer extends JnigenVisitor {
 ```
 
 **Good Sample Project**: Create a simple renamer/excluder visitor, so JNIgen users can pass that in, and rename/exclude classes, methods, and fields. You will have to create a user-facing AST that wraps the original AST. For the sample project, the wrapper AST could only expose `name` or `included` properties.
+
+**Expected outcome**: A new set of features for [`package:jnigen`](https://pub.dev/packages/jnigen).
 
 ## **Idea:** Integrate OkHttp with Dart
 
@@ -137,6 +143,8 @@ A good project proposal will describe what Java APIs are necessary to implement 
 > [jnigen.yaml](https://github.com/dart-lang/http/blob/master/pkgs/cronet_http/jnigen.yaml) and 
 > [build.gradle](https://github.com/dart-lang/http/blob/master/pkgs/cronet_http/example/android/app/build.gradle#L76) files.
 
+**Expected outcome**: A dart package available on [pub.dev](https://pub.dev/).
+
 # Template:
 
 Copy this template.
@@ -151,3 +159,5 @@ Copy this template.
 **Description**: ...
 
 **Good Sample Project**: ...
+
+**Expected outcome**: ...
