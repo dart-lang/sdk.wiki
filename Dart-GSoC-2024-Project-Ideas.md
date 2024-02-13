@@ -147,7 +147,7 @@ A good project proposal will describe what Java APIs are necessary to implement 
 
 ## **Idea:** Exception testing for `package:webcrypto`
 
- - **Possible Mentor(s)**: jonasfj@google.com
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `chinmoy12c@gmail.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, FFI, JS
@@ -171,7 +171,7 @@ Depending on how complicated it is, a PR that migrates the JS backend [#83](http
 
 ## **Idea:** Testing documentation comments
 
- - **Possible Mentor(s)**: `jonasfj@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `chinmoy12c@gmail.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, static analysis
