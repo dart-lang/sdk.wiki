@@ -169,6 +169,52 @@ Depending on how complicated it is, a PR that migrates the JS backend [#83](http
 
 **Expected outcome**: PRs that land in `package:webcrypto` and increases our confidence in correctness cross platforms.
 
+## **Idea:** Testing documentation comments
+
+ - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
+ - **Difficulty**: Hard
+ - **Project size**: Large (350 hours)
+ - **Skills**: Dart, static analysis
+
+**Description**: When writing Dart code it is useful to write
+[documentation comments](https://dart.dev/guides/language/effective-dart/documentation#doc-comments),
+such comments will be included in automatically generated documentation created by `dartdoc`.
+Documentation comments for `dartdoc` are written in markdown, which allows authors to
+embed [code samples](https://dart.dev/guides/language/effective-dart/documentation#consider-including-code-samples-in-doc-comments).
+This project aims to create tools for testing _code samples_ embedded in documentation comments.
+
+This will likely involve:
+ * Using `package:analyzer` to extract documentation comments.
+ * Using `package:markdown` to extract code samples.
+ * Testing these code samples by:
+   * Running `dart analyze` on the code sample,
+   * Passing the code sample through `dart format`, and/or,
+   * Running the code sample in an isolate and compare stdout to comments from the sample.
+
+For this project, we'll finish the [`dartdoc_test`](https://pub.dev/packages/dartdoc_test) package, such that it can be used by
+package authors who wish to test code samples in their documentation comments.
+
+As part of this project, we'll likely have to define conventions for what is expected of a
+code sample in documentation comments:
+
+ * What libraries (if any) are implicitly imported?
+ * Can you make code samples that are excluded from testing?
+ * Can comments inside the code sample be used to indicate expected output in stdout?
+ * How should code be written?
+    * Do all code samples need a `main` function?
+    * Do we wrap top-level code in an implicit `main` to keep it simple?
+    * Do we run the top-level function if it has a name other than `main`?
+ * Do we allow dead-code in samples (without an `// ignore: unreachable` comment)?
+ * What lints do we apply to sample code (same as the top-level project).
+
+Some of these questions might be debated in the project proposal.
+A project proposal should also discuss how package authors would run the code sample tests.
+Finally, a project proposal is encouraged to outline implementation stages, including strech goals.
+
+
+**Good Sample Project**: Create a function that given some Dart code will use `package:analyzer` to do static analysis of the code and count static errors. Additional step would be to try and use `package:analyzer` to extract documentation comments from source code and use `package:markdown` to extract code-snippets from source code comments, and then run analysis on the extracted source code snippets. Ideally, all of this could be done, in-memory without writing files to disk.
+
+
 # Template:
 
 Copy this template.
