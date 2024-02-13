@@ -171,7 +171,7 @@ Depending on how complicated it is, a PR that migrates the JS backend [#83](http
 
 ## **Idea:** Testing documentation comments
 
- - **Possible Mentor(s)**: `jonasfj@google.com`, `sigurdm@google.com`
+ - **Possible Mentor(s)**: `jonasfj@google.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, static analysis
