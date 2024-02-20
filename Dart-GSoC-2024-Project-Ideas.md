@@ -152,16 +152,25 @@ A good project proposal will describe what Java APIs are necessary to implement 
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, FFI, JS
 
-**Description**: `package:webcrypto` ([github.com/google/webcrypto.dart](https://github.com/google/webcrypto.dart)) is a cross-platform implementation of the [Web Cryptograph API](https://www.w3.org/TR/WebCryptoAPI/).
+**Description**: `package:webcrypto` ([github.com/google/webcrypto.dart](https://github.com/google/webcrypto.dart)) is a cross-platform implementation of the [Web Cryptography API](https://www.w3.org/TR/WebCryptoAPI/).
 It is important that it behaves the same way whether it's running on Windows, Linux, Mac, Android, iOS, Chrome, Firefox, or Safari. Towards that end, it has a lot of test cases. We could and should probably make more test cases.
 But we should also test that it throws the types of exceptions when given incorrect parameters. This probably needs a small test framework to ensure good test coverage.
 
+We expect a proposal for this project to include:
+ * A sample showing how to test exceptions for `RsaPssPrivateKey.generateKey`.
+   Ideally, the sample project includes parts of a generalized framework for testing exceptions.
+ * An outline of what kind of exceptions should be tested?
+ * A design for extending `TestRunner`, or creating a new framework, to test exceptions thrown by all methods.
+   * Illustrative code for how test cases would be configured
+   * Pros and cons of the design (especially when multiple choices are available)
+ * Timeline for the project
+
 **Good Sample Project**: 
-Writing a some simple test cases for [#58](https://github.com/google/webcrypto.dart/issues/58) could be a good way to get started.
-Depending on how complicated it is, a PR that migrates the JS backend [#83](https://github.com/google/webcrypto.dart/issues/83) might not be too hard. Or configuration of automated testing on Github Action using Safari or other browser platform configurations that currently don't have testing.
+Write a test cases that tests the different kinds of errors and exceptions that can be thrown by `RsaPssPrivateKey.generateKey`, run the tests across desktop, Chrome and Firefox. Consider extending the tests to cover all members of `RsaPssPrivateKey`.
+Try to generalize these test cases to avoid repetitive code, see the existing [TestRunner](https://github.com/google/webcrypto.dart/blob/5e6d20f820531d2b7b05935c1d78f38a036035e8/lib/src/testing/utils/testrunner.dart#L227) for inspiration.
 
 
-**Expected outcome**: PRs that land in `package:webcrypto` and increases our confidence in correctness cross platforms.
+**Expected outcome**: PRs that land in `package:webcrypto` and increases our confidence in correctness cross-platforms.
 
 ## **Idea:** Testing documentation comments
 
@@ -207,6 +216,8 @@ Finally, a project proposal is encouraged to outline implementation stages, incl
 
 
 **Good Sample Project**: Create a function that given some Dart code will use `package:analyzer` to do static analysis of the code and count static errors. Additional step would be to try and use `package:analyzer` to extract documentation comments from source code and use `package:markdown` to extract code-snippets from source code comments, and then run analysis on the extracted source code snippets. Ideally, all of this could be done, in-memory without writing files to disk.
+
+
 
 
 # Template:
