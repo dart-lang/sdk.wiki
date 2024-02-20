@@ -155,12 +155,6 @@ A good project proposal will describe what Java APIs are necessary to implement 
 **Description**: `package:webcrypto` ([github.com/google/webcrypto.dart](https://github.com/google/webcrypto.dart)) is a cross-platform implementation of the [Web Cryptograph API](https://www.w3.org/TR/WebCryptoAPI/).
 It is important that it behaves the same way whether it's running on Windows, Linux, Mac, Android, iOS, Chrome, Firefox, or Safari. Towards that end, it has a lot of test cases. We could and should probably make more test cases.
 But we should also test that it throws the types of exceptions when given incorrect parameters. This probably needs a small test framework to ensure good test coverage.
-For details see [#55](https://github.com/google/webcrypto.dart/issues/55).
-
-I would also be open to mentoring other ideas for `package:webcrypto`, this could include:
- * Using cryptographic primitives from the system using jnigen on Android to reduce application size.
- * Using cryptographic primitives from the system on iOS, if sufficient primitives are available.
-
 
 **Good Sample Project**: 
 Writing a some simple test cases for [#58](https://github.com/google/webcrypto.dart/issues/58) could be a good way to get started.
