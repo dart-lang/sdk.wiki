@@ -6,3 +6,7 @@ Important pages include:
 * [How the issue tracker works](https://github.com/dart-lang/sdk/wiki/How-the-issue-tracker-works)
 * [Building the SDK](https://github.com/dart-lang/sdk/wiki/Building)
 * [Testing](https://github.com/dart-lang/sdk/wiki/Testing)
+
+Also, check out the combined
+[Dart and Flutter roadmap](https://github.com/flutter/flutter/wiki/Roadmap)
+on the Flutter wiki.
