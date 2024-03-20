@@ -80,12 +80,14 @@ to wrap in a compatibility class.
 
 ## **Idea:** JNIgen transformations
 
- - **Possible Mentor(s)**: @HosseinYousefi
+ - **Possible Mentor(s)**: `yousefi@google.com`
  - **Difficulty**: Hard
  - **Project size**: Large (350 hours)
  - **Skills**: Dart, Java
 
-**Description**: Add the ability to rename, exclude, convert to operators, add members, and generally transform the classes and methods using visitor pattern. Something like this:
+**Description**: With JNIgen, we bridge between Dart and Java by generating Dart bindings for Java classes. Sometimes however, the semantic differences between the languages means that we want to make some changes to these bindings. For example, accessing the `i`th element of an `List` in Java is done by `list.get(i)` but in Dart we can do `list[i]`. To facilitate these changes, we want to introduce a transformation mechanism.
+
+Specifically we want to add the ability to rename, exclude, convert to operators, add members, and generally transform the classes and methods using visitor pattern. Something like this:
 
 ```dart
 Config(
@@ -104,6 +106,8 @@ class Foo2BarRenamer extends JnigenVisitor {
 ```
 
 **Good Sample Project**: Create a simple renamer/excluder visitor, so JNIgen users can pass that in, and rename/exclude classes, methods, and fields. You will have to create a user-facing AST that wraps the original AST. For the sample project, the wrapper AST could only expose `name` or `included` properties.
+
+Feel free to email me and ask further questions about the project!
 
 **Expected outcome**: A new set of features for [`package:jnigen`](https://pub.dev/packages/jnigen).
 
