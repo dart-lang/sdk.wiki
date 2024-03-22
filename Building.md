@@ -104,7 +104,7 @@ Build the 64-bit SDK:
 ```bash
 # From within the "dart-sdk" directory.
 cd sdk
-./tools/build.py --no-goma --mode release --arch x64 create_sdk
+./tools/build.py --mode release --arch x64 create_sdk
 ```
 
 The output will be in `out/ReleaseX64/dart-sdk` on Linux and Windows, and `xcodebuild/ReleaseX64/dart-sdk` on MacOS.
@@ -114,7 +114,7 @@ Build the 32-bit SDK:
 ```bash
 # From within the "dart-sdk" directory.
 cd sdk
-./tools/build.py --no-goma --mode release --arch ia32 create_sdk
+./tools/build.py --mode release --arch ia32 create_sdk
 ```
 The output will be in `out/ReleaseIA32/dart-sdk` on Linux and Windows, or `xcodebuild/ReleaseIA32/dart-sdk` on MacOS.
 
@@ -155,7 +155,7 @@ gclient runhooks
 
 All tests are executed using the `test.py` script under `tools/`.  You need to use `build.py` to build the `most` and `run_ffi_unit_tests` targets before testing, e.g.
 ```bash
-$ ./tools/build.py --no-goma --mode release --arch ia32 most run_ffi_unit_tests
+$ ./tools/build.py --mode release --arch ia32 most run_ffi_unit_tests
 ```
 
 Now you can run all tests as follows (Safari, Firefox, Chrome, and IE must be installed, if you want to run the tests on them):
@@ -250,5 +250,5 @@ Some common problems you might get when running tests for the first time:
 
 You can tell the build script to build the runtime targets only with the command:
 ```bash
-$ ./tools/build.py --no-goma runtime
+$ ./tools/build.py runtime
 ```
