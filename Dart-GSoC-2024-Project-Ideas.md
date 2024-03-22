@@ -44,9 +44,26 @@ In order to avoid needing a server to do the backend, we'd like to compile the D
 
 **Good Sample Project**:
 
-* Compile some C code to WASM and call it from a web app.
-* Compile some Dart code to WasmGC and call it from a web app.
+* Compile some C code to WASM and call it from Dart (non-Flutter) web app compiled to WASM.
 * Explore compiling libclang from the llvm repository to WASM.
+
+For the purposes of this project, we decided that direct linking is going to make more sense for interfacing with libclang. It should be noted that direct linking will not actually work with a Flutter app, since wasm-compiled flutter apps already link against a separate wasm module for rendering and you cannot link more than one linear memory to the dart2wasm compiled module.
+
+The recommended approach is going to be something like the following:
+* Compile a small wasm module via emscripten with a single C function that will be called from dart code
+* The Dart code can use the `dart:ffi` and `@Native` annotations to import the C function and call it.
+* The Dart code can also use `package:web` to interact with the DOM, in order to input and output information to the user.
+* Compile the Dart code to WebAssembly using `dart compile wasm`. The compiler outputs a `main.dart.mjs` file that is produced alongside the `main.dart.wasm` file. This is used to instantiate and invoke the webassembly-compiled dart program. Usage in JavaScript should look something like this:
+
+```
+import 'main.dart.mjs' as dartProgram;
+
+const imports = ...; // Do something here to instantiate the external C module so its exports can be passed in as imports
+const module = await dartProgram.instantiate(WebAssembly.compileStreaming(fetch('main.dart.wasm')), imports);
+dartProgram.invoke(module);
+```
+
+Getting all this working and communicating would be a good first step. After that we'd probably want to look into doing some simple virtual filesystem access in the C module, as `libclang` will need access to the source files.
 
 **Expected outcome**: A web app (possibly hosted on github.io).
 
