@@ -1,5 +1,7 @@
 ## Experimental Flags
 
+_**NOTE**: This page is intended for developers working on the Dart SDK. If you are a developer and want to **use** experiment flags, see the [experiment flags documentation](https://dart.dev/tools/experiment-flags)._
+
 When working on new features, it is common to control the availability of the feature through a flag. These features are turned off by default during the development cycle and enabled by default after there is sufficient signal that the feature is ready.
 
 Experiment flags are defined in this SDK file:
