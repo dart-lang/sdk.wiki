@@ -27,9 +27,9 @@ Follow instructions under ["One-time Setup" under Android](Building-the-Dart-VM-
 With the default Debian/Ubuntu toolchains, simply do:
 
 ```
-$ ./tools/build.py --no-goma --no-clang --mode release --arch arm create_sdk
-$ ./tools/build.py --no-goma --no-clang --mode release --arch arm64 create_sdk
-$ ./tools/build.py --no-goma --no-clang --mode release --arch riscv64 create_sdk
+$ ./tools/build.py --no-rbe --no-clang --mode release --arch arm create_sdk
+$ ./tools/build.py --no-rbe --no-clang --mode release --arch arm64 create_sdk
+$ ./tools/build.py --no-rbe --no-clang --mode release --arch riscv64 create_sdk
 ```
 
 You can also produce only a Dart VM runtime, no SDK, by replacing `create_sdk` with `runtime`. This process involves also building a VM that targets ia32/x64, which is used to generate a few parts of the SDK.
@@ -37,24 +37,20 @@ You can also produce only a Dart VM runtime, no SDK, by replacing `create_sdk` w
 You can use a different toolchain using the -t switch. For example, if the path to your gcc is /path/to/toolchain/prefix-gcc, then you'd invoke the build script with:
 
 ```
-$ ./tools/build.py --no-goma --no-clang -m release -a arm -t arm=/path/to/toolchain/prefix create_sdk
-$ ./tools/build.py --no-goma --no-clang -m release -a arm64 -t arm64=/path/to/toolchain/prefix create_sdk
-$ ./tools/build.py --no-goma --no-clang -m release -a riscv32 -t riscv32=/path/to/toolchain/prefix create_sdk
-$ ./tools/build.py --no-goma --no-clang -m release -a riscv64 -t riscv64=/path/to/toolchain/prefix create_sdk
+$ ./tools/build.py --no-rbe --no-clang -m release -a arm -t arm=/path/to/toolchain/prefix create_sdk
+$ ./tools/build.py --no-rbe --no-clang -m release -a arm64 -t arm64=/path/to/toolchain/prefix create_sdk
+$ ./tools/build.py --no-rbe --no-clang -m release -a riscv32 -t riscv32=/path/to/toolchain/prefix create_sdk
+$ ./tools/build.py --no-rbe --no-clang -m release -a riscv64 -t riscv64=/path/to/toolchain/prefix create_sdk
 ```
 
 ## Android
 
-The standalone Dart VM can also target Android. For ARM devices:
+The standalone Dart VM can also target Android.
 
 ```
-$ ./tools/build.py --no-goma -m release -a arm --os=android create_sdk
-```
-
-and ARM64 devices:
-
-```
-$ ./tools/build.py --no-goma -m release -a arm64 --os=android create_sdk
+$ ./tools/build.py --mode=release --arch=arm --os=android create_sdk
+$ ./tools/build.py --mode=release --arch=arm64 --os=android create_sdk
+$ ./tools/build.py --mode=release --arch=riscv64 --os=android create_sdk
 ```
 
 For all of these configurations, the runtime only can be built using the runtime target as above.
