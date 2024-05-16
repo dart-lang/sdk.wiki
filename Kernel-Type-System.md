@@ -1,1 +1,1 @@
-Kernel is a typed language with a sound type-system.
+Moved to https://github.com/dart-lang/sdk/blob/main/docs/Kernel-Type-System.md.
