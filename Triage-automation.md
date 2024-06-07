@@ -1,1 +1,1 @@
-Moved to https://github.com/dart-lang/sdk/blob/main/docs/Triage-automation.md.
+Moved to https://github.com/dart-lang/sdk/blob/main/docs/Triaging-Dart-SDK-issues.md.
